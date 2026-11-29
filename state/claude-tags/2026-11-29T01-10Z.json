@@ -1,0 +1,3380 @@
+{
+  "model": "claude-sonnet-5-5",
+  "promptVersion": "v3",
+  "results": [
+    {
+      "cacheKey": "a65515575f508acc6f23a124f5fe327d205b4896",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Shahjahanpur"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Electrical",
+        "Manufacturing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "77b50d9749be4f4bd6f2ecf3659721cf2ca18c07",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "CRM"
+      ],
+      "impliedSkills": [
+        "Sales",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "dc610b6ff7a7dff8f6e43a27044040cb94b22af4",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "JavaScript",
+        "HTML/CSS",
+        "React",
+        "DSA"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "55b99000e795c47e84372a006aea194dddaf55c1",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Data Entry",
+        "MS Office",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "cb98261bfd648b57c3ee49b8fc7e002fe8624279",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "Mumbai"
+      ],
+      "workMode": "hybrid",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Excel",
+        "Financial Analysis",
+        "Python"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "ad48270b2a78974ccd7e5a1f824ca640d8ef6e46",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Mumbai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Mechanical Design",
+        "AutoCAD"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "a7fb531c5ccb1193c86625ae72b96be5e56e2bc2",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "Navi Mumbai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Customer Service"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "English Fluency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "2b916ffc968c229ef035a0c5c370a365dad37112",
+      "inIndia": "yes",
+      "role": "Consulting & Strategy",
+      "cities": [
+        "Kolkata"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Financial Analysis",
+        "Excel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "b97516bd67ec6d3584c6109004bd00e1c2a6fe6b",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "Kolkata"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Accounting"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "Financial Analysis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "66c7b361cfe3a0373cb377a3ce8310210198a145",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "Ahmedabad"
+      ],
+      "workMode": "remote",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": 2,
+      "expMaxYears": 5,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Accounting"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "Financial Analysis",
+        "Tally",
+        "GST/Taxation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "b13b15cc705a14d5012e39b909f544434d909af9",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Cybersecurity"
+      ],
+      "impliedSkills": [
+        "Networking",
+        "Linux"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "d6c09d6285a0ea64343011f6a7af53ea545fb1ec",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Cybersecurity"
+      ],
+      "impliedSkills": [
+        "Networking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "cdebfe00c9d6eaf3101c785fbc0704ca8242c481",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Visakhapatnam"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Data Entry",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "9e1c8afd4f9688a2ba2d18a4af06fa70dfa816bd",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Cybersecurity"
+      ],
+      "impliedSkills": [
+        "Linux",
+        "REST APIs"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "8845a7d88a83d6f1ed6f105736842dd77c39a0af",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Tirunelveli"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 1,
+      "expMaxYears": 5,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Healthcare"
+      ],
+      "impliedSkills": [],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "57b06a0273a1904d3140e5331da2bc55c8bfb7c5",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 2,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "SQL",
+        "Linux"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "8c8c79d38db7be0ce0526ec77e20f35bb186fbb4",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Customer Service",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "8b7815eb626ad1e858d76275609a32dd139e7554",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "Excel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "6e80276d70472f1c65e63060dd50d41f5b219394",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Coimbatore"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "d80719e674986f822243d7296dc9cb38e92eaed5",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Mumbai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "0a785dadee5673e21e202feb4eba496ba5f08764",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Kolkata"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "136f1045d8701ab5c86227ffd8033187080924bd",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Noida"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "31e52a6e7051a3ae72051ef86bb61ed53fb75257",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Nagpur"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "d6cf783553b2436de6e48fe5163ba040f96426e9",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Amritsar"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "400a6966175a19356b164b4abb8ba3cfa84fe0fb",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "932f1866f52660675d2d5d90097a1e98041ddb76",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Delhi"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "40a5df80465edc697b8a4783821985cd45e02b3e",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Jaipur"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "5cbf1acab5e10c12b62b422bf0f0e8ca5cbb635a",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Bhubaneswar"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "b6647d5970f2e04d03d90c3feefaa5d498c780e7",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Thiruvananthapuram"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "ad8323c6ce39285ec9e8897c2da4dd3237961f0f",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "c8cdcde70f4988d11f09b9a9a94358f1187fcb90",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Indore"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "21747878f3c2b9aabf4e77af760549c3cafdbec9",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Bhopal"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "68cf64221bceb4ef46efa9bbf44fc4d7e3aa3e0d",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Raipur"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "a4371cfd6f0909eb72aa92b20dbc4adeec8289cc",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "13a67b12ab1907f2089604a0370ab3d587d91997",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Faridabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "d592f8655fc777c6be2eda27509af9c1fb4a3f51",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "b7fb8b3202a1f6f3e0c38fdaf83e2d87ff6f14c4",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Lucknow"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "31d17f463ee7c39d11d59ba00cf53befab134a7e",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Patna"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "0bee774aaf6f28a6cc0ba5e5d607dfaa0ddd9ac4",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Vijayawada"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "08b3998b133c3c5a29184acd9962b6b9459d15ee",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Madurai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "71e3149cb91d9a8948d8187aa81e034127c2708f",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Vadodara"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "7eb49215fae372cf807aa7e3fa6fc2f443ae971d",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Baramati"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "3ea8cd9974254fc49009f2d6b171988a580bd813",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Surat"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "HR Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "79bbdc3bc61a6dd4edc5116d852c6b514d168653",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "MS Office",
+        "Market Research"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "18ac912eb481e6206b2f2fbff966f7af04612482",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [],
+      "confidence": "low"
+    },
+    {
+      "cacheKey": "7f0762f169f8dd540a89ce7c6918d880db7a0ecc",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Gurugram"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": 7,
+      "expMaxYears": 10,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Teaching"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Healthcare"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "4f7668ce5889be20388a65e1a961eba346e49ea1",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Mumbai"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Supply Chain",
+        "MS Office",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "aba1d7b9a257e868ef4f560283d58c3d7be360fc",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "Mumbai"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Excel",
+        "Accounting",
+        "MS Office"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "0ecb5484fb006b5797e2613aa09b7c585593fd05",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "System Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "bbbb7879778d3b0da80c73afb04c831f185b23a4",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [],
+      "confidence": "low"
+    },
+    {
+      "cacheKey": "89dba874260da944135c42fb6d3b2af8f8e96a79",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Networking"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Linux"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "58618af2f4008f74d06b28dd134a1698bb811c69",
+      "inIndia": "yes",
+      "role": "AI/ML",
+      "cities": [
+        "Bengaluru",
+        "Kochi"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Python",
+        "Data Analysis",
+        "Machine Learning"
+      ],
+      "impliedSkills": [
+        "SQL",
+        "Statistics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "99829b6e6b4662ee8eee8b3c4d94139d715648db",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Statistics"
+      ],
+      "impliedSkills": [
+        "Data Analysis",
+        "Excel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "45f5b006fb8cc51f246c9228b3b20c30848e97ca",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Kochi"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Data Entry",
+        "MS Office",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "f5622728235d6dbb89083951fc8be819a1b49741",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "Kochi"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "HR Operations",
+        "MS Office",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "1a1f0dd94182f660f288b854a96ac7780151c95c",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Gurugram"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": 1,
+      "expMaxYears": 3,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Sales",
+        "Communication",
+        "Lead Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "3566fde458baac7a209d0e8e9d3945a92427c356",
+      "inIndia": "yes",
+      "role": "Marketing",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "unknown",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Lead Generation",
+        "Market Research"
+      ],
+      "impliedSkills": [
+        "Digital Marketing",
+        "Social Media",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "c1ba7136c74bfc58cf5a807ee31fa3f52f8505b3",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": 1,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Networking",
+        "Linux"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "ac5c257e8e29a1d2dae37f54a66ec06ecb5d5185",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Manufacturing",
+        "Mechanical Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "f981a88706c30bf6f866959624211c2f212d6249",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "ad22025ace3d7fb2c3536f96121ead3b44e4bfd0",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Foreign Language",
+        "Customer Service"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Networking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "b412821854749c9d0ea6bfee59d8723f1427521c",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 2,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Tally",
+        "GST/Taxation"
+      ],
+      "impliedSkills": [
+        "MS Office",
+        "Accounting",
+        "Data Entry"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "bac18ea27d8e33ee35842b8337af0bd953a56548",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Gurugram"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Sales",
+        "Communication",
+        "Negotiation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "d8c9686340bc084595324e6ef52ebf9cc495f8a9",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Gurugram"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "Data Entry"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "2d8df6f64bd72f1690ba9120aee676b46610e684",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Delhi",
+        "Meerut",
+        "Faridabad",
+        "Jaipur",
+        "Lucknow",
+        "Udaipur",
+        "Jodhpur"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Sales",
+        "Lead Generation"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Negotiation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "49e417ba1af9f46e4eb8b6abbf137c50d469a5c6",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Customer Service"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "English Fluency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "7dc08667fe81bd29d661edec2cf820beebd251fc",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "Kochi"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Customer Service"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "English Fluency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "98cde8c681955806f7cd1c8a36c68fb4cde10ba0",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Cold Calling",
+        "Lead Generation"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Sales",
+        "Negotiation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "9c3fa4997d2b2e11612326d7a59be8c02171db89",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Gurugram"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Networking",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "951cbb831c2bf05c86c966624c9ed69e52a32e7b",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Customer Service"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "English Fluency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "d44cbdf8c0a29b763542fa35c00cfefc67eb8f87",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Regional Language",
+        "English Fluency",
+        "Customer Service"
+      ],
+      "impliedSkills": [
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "ed4860014e2e608d536b61ee572e330bad25e311",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Nellore"
+      ],
+      "workMode": "unknown",
+      "jobType": "unknown",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "148cb128f8a859799f467c4d698a71d5ee25b7b4",
+      "inIndia": "yes",
+      "role": "Product Management",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Market Research"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "MS Office",
+        "Business Analysis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "cd4c946aa9cafb7969470cbd1c096e64e8534a5f",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Tirunelveli"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [
+        "Electrical",
+        "Electronics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "e67ef9b99decfbaf46b835b80a6ca5404be6aa11",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": 10,
+      "expMaxYears": 12,
+      "stipendMinInr": 100000,
+      "stipendMaxInr": 133333,
+      "skills": [
+        "Project Management"
+      ],
+      "impliedSkills": [
+        "Research",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "c7fd22761e3e14247b4e9789acd539d38146ddea",
+      "inIndia": "yes",
+      "role": "Consulting & Strategy",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Market Research",
+        "Project Management"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "Data Analysis",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "1281507e22912345c825d973ec45d5f4d1dc5c75",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Machine Learning",
+        "Deep Learning"
+      ],
+      "impliedSkills": [
+        "DSA",
+        "System Design",
+        "OOP"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "0ce805a4732abcbe63a955259c5933a55005e631",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Financial Analysis",
+        "Excel",
+        "Market Research",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "f30219e928392efebdbfe844720e57601d478799",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "4eea407ee56f8380073b426a1b9975d8efb1cf0a",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Accounting"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "Financial Analysis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "2f2bb70ec45a059d5e142e7d17fe61312bd22c8f",
+      "inIndia": "yes",
+      "role": "Consulting & Strategy",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Business Analysis",
+        "Healthcare"
+      ],
+      "confidence": "low"
+    },
+    {
+      "cacheKey": "bd96bc19a73a78ac63e70583d7d694ce8c2ee4db",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 2,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Networking"
+      ],
+      "impliedSkills": [
+        "Linux",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "31751ae81372c1d06aa1a7d528e3d2dfb9d3f885",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Project Management"
+      ],
+      "impliedSkills": [
+        "MS Office",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "f6fdef4f4b4aa76490a3d850c856e4feed538e4f",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Teaching"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Healthcare"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "0ee2765bcee8643c09cf6ea79827716193dcf9dc",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Excel",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "c42037e4a61cba97a9035063bbceb8e4b684214d",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Accounting"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "Financial Analysis",
+        "MS Office"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "8901b0d7f9b0f088f165f85fc25de4339b9caed1",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "Git",
+        "SQL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "b54262834d24e49ab6644a9e63a940573d3e6509",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "Customer Service",
+        "English Fluency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "39f3a44deaf6cbecc0f090fa379ab154f7c266d8",
+      "inIndia": "yes",
+      "role": "Design",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "UI/UX Design",
+        "Figma"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "24379fc899ff68eebddeb699d927804009e06399",
+      "inIndia": "yes",
+      "role": "Data & Analytics",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "SQL",
+        "Data Engineering",
+        "Python",
+        "Cloud (AWS/Azure/GCP)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "775846b963a6252fd1132dfd5b6406087ff922af",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [],
+      "confidence": "low"
+    },
+    {
+      "cacheKey": "db66534d3433dd77630d966c43af9d776ab6bbfd",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Hyderabad"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 2,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "SQL",
+        "Linux"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "a056f41d9d1bf815bec3232f1ac15ec3abdd4ad1",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Alwar"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Sales"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Negotiation",
+        "Lead Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "97116834c0eceb4094f4b591f0cb022d18ae6ca3",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "System Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "51f207f590c6afc002ea4b72453fac20d066a8fd",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "Kolkata"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Accounting"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "7431ab8c06ab46beeed3e1f6fbc90bb00617717d",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Faridabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 1,
+      "expMaxYears": 5,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [
+        "Mechanical Design",
+        "AutoCAD"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "2ff1ef6f2ba4c1f9e4229e31cb2424c2fe08c913",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Ahmedabad"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Mechanical Design",
+        "Electrical"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "ecbae71de1e14184b90f4c00aded48a8d82fec0b",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Accounting"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "Financial Analysis",
+        "GST/Taxation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "868ce6869d12d2f1611272638534fbbf32807eb4",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Project Management",
+        "MS Office",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "8e2dd718d322994f6fb23b317d344f48b6d36a89",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Supply Chain"
+      ],
+      "impliedSkills": [
+        "Operations",
+        "Project Management",
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "ab8c1b754f0ed142933b82ce01be0da60634de57",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Teaching"
+      ],
+      "impliedSkills": [
+        "Sales",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "0a99ea4861a9311202c3e8b18bf613789a7fae9a",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "a9be95edc4afd00b9c962a4124c42aff437da285",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Goa"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": 2,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Hospitality"
+      ],
+      "impliedSkills": [],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "0db25bbfd13c08a4acd5a59ed0f00abf30ba732e",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": 3,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Teaching"
+      ],
+      "impliedSkills": [],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "12c68107f8db59b3d9861fdccfe661d4f12da284",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "unknown",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [],
+      "confidence": "low"
+    },
+    {
+      "cacheKey": "fcaab19b064e5910fb54fe055558de2e8d707746",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "System Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "070bd9aacd0f286697478d0becc284d0c13df935",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "System Design",
+        "OOP"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "70ae5fa0b7873d0c156c49bd6facde9f5853a993",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Teaching"
+      ],
+      "impliedSkills": [
+        "Communication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "47612fb2f12fbe08c049bb93313b43ef7f79a00f",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Chennai"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Hospitality"
+      ],
+      "impliedSkills": [
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "c96954a98794b50ae78d3e8e8186daa833aa5fff",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Electronics"
+      ],
+      "impliedSkills": [
+        "Electrical"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "9e9b07163f9e5cbabc98ba91f3b01450fc62e185",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Gurugram"
+      ],
+      "workMode": "hybrid",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Legal"
+      ],
+      "impliedSkills": [
+        "MS Office",
+        "Communication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "50a1693627303e6806a36f6a028c2c87bdfc97cc",
+      "inIndia": "yes",
+      "role": "AI/ML",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Machine Learning",
+        "Generative AI/LLMs",
+        "Data Analysis"
+      ],
+      "impliedSkills": [
+        "Python",
+        "Deep Learning",
+        "SQL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "532bb5e8553bf50e8bf9da017992803d97fde459",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "ce0ffafaf02b68c68c39c04323a5dcb91785a4e3",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "unknown",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Lead Generation"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "Cold Calling",
+        "CRM",
+        "Market Research"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "ad2e27bdd2857b2f719445aa1828e64636d4905e",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "System Design",
+        "OOP"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "99fa838e2cdc10c88e87d4127152f477cde0a66e",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Civil Engineering"
+      ],
+      "impliedSkills": [
+        "AutoCAD"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "0d190e336bcef92d34e223a9b337bcd15e8bb898",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "Customer Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "4fbaf9837807fe62df7e651c226d2a236be7e2d6",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Kochi"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "Git"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "c62fc639e3de9b14b5199339956114b0178083e2",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "DevOps",
+        "Cloud (AWS/Azure/GCP)"
+      ],
+      "impliedSkills": [
+        "Linux",
+        "Docker/Kubernetes",
+        "Git"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "2cf82609c23dacedb1517e6237742bb24885ca76",
+      "inIndia": "yes",
+      "role": "Marketing",
+      "cities": [
+        "Mumbai"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Social Media"
+      ],
+      "impliedSkills": [
+        "Digital Marketing",
+        "Communication",
+        "Market Research"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "7a3b2f0bc9353839b14e489ff69e145b9795b32c",
+      "inIndia": "yes",
+      "role": "AI/ML",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "onsite",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Machine Learning"
+      ],
+      "impliedSkills": [
+        "Python",
+        "Data Analysis",
+        "Statistics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "82d16016fec1ef50cc0552bee6f06d12b3dee498",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Electrical",
+        "Electronics",
+        "Embedded Systems"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "ba8f40dbcec4cc42e194b0b88b9359323d3b35b2",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "Git",
+        "SQL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "7ec5953b37a2ac0295b543f1ad2aa7560f3fad08",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Accounting",
+        "Excel",
+        "Financial Analysis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "f4618713dd6a8c34d81dd3741c01c36d5045d1e3",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": 20000,
+      "stipendMaxInr": 30000,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "Sales",
+        "Negotiation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "a5e0829da2ec91d906cc188bb6811623c89b3866",
+      "inIndia": "yes",
+      "role": "Sales & Business Development",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 1,
+      "expMaxYears": 5,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Sales",
+        "Communication"
+      ],
+      "impliedSkills": [
+        "Customer Service",
+        "Negotiation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "1c8988f2bc737257402126eaf087a978a3543253",
+      "inIndia": "yes",
+      "role": "Data & Analytics",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Excel",
+        "Financial Analysis",
+        "Research"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "ced9e5841ac32b90fe143283d33ee879b1ed5a30",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Java",
+        "DSA",
+        "OOP",
+        "SQL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "07b99be2c61401c73c278da9e57269773d6df3a1",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "81d66ec137bf03d8e520083fead2f745c0922f71",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "Git"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "87feac79ac5a8edc4de6d36197476c09629b91a5",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Gurugram"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 1,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Manual Testing",
+        "Test Automation",
+        "SQL",
+        "Git"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "8c246c25bb213f7a8321bd0983823898d0ffc802",
+      "inIndia": "yes",
+      "role": "AI/ML",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "hybrid",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Deep Learning",
+        "Computer Vision"
+      ],
+      "impliedSkills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "980e0ac5072d8703921e184117732d1fd61a6abb",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "DevOps"
+      ],
+      "impliedSkills": [
+        "Cloud (AWS/Azure/GCP)",
+        "Docker/Kubernetes",
+        "Linux",
+        "Git"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "a370ca1e71a253486975275aaa73096738c6ed7a",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Delhi"
+      ],
+      "workMode": "onsite",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 0,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Data Entry"
+      ],
+      "impliedSkills": [
+        "Excel",
+        "MS Office"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "39cb76e7c72b5948c08c18e88004aa58714f00f9",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "Lucknow"
+      ],
+      "workMode": "unknown",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "Customer Service",
+        "CRM"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "168fdeff10e515ffded0c78aa542f8941e8d9b00",
+      "inIndia": "yes",
+      "role": "Data & Analytics",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "SQL",
+        "Data Engineering",
+        "Python",
+        "Machine Learning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "e44ea898c514ede27178465bed4db5097a0ee365",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "System Design",
+        "OOP"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "43d9eb3dafbecd3d9ec9aa328a509962212d8e9b",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "System Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "fa89e7a89c568f9265ade0324a9a324dc629eeb3",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Cybersecurity"
+      ],
+      "impliedSkills": [
+        "Networking",
+        "Linux"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "a14ce4889f28dd6128053d45edf9df6416b80dfc",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "DSA",
+        "OOP",
+        "System Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "6273e4e0be69e73fce587c27c2ca067ab7ea37ce",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Manufacturing"
+      ],
+      "impliedSkills": [],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "7f9fb9bf2c640bc2fd625983d19c2869007e8ff9",
+      "inIndia": "yes",
+      "role": "Customer Support",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Customer Service"
+      ],
+      "impliedSkills": [
+        "Communication",
+        "English Fluency",
+        "MS Office"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "988bbdb7800b67b122992e0499c03b1ec18bd243",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Remote"
+      ],
+      "workMode": "remote",
+      "jobType": "internship",
+      "fresherFit": "yes",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [],
+      "confidence": "low"
+    },
+    {
+      "cacheKey": "d33a29142aaa432e4e2f69e06f6461e725ab0b43",
+      "inIndia": "yes",
+      "role": "Content & Media",
+      "cities": [
+        "Mumbai"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Content Writing",
+        "Social Media",
+        "Copywriting",
+        "Video Editing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "7013b64706e7e267ef1c8a30c25e99db8cb44091",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "Bengaluru"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": 2,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Accounting",
+        "Excel",
+        "MS Office"
+      ],
+      "impliedSkills": [
+        "Financial Analysis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "7aa3e9312fd14f8783d2bd3ad5dc7bdddc1f8b2e",
+      "inIndia": "yes",
+      "role": "Other",
+      "cities": [
+        "Visakhapatnam",
+        "Vijayawada",
+        "Kadapa",
+        "Hyderabad"
+      ],
+      "workMode": "onsite",
+      "jobType": "full_time",
+      "fresherFit": "yes",
+      "expMinYears": 0,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Mechanical Design",
+        "Electrical"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "351927f8f79cc3097edc4c5cd681814b575489ae",
+      "inIndia": "yes",
+      "role": "Operations",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Project Management"
+      ],
+      "impliedSkills": [
+        "MS Office",
+        "Communication",
+        "Excel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "a07f8ed6171ec19cc9a0d4c40c76c547d6556296",
+      "inIndia": "yes",
+      "role": "Software Engineering",
+      "cities": [
+        "Pune"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Test Automation"
+      ],
+      "impliedSkills": [
+        "Manual Testing",
+        "Git",
+        "SQL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "cacheKey": "5c870ca8f17901e4380756686a4021706ca52ec5",
+      "inIndia": "yes",
+      "role": "Finance & Accounting",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "unclear",
+      "expMinYears": null,
+      "expMaxYears": null,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [],
+      "impliedSkills": [
+        "Communication",
+        "Negotiation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "cacheKey": "5f32f3ae869ab277c88992c78400ca5ae5a82b87",
+      "inIndia": "yes",
+      "role": "HR & Recruiting",
+      "cities": [
+        "India (unspecified)"
+      ],
+      "workMode": "unknown",
+      "jobType": "full_time",
+      "fresherFit": "no",
+      "expMinYears": 5,
+      "expMaxYears": 8,
+      "stipendMinInr": null,
+      "stipendMaxInr": null,
+      "skills": [
+        "Recruitment"
+      ],
+      "impliedSkills": [
+        "Communication"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}
