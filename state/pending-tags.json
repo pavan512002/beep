@@ -1,8 +1,8 @@
 {
   "promptVersion" : "v3",
-  "generatedAt" : "2026-11-29T01:23:56.884425636Z",
+  "generatedAt" : "2026-11-29T08:01:29.392142001Z",
   "count" : 150,
-  "eligible" : 794,
+  "eligible" : 889,
   "posts" : [ {
     "cacheKey" : "c875777f3770cd7010d0d0431a02218d1178a3e4",
     "title" : "Lcl Operations & Finops Specialist",
@@ -22,11 +22,29 @@
     "location" : "India",
     "description" : "Business Development Identify and enroll eligible customers for microfinance loans. Generate new business through field visits, customer referrals, and group meetings. Conduct village surveys and market mapping to identify business opportunities. Achieve monthly disbursement and customer acquisition targets. Customer Relationship Management Build and maintain long-term relationships with customers and borrower groups. Educate customers about loan products, repayment schedules, and company polic…"
   }, {
+    "cacheKey" : "924dc7400f01b8aa4a4d819fc068cac76d73e090",
+    "title" : "CS/CA – Industrial Trainee",
+    "company" : "Majestic Basmati Rice Pvt.Ltd",
+    "location" : "Bhopal, Madhya Pradesh",
+    "description" : "Hiring: CA / CS Industrial Trainees Company: Majestic Basmati Rice Pvt. Ltd. Location: Bhopal, Madhya Pradesh Open Positions: 2 Employment Type: Full-time | On-site Training Duration: As per applicable ICAI / ICSI guidelines Stipend: As per company policy and applicable institute guidelines About the Opportunity Majestic Basmati Rice Pvt. Ltd. is inviting applications from eligible CA and CS students interested in pursuing Industrial Training and gaining practical corporate exposure in a manufa…"
+  }, {
+    "cacheKey" : "4ecac31215c2c095bb780cf578c81a6bd3e0e2e1",
+    "title" : "Ops Support Specialist",
+    "company" : "Citigroup",
+    "location" : "Chennai, Tamil Nadu",
+    "description" : "The Ops Support Specialist 5 is an entry-level position responsible for providing operations support services, including but not limited to; record/documentation maintenance, storage & retrieval of records, account maintenance, imaging and the opening of accounts in coordination with the Operations - Core Team. Additionally, the Ops Support Specialist 5 serves as the liaison between operations staff, relationship managers, project managers, custodians and clients. The overall objective of this …"
+  }, {
     "cacheKey" : "5a54881bb9c4b51e46aeb6edaa2bdd7dc1418ed3",
     "title" : "Apprentice",
     "company" : "AtkinsRéalis",
     "location" : "India",
     "description" : "Job Description Overview Apprentice is an entry-level position for Bachelor’s or Master’s (preferable) degree graduates in Civil/Structural Engineering. The role focuses on developing technical competence, gaining practical project experience, and building familiarity with engineering standards, business processes, and project delivery under the guidance of experienced engineers. Your role Assist in the delivery of engineering projects, including calculations, designs, drawings, and technical r…"
+  }, {
+    "cacheKey" : "3699eb141228baee1c71c0a2205d4c4f2af93256",
+    "title" : "Intern (Bachelor's)",
+    "company" : "Honeywell",
+    "location" : "Pune, Maharashtra",
+    "description" : "Description As an Intern here at Honeywell, you will gain hands-on experience and exposure to various aspects of our business. You will have the opportunity to work on real projects, collaborate with experienced professionals, and contribute to the success of our team. This internship will provide you with valuable insights and skills that will help you in your future career. In this role, you will impact our team by bringing fresh perspectives, innovative ideas, and a willingness to learn. You…"
   }, {
     "cacheKey" : "2e5005996fb9ecbbb3e94cc2f18b42c0a2323448",
     "title" : "Software Development Engineer II",
@@ -34,11 +52,11 @@
     "location" : "India",
     "description" : "Job Summary: As an SDE-II, you will design and build high-performance services that power mission-critical authentication, subscriptions, payments and content delivery systems across JioStar's platform. You will operate at the intersection of scale, reliability, and real-time decisioning - supporting live sports, premium entertainment, and personalized experiences for millions of users. This is a high-ownership, high-impact role best suited for engineers passionate about building for scale and …"
   }, {
-    "cacheKey" : "3699eb141228baee1c71c0a2205d4c4f2af93256",
-    "title" : "Intern (Bachelor's)",
-    "company" : "Honeywell",
-    "location" : "Pune, Maharashtra",
-    "description" : "Description As an Intern here at Honeywell, you will gain hands-on experience and exposure to various aspects of our business. You will have the opportunity to work on real projects, collaborate with experienced professionals, and contribute to the success of our team. This internship will provide you with valuable insights and skills that will help you in your future career. In this role, you will impact our team by bringing fresh perspectives, innovative ideas, and a willingness to learn. You…"
+    "cacheKey" : "ada72a314760a2771ad04881bc754b8fdea6432c",
+    "title" : "Business Development Manager â SaaS & Cloud Services",
+    "company" : "WeGrowIT",
+    "location" : "India",
+    "description" : "Key Responsibilities Lead Generation & Pipeline Management Market Research: Identify new business opportunities and emerging trends within the Indian IT consulting sector. Prospecting: Generate high-quality leads through cold calling, email marketing, social media campaigns, and strategic networking. CRM Maintenance: Consistently update and maintain the CRM system with accurate sales activities, prospect interactions, and pipeline data. Sales Execution & Client Acquisition Lead Qualification: N…"
   }, {
     "cacheKey" : "fe2b0cb47d147babfe5cead830aaea5073a43f3b",
     "title" : "Trainee Junior Engineer-Production",
@@ -69,12 +87,6 @@
     "company" : "Aura Gold",
     "location" : "Chennai, Tamil Nadu",
     "description" : "Job Summary We are looking for a motivated and result-oriented Sales Consultant to drive business growth through both virtual and direct sales channels . The role involves identifying potential customers through our application, understanding their requirements, presenting suitable solutions, building strong client relationships, and converting prospects into customers. The ideal candidate should be confident in communicating with customers through phone, video calls, email, and in-person meeti…"
-  }, {
-    "cacheKey" : "0ae69ab122319a2512c76b8407084aed9f66cbd9",
-    "title" : "Associate Pharmacovigilance - Freshers",
-    "company" : "Clinogenesis Research Institute",
-    "location" : "India",
-    "description" : "Associate Pharmacovigilance - Freshers Position: Associate Pharmacovigilance (PV) Company: Clinogenesis Research Organization Location: Remote Job Type: Full-time, Entry-Level Experience Required: 0 years (Freshers Only) About Us At Clinogenesis Research Organization, we are dedicated to advancing global healthcare through excellence in clinical research, drug safety, and data management. We pride ourselves on nurturing raw talent and providing a launching pad for the next generation of life sc…"
   }, {
     "cacheKey" : "73df08c9283e6861f578129d43692d4a2a573998",
     "title" : "Tele Caller",
@@ -118,23 +130,11 @@
     "location" : "Hyderabad, Telangana",
     "description" : "Key Responsibilities Monitor network connectivity, application availability, system alerts, and server performance. Assist in troubleshooting basic network connectivity and infrastructure-related issues. Perform routine health checks of applications, servers, and system services. Assist in troubleshooting Windows and Linux operating system-related issues. Identify and troubleshoot basic DNS, DHCP, IP addressing, routing, and connectivity issues. Assist in monitoring and troubleshooting applicat…"
   }, {
-    "cacheKey" : "ada72a314760a2771ad04881bc754b8fdea6432c",
-    "title" : "Business Development Manager â SaaS & Cloud Services",
-    "company" : "WeGrowIT",
+    "cacheKey" : "0ae69ab122319a2512c76b8407084aed9f66cbd9",
+    "title" : "Associate Pharmacovigilance - Freshers",
+    "company" : "Clinogenesis Research Institute",
     "location" : "India",
-    "description" : "Key Responsibilities Lead Generation & Pipeline Management Market Research: Identify new business opportunities and emerging trends within the Indian IT consulting sector. Prospecting: Generate high-quality leads through cold calling, email marketing, social media campaigns, and strategic networking. CRM Maintenance: Consistently update and maintain the CRM system with accurate sales activities, prospect interactions, and pipeline data. Sales Execution & Client Acquisition Lead Qualification: N…"
-  }, {
-    "cacheKey" : "71decad105fff39f8b283ae4117a8eba789aed1c",
-    "title" : "Microsoft -CRM Technical -Manager",
-    "company" : "EY",
-    "location" : "Kolkata, West Bengal",
-    "description" : "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. AI Business Solutions – Dynamics CRM Technical Manager Specialized: About Global Delivery Services Global Delivery Services refers to EY's worldwide network of service delivery centers. The GDS team plays an important role in EY’s strategy by ensuring effective suppo…"
-  }, {
-    "cacheKey" : "d6dc4042a0d493e4bae47093a217e858760ff778",
-    "title" : "Entry Level Software QA Test Engineer",
-    "company" : "Medpace",
-    "location" : "Navi Mumbai, Maharashtra",
-    "description" : "Medpace is growing rapidly, and we are currently seeking full-time, Junior Software QA Test Engineers (Validation Engineer) to join our growing Information Technology (IT) team in Mumbai office. Responsibilities Work closely with developers and end users throughout the software life cycle to ensure that applications meet the needs of the users; Perform testing using a variety of test methodologies, including manual, exploratory, and automated testing; Create and maintain test cases, test plans,…"
+    "description" : "Associate Pharmacovigilance - Freshers Position: Associate Pharmacovigilance (PV) Company: Clinogenesis Research Organization Location: Remote Job Type: Full-time, Entry-Level Experience Required: 0 years (Freshers Only) About Us At Clinogenesis Research Organization, we are dedicated to advancing global healthcare through excellence in clinical research, drug safety, and data management. We pride ourselves on nurturing raw talent and providing a launching pad for the next generation of life sc…"
   }, {
     "cacheKey" : "7d2e0cc8458ba0a0b516720fe1c1a115e410a17e",
     "title" : "Content Creator",
@@ -153,6 +153,18 @@
     "company" : "Blue Dart",
     "location" : "India",
     "description" : "Job Title Operations Staff Function Operations Reports To Inbound Shift In-charge / Outbound Shift In-charge (as applicable) Location Branch / Service Centre / Hub / Warehouse / PUD (Location Agnostic) Travel Required 25% þ 50% ☐ 75% ☐ About DHL Blue Dart Express India: Blue Dart Express Limited , a listed company, is a leader in courier, integrated air express package distribution, and eCommerce in South Asia, offering a wide range of logistics solutions. Founded in 1983, it is recognised for …"
+  }, {
+    "cacheKey" : "d6dc4042a0d493e4bae47093a217e858760ff778",
+    "title" : "Entry Level Software QA Test Engineer",
+    "company" : "Medpace",
+    "location" : "Navi Mumbai, Maharashtra",
+    "description" : "Medpace is growing rapidly, and we are currently seeking full-time, Junior Software QA Test Engineers (Validation Engineer) to join our growing Information Technology (IT) team in Mumbai office. Responsibilities Work closely with developers and end users throughout the software life cycle to ensure that applications meet the needs of the users; Perform testing using a variety of test methodologies, including manual, exploratory, and automated testing; Create and maintain test cases, test plans,…"
+  }, {
+    "cacheKey" : "71decad105fff39f8b283ae4117a8eba789aed1c",
+    "title" : "Microsoft -CRM Technical -Manager",
+    "company" : "EY",
+    "location" : "Kolkata, West Bengal",
+    "description" : "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. AI Business Solutions – Dynamics CRM Technical Manager Specialized: About Global Delivery Services Global Delivery Services refers to EY's worldwide network of service delivery centers. The GDS team plays an important role in EY’s strategy by ensuring effective suppo…"
   }, {
     "cacheKey" : "7f7a4d447294a133f70eaf19a9d6fce9040793a3",
     "title" : "RC FS-MS - EY COMPLY and RVS- US Regulatory Reporting BCM-Staff",
@@ -231,6 +243,12 @@
     "company" : "West Pharmaceutical Services",
     "location" : "Bangalore, Karnataka",
     "description" : "Graduate Intern , Robotics & Automation Requisition ID: 76694 Date: Nov 24, 2026 Location: Bengaluru, KA, IN Department: Engineering Description: This position offers relocation assistance. At West, we're a dedicated team that is connected by a purpose to improve patient lives that has been at the center of our Company for more than a century. Our story began when Herman O. West solved the problem of supplying penicillin in mass quantities to the US Government during World War 2. Through our wo…"
+  }, {
+    "cacheKey" : "c4af3338a04fc22c1fea369f455b10dcf0ecfec4",
+    "title" : "Operations Manager",
+    "company" : "U.S. Bank",
+    "location" : "Chennai, Tamil Nadu",
+    "description" : "At U.S. Bancorp India, we're on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at-all from Day One. Job Description Directly and through staff, manages and coordinates the operational activitie…"
   }, {
     "cacheKey" : "10a11d8c284aa10ffa5349eaf46413796bf8950d",
     "title" : "Junior Sous Chef",
@@ -394,6 +412,12 @@
     "location" : "Chandigarh, India",
     "description" : "Company: SuperTrading ([supertrading.in](https://supertrading.in)) Location: Mohali (in office) Type: Full-time Experience: Fresher to 2 years About us SuperTrading builds tools for Indian investors and traders. We have two products: •⁠ ⁠SuperInvesting AI ([superinvesting.ai](https://superinvesting.ai)) is an AI-powered stock research platform. •⁠ ⁠SuperTrading App is an algo trading app. We're building a network of YouTube channels, Instagram pages and X accounts around stock markets and finan…"
   }, {
+    "cacheKey" : "91136a478b6f29fb72902ccc289e47d1af1154a6",
+    "title" : "Software Test Engineer Trainee",
+    "company" : "CoreFlex Solutions Pvt Ltd",
+    "location" : "Bangalore, Karnataka",
+    "description" : "Job Description : We are excited to announce openings for freshers in the Testing role. If you're passionate about starting your career in testing, we would love to hear from you! Job Criteria: Excellent communication skills Knowledge of any programming language Strong logical thinking and problem-solving abilities Positive attitude and eagerness to learn Qualifications: BE, BTech, MTech, MCA (2024-2026 pass-out batches) 0-6 Months experience in Testing Basic knowledge of Software Testing CoreF…"
+  }, {
     "cacheKey" : "4fd6342e6293860875f07b0fb70757182b49c129",
     "title" : "Sales Associate",
     "company" : "Uhomes.com",
@@ -411,12 +435,6 @@
     "company" : "Enlighten Schola",
     "location" : "Vadodara, Gujarat",
     "description" : "Job Description – International Bookkeeping (Freshers) Location: On-site (Work from Office) Shift: 10:00 AM – 7:00 PM Experience: Freshers Qualification: B.Com / BBA / M.Com / MBA Role Overview We are looking for enthusiastic and detail-oriented freshers to join our International Bookkeeping team , working on Australian client accounts . This is an excellent opportunity to build a long-term career in global accounting and finance . Key Responsibilities Assist in bookkeeping and accounting tas…"
-  }, {
-    "cacheKey" : "91136a478b6f29fb72902ccc289e47d1af1154a6",
-    "title" : "Software Test Engineer Trainee",
-    "company" : "CoreFlex Solutions Pvt Ltd",
-    "location" : "Bangalore, Karnataka",
-    "description" : "Job Description : We are excited to announce openings for freshers in the Testing role. If you're passionate about starting your career in testing, we would love to hear from you! Job Criteria: Excellent communication skills Knowledge of any programming language Strong logical thinking and problem-solving abilities Positive attitude and eagerness to learn Qualifications: BE, BTech, MTech, MCA (2024-2026 pass-out batches) 0-6 Months experience in Testing Basic knowledge of Software Testing CoreF…"
   }, {
     "cacheKey" : "e9f0ad513000983e03ce4582fbbdc6976c90c85e",
     "title" : "Video Editor",
@@ -616,17 +634,23 @@
     "location" : "Sanand, Ahmedabad",
     "description" : "Job Description HR Business Partner – Employee Relations Manage employee relations through effective employee connect and cordial Industrial Relations, so the plant runs efficiently and without IR disruption. 1. Union and Industrial Relations Primary point of contact for Union Representatives Long Term Settlements (LTS) Run plant-level committees smoothly Drive interventions to keep industrial relations cordial (Target: zero IR issues) Handle conciliation proceedings & court cases Working with …"
   }, {
-    "cacheKey" : "4f538ee1041780144139f13fc5b4c6b4c6cbe247",
-    "title" : "Hiring Field Sales - Freshers",
-    "company" : "2coms",
-    "location" : "Richmond Town, Bangalore",
-    "description" : "Hiring: Field Sales Apprentice / Business Development Trainee Industry: Banking / NBFC / Financial Services Job Locations: Bangalore, Hubli, Davangere, Chennai, Mysore, Vijayawada, Vizag, Tirupati, Nizamabad, Hyderabad, Coimbatore, Madurai This is a field sales role. Job Overview: As an Apprentice Trainee, you will support business development and loan sourcing activities by identifying potential customers, developing channel partner networks, and assisting in the loan application process. You …"
+    "cacheKey" : "678e70cde57b1624c9948b0b5360ecfd30075548",
+    "title" : "Regulatory Publishing Specialist",
+    "company" : "Syneos Health",
+    "location" : "Hyderabad, Telangana",
+    "description" : "Description Regulatory Publishing Specialist Syneos Health is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer …"
   }, {
     "cacheKey" : "cf743f2e4db993026fc17219d63087672a1945ff",
     "title" : "Business Development Trainee- Freshers",
     "company" : "2coms",
     "location" : "Bazargate, Mumbai",
     "description" : "Hiring: Field Sales Apprentice / Business Development Trainee Industry: Banking / NBFC / Financial Services Job Locations: Vapi, Bharuch, Bhubaneswar, Gandhidham, Jamnagar, Mumbai This is a field sales role. Job Overview: As an Apprentice Trainee, you will support business development and loan sourcing activities by identifying potential customers, developing channel partner networks, and assisting in the loan application process. You will gain practical exposure to customer acquisition, partne…"
+  }, {
+    "cacheKey" : "4f538ee1041780144139f13fc5b4c6b4c6cbe247",
+    "title" : "Hiring Field Sales - Freshers",
+    "company" : "2coms",
+    "location" : "Richmond Town, Bangalore",
+    "description" : "Hiring: Field Sales Apprentice / Business Development Trainee Industry: Banking / NBFC / Financial Services Job Locations: Bangalore, Hubli, Davangere, Chennai, Mysore, Vijayawada, Vizag, Tirupati, Nizamabad, Hyderabad, Coimbatore, Madurai This is a field sales role. Job Overview: As an Apprentice Trainee, you will support business development and loan sourcing activities by identifying potential customers, developing channel partner networks, and assisting in the loan application process. You …"
   }, {
     "cacheKey" : "0d1412efed96081c64fd713a852437f5527c4860",
     "title" : "Lead Key Account I/II",
@@ -700,12 +724,6 @@
     "location" : "Bangalore, Karnataka",
     "description" : "The department HR Services is responsible for the systems, processes and data that support the firm’s global HR function. That includes the HR technology estate — Workday alongside Phenom, Peoplefluent and the automation and AI capability developing around them — together with the day-to-day operational service provided to employees and managers throughout the firm. The function works closely with the HR Information Systems team, People Analytics and with the Finance Systems team who own integr…"
   }, {
-    "cacheKey" : "678e70cde57b1624c9948b0b5360ecfd30075548",
-    "title" : "Regulatory Publishing Specialist",
-    "company" : "Syneos Health",
-    "location" : "Hyderabad, Telangana",
-    "description" : "Description Regulatory Publishing Specialist Syneos Health is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navigate complexity, anticipate change and accelerate progress. Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer …"
-  }, {
     "cacheKey" : "d6674cb7525a5cfbd61c8c03d5bbe397eff389a4",
     "title" : "SDE-II, AB Mobile",
     "company" : "Amazon",
@@ -759,12 +777,6 @@
     "company" : "ViralChilly: Create | Grow | Learn",
     "location" : "Jaipur, Rajasthan",
     "description" : "About The Role We're looking for an HR Intern who's people-focused, organised, and excited about building strong teams, not just pushing paperwork. This is not a \"sit-and-observe\" internship. You'll be involved in real HR operations inside a fast-moving digital agency and learn how people management actually works in a startup environment. What You'll Be Doing Assisting in end-to-end recruitment (screening, scheduling & coordination) Posting job openings on platforms and managing applications S…"
-  }, {
-    "cacheKey" : "c4af3338a04fc22c1fea369f455b10dcf0ecfec4",
-    "title" : "Operations Manager",
-    "company" : "U.S. Bank",
-    "location" : "Chennai, Tamil Nadu",
-    "description" : "At U.S. Bancorp India, we're on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at-all from Day One. Job Description Directly and through staff, manages and coordinates the operational activitie…"
   }, {
     "cacheKey" : "9348fc7549ec0bacadee956c206a90f50598c326",
     "title" : "Social Media Executive",
@@ -880,28 +892,16 @@
     "location" : "Lucknow, Uttar Pradesh",
     "description" : "Job Identification: 232471 Job Category: Culinary Job Schedule: Full time Exceptional Hospitality Starts with You Picture yourself brightening someone's day. When you join our Hotels team, that's exactly what you'll do every time you come to work! You will assist in food preparation and cooking under the supervision of senior chefs. As a Commis I - Continental Cuisine , you're not just preparing great tasting food items - you're spreading the light and warmth of hospitality by delivering memora…"
   }, {
+    "cacheKey" : "410a44ddd546d2b806c7b7b896c31175c945b02b",
+    "title" : "Commis I",
+    "company" : "Hilton",
+    "location" : "Surat, Gujarat",
+    "description" : "Job Identification: 232664 Job Category: Culinary Job Schedule: Full time Exceptional Hospitality Starts with You Picture yourself brightening someone's day. When you join our Hotels team, that's exactly what you'll do every time you come to work! You will assist in food preparation and cooking under the supervision of senior chefs. As a Commis I , you're not just preparing great tasting food items - you're spreading the light and warmth of hospitality by delivering memorable experiences that m…"
+  }, {
     "cacheKey" : "2e4b0559a17c7067cdf78bfd48bcb5f9383dbecd",
     "title" : "Software Engineer",
     "company" : "GE Vernova",
     "location" : "Bangalore, Karnataka",
     "description" : "Job Description Summary Responsible for designing, building, delivering and maintaining software applications & services. Working in the areas of machine, cloud, platform and/or application. Responsible for software lifecycle including activities such as requirement analysis, documentation/procedures and implementation. Job Description Roles and Responsibilities In this role, you will: Identify the scope of the work, provide initial estimate and justify the estimate with facts. Demonstrate the …"
-  }, {
-    "cacheKey" : "5aecdf47640101a2e2a68b1187a0368d5aee5179",
-    "title" : "Delivery Executive",
-    "company" : "Happiest Resume",
-    "location" : "Pune, Maharashtra",
-    "description" : "Role Summary: To provide efficient, safe, and reliable transportation of passengers or parcels/goods within designated areas, ensuring customer satisfaction and compliance with all road and company regulations. Key Responsibilities: Driving & Transport: Safely operate the 3-wheeler for passenger transport or goods delivery along planned or assigned routes. Route Management: Efficiently navigate city streets, identifying the quickest and safest routes. Vehicle Maintenance: Conduct daily pre-trip…"
-  }, {
-    "cacheKey" : "ad8c1463fa1af78beb7f1bc1876bef25787a86f1",
-    "title" : "Assoc Engineer - Instrumentation & Controls Job Details | Black & Veatch Family of Companies",
-    "company" : "Black & Veatch",
-    "location" : "Mumbai, Maharashtra",
-    "description" : "Assoc Engineer - Instrumentation & Controls Date: Nov 23, 2026 Location: Vikhroli, West Mumbai, MH, IN Company: Black & Veatch Family of Companies We believe real value is powered by the unique skills and experiences of our professionals. The interchange of ideas from a diverse group of people gives our teams an expanded perspective and the ability to find better solutions for our clients. Req Id : 118115 Job Title : Assoc Engineer - Instrumentation & Controls Business Unit sector : CPL-BVOPS-E…"
-  }, {
-    "cacheKey" : "07ee7547867c64fab192e58d96ff7016824a238e",
-    "title" : "Coordinator - Central Services",
-    "company" : "StoneX",
-    "location" : "Bangalore, Karnataka",
-    "description" : "Connecting clients to markets – and talent to opportunity With 4,500 employees and over 300,000 commercial, institutional, payments, and retail clients, we operate from more than 70 offices spread across six continents. As a Fortune 100, Nasdaq-listed provider, we connect clients to the global markets – focusing on innovation, human connection, and providing world-class products and services to all types of investors. Whether you want to forge a career connecting our retail clients to potential…"
   } ]
 }
