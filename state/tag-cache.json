@@ -53,12 +53,12 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "00a6456a901cf1aa34ad34484a289842fb74b9d5" : {
+  "0101ac07e668fcef4e3a11ffe5359a367bd40884" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Consulting & Strategy",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "onsite",
+      "role" : "Software Engineering",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "unclear",
       "expMinYears" : null,
@@ -66,7 +66,7 @@
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Business Analysis", "Market Research", "Project Management", "Communication" ],
+      "impliedSkills" : [ "Java", "OOP", "System Design" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -89,20 +89,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "014c84e3b2fba0c77db503ce373bba267198c4f2" : {
+  "016761fa9da250490e886a0eb463d547ce7cef64" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
+      "role" : "Operations",
+      "cities" : [ "Virajpet" ],
       "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Linux", "Networking" ],
+      "impliedSkills" : [ "Operations", "Supply Chain" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -197,24 +197,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "02f39e5a208a5edd274392e84505ad512d28c949" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Pune" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication", "Sales" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "0344af91d187fb27d30fc9ee1b1e160b8927cf4c" : {
     "tags" : {
       "inIndia" : "yes",
@@ -233,39 +215,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "03eb80f5c5c86ca05b2d7edf57aed9703d6bcdda" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Madurai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : 18000,
-      "stipendMaxInr" : 20000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Customer Service", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "03f1d70ccdc1d2bf4df84345d7aa242d51cda8c8" : {
+  "0436ab9f347cb0c5d79d5570e38529fbc6b0bbad" : {
     "tags" : {
       "inIndia" : "yes",
       "role" : "Sales & Business Development",
-      "cities" : [ "Bengaluru" ],
+      "cities" : [ "Lucknow" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
-      "confidence" : "high"
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -323,11 +287,11 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "04e5ee6bb20cd4ec327f9933a50636707910b6da" : {
+  "04a70419f089fbd9b34e8f2a963991d9a4e737ae" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Bengaluru" ],
+      "role" : "HR & Recruiting",
+      "cities" : [ "Chennai" ],
       "workMode" : "unknown",
       "jobType" : "internship",
       "fresherFit" : "yes",
@@ -336,7 +300,25 @@
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Social Media", "SEO", "Digital Marketing", "Communication" ],
+      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "04da0143c498b8e7f4336538cfae598b3adc8882" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Design",
+      "cities" : [ "Noida" ],
+      "workMode" : "onsite",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Video Editing", "Graphic Design" ],
+      "impliedSkills" : [ "UI/UX Design", "Figma", "Adobe Photoshop" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -356,24 +338,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Manufacturing" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "06277914572ff30413656981b4270975a92712dc" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Consulting & Strategy",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Market Research", "Data Analysis", "Excel", "Power BI" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -521,24 +485,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "0820b57178562ea3f111e6ef27f8d2bb67c97ea3" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "CRM" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "08527ce6b4c60a862ab8910e5d3a71a361cf4e4b" : {
     "tags" : {
       "inIndia" : "yes",
@@ -554,6 +500,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "Communication", "Sales", "Digital Marketing" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "08c3504e5757027b76e67e72e5d87f46625dc3bb" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Sales", "Communication" ],
+      "impliedSkills" : [ "Customer Service", "Negotiation" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -611,24 +575,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "09c3f1b8c2688f298701692c216ef955766dc29c" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Market Research", "Data Analysis", "Excel", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "0a6594da8d15691bb6f78d4f0d5e37a9c279383c" : {
     "tags" : {
       "inIndia" : "yes",
@@ -644,6 +590,42 @@
       "skills" : [ "Excel" ],
       "impliedSkills" : [ "Communication", "Customer Service" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "0ab3ae71a4819b83b7b3aee5f473bd2b87e11e22" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Software Engineering",
+      "cities" : [ "Hyderabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Java", "OOP", "Git", "SQL" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "0adcee8c20555c28ff9b87184a2af9235ae77e1b" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Consulting & Strategy",
+      "cities" : [ "Chennai" ],
+      "workMode" : "unknown",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Market Research", "Business Analysis", "Data Analysis", "Excel" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -697,24 +679,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "MS Office" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "0bb1995af05b8d64af1a0aaca2e26130cef154e3" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : 0,
-      "expMaxYears" : 5,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Sales", "Communication" ],
-      "impliedSkills" : [ "Lead Generation", "Negotiation", "CRM" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -827,24 +791,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "0c9bbae1509fb820fa7db1fa636a8e44e895a06d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Noida", "Ghaziabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Social Media", "Digital Marketing", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "0d61315fe35953269c313f09a192f24329a781ff" : {
     "tags" : {
       "inIndia" : "yes",
@@ -881,24 +827,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "0d6812ad25a1d6c0edb459458fa2c5a150f3badd" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Pune" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Project Management", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "0d705d1de40a35328a4034a73736a14d7c5c3e2e" : {
     "tags" : {
       "inIndia" : "yes",
@@ -914,24 +842,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Data Analysis", "Excel" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "0de5f8d659476f3c6d6ad7a88a50c6d8e6cc4221" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "HTML/CSS", "JavaScript" ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -953,24 +863,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "0e7dc9f84f3900add096eb863f5971704e26b22a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "GST/Taxation" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "0eccf9c5d26d5fe9240a955acd7133e1af71de9d" : {
     "tags" : {
       "inIndia" : "yes",
@@ -986,24 +878,6 @@
       "skills" : [ ],
       "impliedSkills" : [ ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "0ed2c6796cd4300541ae0ae9aa84ed2528469589" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -1079,6 +953,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "10a58e9068f140dd79d8a73a6e2869635ecb6437" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Vadodara" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Project Management", "Operations", "Communication", "Excel" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "10b3f8195f4ca178ccffb6ed5580fb37e9c9106a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -1094,24 +986,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Excel", "SQL", "Data Analysis", "Power BI" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "1102c6d14b787a7a0222d5224b86fefa77c7d810" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -1148,6 +1022,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Negotiation" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "1181c3412a70ddec8225e2a0471caffb8c1537b4" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Finance & Accounting",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Accounting", "Excel", "Operations", "Communication" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -1241,24 +1133,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "126c6e9b09cf24cff0c22dd484197283a33865c4" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Design",
-      "cities" : [ "Surat" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Adobe Photoshop", "Graphic Design" ],
-      "impliedSkills" : [ "Video Editing", "UI/UX Design" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "137d8271b8a7ca8fe839a8c9d094faeda7bf088d" : {
     "tags" : {
       "inIndia" : "yes",
@@ -1292,24 +1166,6 @@
       "skills" : [ "Python", "JavaScript", "TypeScript" ],
       "impliedSkills" : [ "DSA", "OOP" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "1454f775e2410750842b99699579a0ebc9cc529d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Noida", "Ghaziabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Customer Service" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -1421,21 +1277,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "16d5d1943145449ebc5bd07fb631ed4564cbfd39" : {
+  "17089346037bcc01e337b6d2755250e920ff4e5e" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Neemrana", "Alwar" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Gurugram" ],
+      "workMode" : "onsite",
+      "jobType" : "internship",
       "fresherFit" : "yes",
-      "expMinYears" : 0,
+      "expMinYears" : null,
       "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
-      "confidence" : "medium"
+      "stipendMinInr" : 7000,
+      "stipendMaxInr" : 8000,
+      "skills" : [ "Recruitment" ],
+      "impliedSkills" : [ "Communication", "HR Operations" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -1457,29 +1313,11 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "1895fb7d7e6d1eb99db60e1b84740b72ab8133b3" : {
+  "17f5c1642566adc70d4d109d45841b6d30f62a98" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 1,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Sales", "Lead Generation", "Customer Service" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "196cc2428f887a601e790e5733422bdc244f0ecc" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Noida", "Ghaziabad" ],
+      "role" : "Design",
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "yes",
@@ -1487,9 +1325,27 @@
       "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Customer Service" ],
+      "skills" : [ "AutoCAD", "Mechanical Design" ],
+      "impliedSkills" : [ "Communication", "Project Management" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "1857eda8a80dc0415a3f64dab19c652c450dcaff" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Design",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "UI/UX Design", "Figma", "Adobe Photoshop", "Graphic Design" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -1543,24 +1399,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Sales", "Communication", "Customer Service" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "1add756129bdbc60676aa6da74ace3b6bff90595" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Maharashtra" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Excel" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -1655,24 +1493,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "1b48deac1e139d36009b65f85f73935caf88ed8f" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Guntur" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 5,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "1b59d21912b31be8add29d9bb773f4e346629b7b" : {
     "tags" : {
       "inIndia" : "yes",
@@ -1745,24 +1565,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "1db93ff2eb97a841f540c612916b73aeb3e767b5" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : 25000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "1dc490442e4cf4e01f5a51930b9b557d6ffeb4a1" : {
     "tags" : {
       "inIndia" : "yes",
@@ -1796,24 +1598,6 @@
       "skills" : [ ],
       "impliedSkills" : [ ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "1ea7b37facb275de3d4b92a6f674a2209db7d961" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "hybrid",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Project Management", "Operations", "Excel", "Data Analysis" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -1868,24 +1652,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Communication", "Project Management" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "1f54b271fb86ad077c8dd980cf1b958fcda8d2a4" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations" ],
-      "confidence" : "low"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -2033,6 +1799,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "2291532013df5c8f3c50f9038f34549e108bfbf5" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Sales", "Communication", "Customer Service", "Financial Analysis" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "22b135b87519596844859cea8d8d419eeefffb0f" : {
     "tags" : {
       "inIndia" : "yes",
@@ -2065,24 +1849,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Project Management", "Communication", "Supply Chain" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "22c80cc825327f10a27e6f1326ab7195b062dc8f" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -2192,6 +1958,24 @@
       "skills" : [ "Accounting", "Customer Service" ],
       "impliedSkills" : [ "Excel", "Financial Analysis", "Communication" ],
       "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "24deed5774582a3f23b87b36411451fa42ef7d49" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Hyderabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -2375,24 +2159,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "26faa7192db8fe5d2f149cbf546680aa27ac3889" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Operations", "Project Management", "Data Analysis" ],
-      "confidence" : "low"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "276b707c58a7c24a77f7024ec1449a9a75fbb07e" : {
     "tags" : {
       "inIndia" : "yes",
@@ -2425,24 +2191,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "27e884cead243ed6a51330fcc9d9c4772e7be313" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Goa" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Payroll", "Communication" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -2519,24 +2267,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "28c0758ff4cd96c6bf5afbf71e2696ce9494dd8e" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Consulting & Strategy",
-      "cities" : [ "Gurugram" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 1,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Business Analysis", "Market Research", "Communication", "Project Management" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "291dadf2b39bf7ca9bf27a5686bff8de62bbc872" : {
     "tags" : {
       "inIndia" : "yes",
@@ -2573,6 +2303,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "298521ee06ff09b1366073a0f83279304630630a" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Chennai" ],
+      "workMode" : "unknown",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Embedded Systems" ],
+      "impliedSkills" : [ ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "298ce18f8086115694c23f758f50724d3ab8264c" : {
     "tags" : {
       "inIndia" : "yes",
@@ -2587,24 +2335,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Linux", "Networking", "Git" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "29be79e3ebfe8e30e97bec2f49434e6034927ff7" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "onsite",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : 10000,
-      "stipendMaxInr" : 10000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -2624,24 +2354,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git", "Java" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "2a28583204975d0e3f62591ce588eab80da8e4cf" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Data & Analytics",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Excel", "SQL", "Data Analysis", "Power BI" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -2717,20 +2429,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "2b75feaafeb1e6ae3d083d20d9ed51d3edb19aea" : {
+  "2bfdc1b2190a0fae6bab85b3848fa47b60a612ad" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
+      "role" : "Consulting & Strategy",
       "cities" : [ "India (unspecified)" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : 3,
+      "expMaxYears" : 5,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ "Manual Testing" ],
-      "impliedSkills" : [ "Test Automation", "Git" ],
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Supply Chain", "Project Management", "Communication" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -2897,6 +2609,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "2ff023ba81a25e18171aeb2d105cb4d7bc5983c6" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Chennai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Communication", "Project Management" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "3083abb70eaf05cf32fe58079f36abd55090cc31" : {
     "tags" : {
       "inIndia" : "yes",
@@ -2933,21 +2663,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "315b769b519d80787bfced577fe30793e3d08e1b" : {
+  "316dc8961cdbe323cfc6d795267e5653f848193c" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Software Engineering",
+      "cities" : [ "Dadri" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication" ],
-      "confidence" : "medium"
+      "skills" : [ "Manual Testing" ],
+      "impliedSkills" : [ "DSA", "OOP", "Git", "Test Automation" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -3113,24 +2843,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "340e6ae225dd1992167ced804177629973dd818d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Verna" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication", "Project Management", "Customer Service" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "34229439f40a372768e59b45000cf84111e4aaa4" : {
     "tags" : {
       "inIndia" : "yes",
@@ -3145,6 +2857,24 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Embedded Systems", "Electronics", "Project Management" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "345584a74af804932ec48340cc55473f72fbd9f6" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Software Engineering",
+      "cities" : [ "Remote" ],
+      "workMode" : "remote",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "JavaScript", "React", "HTML/CSS", "Git" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -3239,42 +2969,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "3593910f05f613da7bffe1dfc26b462bab4e428f" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Navi Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Supply Chain", "Customer Service", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "3596f882ae1b63e35dbe1cda5b710c21f6d3bd90" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Jaipur" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication", "Customer Service" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "35b676ac4a3671843ae8cb4e29857b57bb39c83d" : {
     "tags" : {
       "inIndia" : "yes",
@@ -3311,24 +3005,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "367375a2bc2b3226d26b50c9a6f2f527d3e76817" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Content & Media",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 1,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Content Writing" ],
-      "impliedSkills" : [ "SEO", "English Fluency", "Social Media" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "3678357b66cacc72319a9035da0c68c1c640fedd" : {
     "tags" : {
       "inIndia" : "yes",
@@ -3343,24 +3019,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Supply Chain" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "368fc580cfcbe7a956965b9d71c97d76eb3ccff2" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Mumbai", "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : 37500,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -3383,6 +3041,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "36fae63137a34f7886d4f53e9f778d2f841e688e" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Software Engineering",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "DSA", "OOP", "System Design", "Git" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "3795b1ec93e6ab5f0a12af9ba8b83a8f5a266218" : {
     "tags" : {
       "inIndia" : "yes",
@@ -3398,6 +3074,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "37d7c1a1d177d464d3ae43542c075cdf9061f184" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Faridabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Healthcare" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -3473,6 +3167,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "38984e6b91ecda8666e3724e65df90b848b14371" : {
+    "tags" : {
+      "inIndia" : "no",
+      "role" : "Other",
+      "cities" : [ "Dubai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "38a819c79aab6455f3f8b548e559abacd2cc20f9" : {
     "tags" : {
       "inIndia" : "yes",
@@ -3509,24 +3221,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "393bf22c78abb2462da1212e9da443dfc33ba79b" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "393c04aad60402cb20aa30e5dab7039dc2353b69" : {
     "tags" : {
       "inIndia" : "yes",
@@ -3541,24 +3235,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Project Management", "Communication", "Data Entry" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "39d3fa108f917ec40b388b8b6972217c117ebace" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Consulting & Strategy",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Business Analysis", "Project Management", "Communication", "Data Analysis" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -3578,24 +3254,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "3b379616e8eb2d2cb678a59ff4984c3f809025e1" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Data & Analytics",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Excel", "SQL", "Data Analysis", "Power BI" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -3671,21 +3329,57 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "3d1e2ae17aeb2e4be7034c44eb756bb50d97c758" : {
+  "3d5fd4ef42a9eaf83cd92dd6ce9002bb41f2addf" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Customer Support",
+      "cities" : [ "Chennai" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
+      "jobType" : "full_time",
       "fresherFit" : "yes",
       "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "expMaxYears" : 1,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Communication", "English Fluency" ],
+      "impliedSkills" : [ "Customer Service" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "3d874f379dae29f30048c1f4fdb62b790c60fc71" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Consulting & Strategy",
+      "cities" : [ "Hyderabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ ],
-      "confidence" : "high"
+      "impliedSkills" : [ "Cybersecurity", "Communication", "Project Management" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "3e26349244ad10b6ccd4fc50bd98e49cc7b21ee6" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Kochi" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : 4,
+      "expMaxYears" : 4,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Communication", "Manufacturing", "Project Management" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -3779,24 +3473,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "3f0f342ea24da4ea18b444b950e1be1eb7b8cefa" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Kolkata" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "3f52a7f469a1292cde7ab981cf0992631308a954" : {
     "tags" : {
       "inIndia" : "yes",
@@ -3887,11 +3563,11 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "40e600d1d8f5bd20dbaea62bae5d7815437e9829" : {
+  "40eb3b6a7bdca11fa4eb4a067863dfaf7a49b1ff" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Customer Support",
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "unclear",
@@ -3899,26 +3575,8 @@
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Manual Testing", "Test Automation", "Git", "OOP" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "4112e6aefe1e8dd764bef8c1cdf17353d217b0de" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "onsite",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis" ],
+      "skills" : [ "English Fluency", "Communication" ],
+      "impliedSkills" : [ "Customer Service", "CRM" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -3938,42 +3596,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Communication" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "41b9fd0599989ca70549c620ec3b9387e81f0f0d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 2,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Operations", "Project Management", "Supply Chain" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "41c869fdb891a1bece9de67f132e5e067220218c" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Digital Marketing", "Content Writing", "Social Media", "SEO" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -4121,42 +3743,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "44b8794cdd6c5710ce14d50548912e99c1b2eb4b" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Cloud (AWS/Azure/GCP)", "Git" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "44e4696dce9a9de970fc017bf4e26af21cca34b0" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Data & Analytics",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Data Analysis", "Excel", "SQL", "Power BI" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "45306cb3d933bed5b39a532032dcc9d46c170fa3" : {
     "tags" : {
       "inIndia" : "yes",
@@ -4190,6 +3776,24 @@
       "skills" : [ "Android", "iOS" ],
       "impliedSkills" : [ "DSA", "OOP", "Git" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "4594333d14c3d4250555ca4a3ef3e8bc28ca7b10" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Mumbai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Data Analysis", "Excel", "Communication" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -4319,6 +3923,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "4785243dec51e3c489ccf45d43ccd885f6dc5cfc" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Jaipur" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : 1,
+      "expMaxYears" : 2,
+      "stipendMinInr" : 30000,
+      "stipendMaxInr" : 30000,
+      "skills" : [ "Sales", "Communication" ],
+      "impliedSkills" : [ "Lead Generation", "Negotiation", "CRM" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "47ba12f3e737ceb6636ba428cdf979000c86f75b" : {
     "tags" : {
       "inIndia" : "yes",
@@ -4337,20 +3959,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "47d0272078db04508511afc17f8690d852d46194" : {
+  "481e3fb64d4cef5ee54cb62d1bcae71735c0893d" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
-      "jobType" : "internship",
+      "role" : "Other",
+      "cities" : [ "Trichy" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
       "fresherFit" : "yes",
       "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : 20000,
+      "stipendMaxInr" : 20000,
       "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
+      "impliedSkills" : [ "Healthcare" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -4387,6 +4009,24 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Manual Testing", "Test Automation", "Git", "Linux" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "48d2326ee83b9559c5e1c0f3020814de63b04f3a" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "onsite",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 3,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Recruitment", "HR Operations", "Communication" ],
+      "impliedSkills" : [ "English Fluency" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -4445,6 +4085,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "49b111b4f574f8c0a19de0c14f48ce3600cad892" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Ghaziabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 1,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Recruitment", "Communication", "HR Operations" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "49c61c86b5ce0b8833e380aaf2cfb2f1ceeef9e2" : {
     "tags" : {
       "inIndia" : "yes",
@@ -4499,20 +4157,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "4a812ba509ad1965ddd81ddfcbfc46c98dd7cc89" : {
+  "4a940133b1fbc95c7caef6932d70ed5ed490468e" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Mumbai" ],
+      "role" : "Other",
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "no",
-      "expMinYears" : null,
+      "expMinYears" : 1,
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Sales", "Lead Generation", "Negotiation" ],
+      "impliedSkills" : [ ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -4532,24 +4190,6 @@
       "skills" : [ "English Fluency" ],
       "impliedSkills" : [ "Accounting", "Excel" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "4af6a5500369638d8e542d2bd1ff8c0a88ea3ead" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -4604,42 +4244,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Communication", "Operations", "Project Management", "Excel" ],
       "confidence" : "low"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "4b5876947badcb667a6b0f85a6ae91c1f425df5e" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Kolhapur" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Networking", "OOP", "System Design" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "4b657e7bd0c48bde85ef66cd5ed4c756c8692aee" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Guwahati" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "CRM", "Operations" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -4823,21 +4427,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "4e6463476722168d9e3a7047a77012bece7f8a15" : {
+  "4e4c509f7ac9c7dc6cd097612090f8a2e9aa8940" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Jaipur" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "role" : "Sales & Business Development",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "onsite",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ "SEO" ],
-      "impliedSkills" : [ "Communication", "Digital Marketing", "Social Media", "English Fluency" ],
-      "confidence" : "high"
+      "skills" : [ ],
+      "impliedSkills" : [ "Communication", "Sales", "Lead Generation" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -4874,24 +4478,6 @@
       "skills" : [ ],
       "impliedSkills" : [ ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "4f4f4e116298d643bc5925db361791e8b6053cd4" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Surat" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 1,
-      "expMaxYears" : 3,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -4949,24 +4535,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "51d1c016e7c634d3a06a087af4441ca66115e4d3" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "hybrid",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Data Analysis", "Operations" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "526e47b2e3994ae20c500c4a5cb1da941242463a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -4999,6 +4567,24 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Data Analysis", "Excel", "SQL" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "52c3ab970b6186d650e7876032535c0e9fdd9c14" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "AI/ML",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Machine Learning", "Data Analysis", "Python", "Statistics" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -5039,11 +4625,11 @@
     },
     "model" : "claude-code:claude-sonnet-5-5"
   },
-  "53473a81022cac89e772910ba3e3cd6a618498c5" : {
+  "534ba4c13d64fd87b52ce0fce9093074e361b025" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Software Engineering",
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "no",
@@ -5052,16 +4638,16 @@
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel" ],
-      "confidence" : "medium"
+      "impliedSkills" : [ "OOP", "System Design", "DevOps" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "5453b18e60e8ece21f5f4078c4bf5f1576a47765" : {
+  "53cf2c318272538f2477860cb3e2ca45721279f0" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Sales & Business Development",
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "unclear",
@@ -5070,8 +4656,8 @@
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Customer Service" ],
-      "confidence" : "medium"
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -5090,24 +4676,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Communication" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "548c0a5672afec106b499b8da1deea7aa095bc8a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "GST/Taxation" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -5309,24 +4877,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "58c74d5e41612a781f0180f1660d803d348b06e0" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "AI/ML",
-      "cities" : [ "Pune" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Python" ],
-      "impliedSkills" : [ "Machine Learning", "Data Analysis", "Statistics", "SQL" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "5917e8df9cd013a8cf307609b16c399b817ec99c" : {
     "tags" : {
       "inIndia" : "yes",
@@ -5399,24 +4949,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "5ac0c01faece44ac878f81a5f06e904eb68df070" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Design",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Graphic Design" ],
-      "impliedSkills" : [ "UI/UX Design", "Figma", "Adobe Photoshop" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "5af06ae409e8e4a536d1b002922203bed6aef080" : {
     "tags" : {
       "inIndia" : "yes",
@@ -5467,24 +4999,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Supply Chain", "Operations", "Excel" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "5c620f17d354f3bddc42651bf2750a39b79e35ac" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Erode" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Business Analysis", "Project Management", "Operations" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -5561,24 +5075,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "5db5e772b5ac554dfbb51c51a26770b95e3b1482" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : 1,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Digital Marketing", "Communication", "Project Management", "SEO" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "5e0caf05597d1ea2cefe20d31780bad0c8886f23" : {
     "tags" : {
       "inIndia" : "yes",
@@ -5615,6 +5111,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "5e7e651635787dddf799f6255fcb17a3705a8ed6" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Finance & Accounting",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Accounting", "Excel", "GST/Taxation", "Financial Analysis" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "5ee496c2acb23cb99f7087b00e66ecb067355feb" : {
     "tags" : {
       "inIndia" : "yes",
@@ -5630,6 +5144,42 @@
       "skills" : [ "Graphic Design" ],
       "impliedSkills" : [ "UI/UX Design" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "5eff4edf051be6e00b938b14cdf9165c61a81a15" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "AI/ML",
+      "cities" : [ "Coimbatore" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Data Analysis", "Machine Learning" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "5f1fd1dafd1ad7e7613cd218bcd7888f62e368f3" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Hyderabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Communication", "Sales", "Lead Generation", "Cold Calling" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -5669,24 +5219,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "6063c4ecabe06e44d2d0229de78b3304260877fe" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "hybrid",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "Communication", "Project Management", "HR Operations" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "6091653fd53b4ffe3c70edff5e477bc75720a6f6" : {
     "tags" : {
       "inIndia" : "yes",
@@ -5705,60 +5237,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "60ca4458072521425b308c515d70cf7d50493909" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Raipur" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Data Analysis", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "60d5211daa2e8493bfdf8563ff99e37d7f50ebf6" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Ahmedabad", "Surat", "Vadodara", "Rajkot" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : 0,
-      "expMaxYears" : 5,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "612e78ee4907c93bd4f71506534a7ebb2d768fdf" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Mechanical Design", "AutoCAD" ],
-      "confidence" : "medium"
-    },
-    "model" : "claude-code:claude-sonnet-5-5"
-  },
   "618996ee24954f64dae155bcba0fc586114edc11" : {
     "tags" : {
       "inIndia" : "yes",
@@ -5773,6 +5251,42 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Data Analysis", "Excel", "Communication" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "624f42206e490a333af74263889dcf8568a384bb" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Design",
+      "cities" : [ "Chennai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : 1,
+      "expMaxYears" : 3,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "62d081da04cf9ad2af0a5b0fd703756639ac3227" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Software Engineering",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Manual Testing", "Test Automation", "DSA", "OOP" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -5903,6 +5417,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "645daa99756e3382268c211db9192d57faeba90d" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Software Engineering",
+      "cities" : [ "Hyderabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Java", "OOP", "System Design", "Git" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "64d846bb8efd4a096d5727d6179e1546547467d7" : {
     "tags" : {
       "inIndia" : "yes",
@@ -5935,42 +5467,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git", "SQL" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "657809443aa584b2fc2393de347213d15f898937" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Sales", "Communication" ],
-      "impliedSkills" : [ "Digital Marketing", "Lead Generation", "English Fluency", "Social Media" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "657ac0ae3ef88e382a8ee23a5a8f1d222261c226" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -6011,21 +5507,21 @@
     },
     "model" : "claude-code:claude-sonnet-5-5"
   },
-  "66a26b4df20e928a10ea6acc8c96ec0ccc24826c" : {
+  "665e5c57d1c0652ab61700c8ee7bb76c542af2d6" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Sales & Business Development",
+      "role" : "Operations",
       "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Sales", "Lead Generation", "Customer Service" ],
-      "confidence" : "high"
+      "impliedSkills" : [ "Operations" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -6043,24 +5539,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "66fab7125b527c6f375eb0f1a22e1e9eac418abe" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Kolkata" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 1,
-      "stipendMinInr" : 16000,
-      "stipendMaxInr" : 18000,
-      "skills" : [ "Excel", "English Fluency" ],
-      "impliedSkills" : [ "Communication", "Operations" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -6155,6 +5633,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "690d47fadd3692cc134c1164c861f923ec8a7dc3" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Finance & Accounting",
+      "cities" : [ "Mumbai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Accounting", "Excel" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "6930261ccb8f81fa444612b7e64c5f34c03b3f66" : {
     "tags" : {
       "inIndia" : "yes",
@@ -6170,24 +5666,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "6949294068f237eff89fab723ac066a297bd70a8" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -6245,21 +5723,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "69e38e58500246ec57e1bb708d74345d8e5317d1" : {
+  "6abc4ad7df7fa79b47fe0911a60079f7d5223789" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Chennai" ],
+      "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
-      "confidence" : "high"
+      "skills" : [ "Recruitment" ],
+      "impliedSkills" : [ "HR Operations", "Communication" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -6314,42 +5792,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Data Analysis", "Research" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "6bc701bca734426ba385af1e5f9b080b001c7e7f" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : 28750,
-      "stipendMaxInr" : 30417,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication", "Project Management" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "6bd6ab01723309dee643bbc4a55e9742ea4a8281" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Bhopal" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Teaching", "Communication" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -6443,24 +5885,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "6d17d978f4cc12400311fa01decd5a9d0ab35e25" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Pune" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "Data Entry" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "6d1928d87440c0a45d67d4dcf3ff8530275aad4c" : {
     "tags" : {
       "inIndia" : "yes",
@@ -6515,24 +5939,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "6e4ca6a2fd7d0b202cfd700c49bcae41a3d2caa0" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : 15000,
-      "stipendMaxInr" : 15000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "6e4d4b20451a8b6b47163d6995a821beee0de4ca" : {
     "tags" : {
       "inIndia" : "yes",
@@ -6566,24 +5972,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Customer Service" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "6e6b45c1a7a91db3484a24723deda8aad78136f5" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -6623,21 +6011,57 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "6fc309b158816094b3ef63274cc8213cce5d32df" : {
+  "7078fb69a3f87de90503df31e3546670390d95b2" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "AI/ML",
-      "cities" : [ "Gurugram" ],
-      "workMode" : "unknown",
+      "role" : "Finance & Accounting",
+      "cities" : [ "Mumbai", "Thane" ],
+      "workMode" : "onsite",
       "jobType" : "full_time",
       "fresherFit" : "no",
+      "expMinYears" : 1,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Accounting", "Excel" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "7097c3460290b8bccabdfbd65e21c30875f0c934" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Data & Analytics",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
       "expMinYears" : null,
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Python", "Machine Learning", "Data Analysis", "Statistics" ],
+      "impliedSkills" : [ "Excel", "SQL", "Data Analysis", "Power BI" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "7098a7ffcb1995ae2c4e34e117e14351a1e20f66" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Pune" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Manual Testing" ],
+      "impliedSkills" : [ "Operations" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -6677,6 +6101,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "71ee8b619969b70b36102acc62db5937fae85e72" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Mysuru" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Manufacturing" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "71fcd6dc0b97ccca596e3517a84f52bcffbf12e2" : {
     "tags" : {
       "inIndia" : "yes",
@@ -6691,24 +6133,6 @@
       "stipendMaxInr" : null,
       "skills" : [ "SEO", "Content Writing", "Digital Marketing" ],
       "impliedSkills" : [ "Social Media", "Communication", "Email Marketing", "Market Research" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "7202141ccc0734d9e2dbf8ab8dfb75ccb40d62bb" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication", "Project Management" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -6767,24 +6191,6 @@
     },
     "model" : "claude-code:claude-sonnet-5-5"
   },
-  "72c3f7648b8da91298e6a70dd6512414d6783c9d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "73df43e106fc67b530689b4fb74e8de172d34833" : {
     "tags" : {
       "inIndia" : "yes",
@@ -6839,20 +6245,20 @@
     },
     "model" : "claude-code:claude-sonnet-5-5"
   },
-  "74a0a94dddce122a3e129ad80d8413214fdc5dc5" : {
+  "74ad610ec085e470ad9094d3a31aa91836bb99b3" : {
     "tags" : {
       "inIndia" : "yes",
       "role" : "Other",
-      "cities" : [ "Delhi" ],
+      "cities" : [ "Doddaballapura" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 1,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
+      "impliedSkills" : [ "Manufacturing", "Operations", "Communication" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -6889,6 +6295,24 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Business Analysis", "Project Management", "Communication" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "767174114d555b531b408f2191f813ff4b8e1ec8" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "AI/ML",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Machine Learning", "Python", "Data Analysis", "Statistics" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -7001,6 +6425,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "779aeb08dbf6ee684a9c8b699cb6385ea7b61489" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Rewari" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "77b212b02e4733a6223e9ad6a95136f3286b1eb3" : {
     "tags" : {
       "inIndia" : "yes",
@@ -7055,39 +6497,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "780f34dc44cc4d21badd6548dec8056cdd84140c" : {
+  "78999c177d11333a0b3117e6eef51172903a0732" : {
     "tags" : {
       "inIndia" : "yes",
       "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
-      "jobType" : "full_time",
+      "jobType" : "internship",
       "fresherFit" : "yes",
       "expMinYears" : 0,
       "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Manual Testing", "Test Automation", "Git", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "78297dbccbe820cacc384e7cb82b3217bc5af315" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Customer Service", "Communication" ],
-      "impliedSkills" : [ "CRM", "Operations" ],
-      "confidence" : "medium"
+      "impliedSkills" : [ "DSA", "OOP", "Git" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -7142,60 +6566,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git", "SQL" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "79730cdaaf9a69ab68b334855a2ecd9aa5bb62ff" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "79c708cc744152c0f89b85a81f2d0b6b785e6eba" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Dadra And Nagar Haveli" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Manufacturing", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "79f5646d7b535a5bb7edb6e0479edabe917bef99" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : 20000,
-      "stipendMaxInr" : 25000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -7307,29 +6677,11 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "7ce88380801083a36bf32145200fcaf28648af9f" : {
+  "7d95e9bf78dbd85c1e47bce45a880824d9c2cb10" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "System Design", "Git" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "7d90a4909cc7e99c86d3086f0ca907d223ca2e61" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Bengaluru" ],
+      "role" : "Sales & Business Development",
+      "cities" : [ "Rajkot" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "unclear",
@@ -7337,8 +6689,8 @@
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ "Embedded Systems", "IoT", "C", "C++" ],
-      "impliedSkills" : [ "Electronics" ],
+      "skills" : [ ],
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -7415,24 +6767,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "7f17ea69ba9a7fca833cdff2026412b3073b98a1" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Kannur" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Customer Service" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "7f54231781551b45aac6257d516da7bc0b262575" : {
     "tags" : {
       "inIndia" : "yes",
@@ -7447,24 +6781,6 @@
       "stipendMaxInr" : null,
       "skills" : [ "GST/Taxation" ],
       "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "7f70191664fc6efb9f934aa630f7cb0ed7f7d96e" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Product Management",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Business Analysis", "Project Management" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -7523,24 +6839,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "813111c006dc2a740fa1a8211ec28b694a62034c" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 1,
-      "expMaxYears" : 3,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "81678da58c8cda445eda85ae25339ac80a438f9b" : {
     "tags" : {
       "inIndia" : "yes",
@@ -7595,24 +6893,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "8225fb174e2d3299c11d2907372a3bf5473ee677" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "82cddbca1c737f1413c7b7820aade4928b4e052a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -7649,42 +6929,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "835bb664ddc8f9129640bf9f5708f5215233ffa9" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 4,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Communication", "Sales" ],
-      "impliedSkills" : [ "Lead Generation", "Negotiation", "CRM", "Customer Service" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "83a1492c89d3e8eb1c7fc8e3d8afc7fff3a38272" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication", "CRM" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "83e59fc4ef7d7d83b83b436ae7ed03b9ffa7feac" : {
     "tags" : {
       "inIndia" : "yes",
@@ -7700,6 +6944,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Supply Chain", "Communication", "Customer Service" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "83f5c037ff60e5a6aab5330587d869199feba3a3" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Delhi" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Project Management", "Customer Service" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -7757,21 +7019,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "84e9bd7522b5e7ae4bee5b7af0307189ae08c520" : {
+  "846ee6124b5281b6eba0a8aa33dd83f719365cb9" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Other",
+      "cities" : [ "Mysuru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git", "SQL" ],
-      "confidence" : "medium"
+      "impliedSkills" : [ ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -7789,42 +7051,6 @@
       "stipendMaxInr" : null,
       "skills" : [ "Accounting", "Excel" ],
       "impliedSkills" : [ "Financial Analysis", "GST/Taxation", "MS Office", "Operations" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "85428244355c8743fb59f158221141517b83b960" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication", "Operations" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "85656968a46876cd5c054a66c1e14f44058d62a9" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Networking", "IoT", "Project Management", "Operations" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -7862,24 +7088,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Excel", "SQL", "Data Analysis", "Power BI" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "86c48b279bc7286a60df2665faec7fc3698ed603" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Surat" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Market Research" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -7955,24 +7163,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "88ab343de124408134bd0cfb7e9be873eb6e34cd" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "SEO" ],
-      "impliedSkills" : [ "Communication", "Digital Marketing", "Social Media", "Content Writing" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "88be89a974be6a0e95f94469025da79b4152592a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -8009,6 +7199,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "88c28af9969424333b1889a30e8a4fcdc253ecd0" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Chennai" ],
+      "workMode" : "hybrid",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Communication", "Business Analysis" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "890c0516478328372982677a843101a6ceaba225" : {
     "tags" : {
       "inIndia" : "yes",
@@ -8024,6 +7232,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
       "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "89274bce388c6992a68bd49e23765fe643970c71" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Finance & Accounting",
+      "cities" : [ "Gurugram" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Accounting", "GST/Taxation" ],
+      "impliedSkills" : [ "Excel", "Data Entry" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -8045,20 +7271,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "8951e78e523bcc27dd5cc07dde5168afa6c3f267" : {
+  "89749edd4da51f757fed2df40eaf6412430aa4b9" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
+      "role" : "Other",
+      "cities" : [ "Mumbai" ],
+      "workMode" : "onsite",
       "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
+      "impliedSkills" : [ "Operations" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -8099,6 +7325,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "89dfe6213073f91e4e5c175ce63c4ae2bd39c0a7" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Ahmedabad" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Mechanical Design" ],
+      "impliedSkills" : [ "Operations", "Supply Chain" ],
+      "confidence" : "low"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "89eb94f9474383ec40f8d1ac1f144896d7f4ec5b" : {
     "tags" : {
       "inIndia" : "yes",
@@ -8135,38 +7379,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "8a4b99375690b1cecca2e2b4120004818db00565" : {
+  "8a8d5d45bfe4f0d7321d176e8aa2d0934de86325" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "onsite",
+      "role" : "Consulting & Strategy",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Accounting" ],
-      "impliedSkills" : [ "Excel", "Financial Analysis", "GST/Taxation", "MS Office" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "8bad385e16efb46bbe7a876d87c8d9115a9a83ec" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Gurugram" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
+      "fresherFit" : "no",
+      "expMinYears" : 10,
+      "expMaxYears" : 14,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Data Entry", "MS Office" ],
+      "impliedSkills" : [ "Operations", "Supply Chain", "Project Management", "Communication" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -8207,60 +7433,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "8c5b88fa3047de011986d84b0713ae54af094927" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Kolkata" ],
-      "workMode" : "hybrid",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 2,
-      "stipendMinInr" : 15000,
-      "stipendMaxInr" : 20000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "CRM" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "8cfa92d4e5aa73903d9e38788b5e1af61b299521" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "MS Office" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "8d08e1f583a1f7f393913ddbf05c0b9677978a1c" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Design",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "UI/UX Design", "Figma", "Adobe Photoshop", "Graphic Design" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "8d39290c02ace875b9b4571afdedc65e22c5c7d1" : {
     "tags" : {
       "inIndia" : "yes",
@@ -8279,12 +7451,12 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "8dcbb371011ab7ba6ebc03ef9a155ec42d2d3d96" : {
+  "8d3f314e3424bb5ee8a7ca869b661d7336f76d80" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Hyderabad", "Gandhinagar" ],
-      "workMode" : "unknown",
+      "role" : "Marketing",
+      "cities" : [ "Ahmedabad" ],
+      "workMode" : "onsite",
       "jobType" : "full_time",
       "fresherFit" : "unclear",
       "expMinYears" : null,
@@ -8292,7 +7464,7 @@
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis" ],
+      "impliedSkills" : [ "Sales", "Communication" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -8312,24 +7484,6 @@
       "skills" : [ "Accounting" ],
       "impliedSkills" : [ "Excel", "GST/Taxation", "Financial Analysis" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "8e37dd4b22c0db6adde48bb141cdc029afe6959b" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Varanasi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -8383,24 +7537,6 @@
       "stipendMaxInr" : 30000,
       "skills" : [ ],
       "impliedSkills" : [ "Excel" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "8e98ce4231254b84ce831725c3267230486d233d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git", "Java" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -8495,21 +7631,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "8fe3bffd2691a58992fa534112b378aa660a1083" : {
+  "90085708c602187d2c004b68f84cf052c59f510d" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Content & Media",
+      "role" : "Customer Support",
       "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
+      "jobType" : "full_time",
       "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Content Writing", "SEO", "English Fluency", "Copywriting" ],
-      "confidence" : "high"
+      "impliedSkills" : [ "Customer Service", "Communication", "English Fluency" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -8564,24 +7700,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "9127214aa0d5c92062b48eb87da61ae8dfbc0dff" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : null,
-      "stipendMinInr" : 20000,
-      "stipendMaxInr" : 23000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Project Management", "Communication", "Supply Chain" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -8675,6 +7793,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "935d3727d000679d85253847815be4efea25d8d9" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Marketing",
+      "cities" : [ "Surat" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 3,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Lead Generation", "Communication" ],
+      "impliedSkills" : [ "Sales", "CRM", "Negotiation" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "93f622b0b936779665965bcdc5cee7fd3b1741cc" : {
     "tags" : {
       "inIndia" : "yes",
@@ -8747,78 +7883,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "948e395b7d3dea6686eab01dfe32607243b14c0e" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "94b81a046ca7f412fa1fd81ace6f7877443e1ec8" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 15,
-      "expMaxYears" : 25,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Supply Chain", "Project Management" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "94cc98d6a3814304cb413ae2803c40c120514524" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Jamshedpur" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : 14500,
-      "stipendMaxInr" : 14500,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "95407953342760c51519e0dbe556de090a396848" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "9546727684abb672d8fe08241cd588135178638c" : {
     "tags" : {
       "inIndia" : "yes",
@@ -8855,24 +7919,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "9613b285dc6676121b0b66a18c0c970cc9e52f11" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Gurugram" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Project Management", "Communication", "Supply Chain" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "961932a27b10c616b4f9c890f8e10cce2f24e01a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -8887,24 +7933,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git", "SQL" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "965d8d3471cb9210ddd553d4f5ee31b37b6371a9" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Data & Analytics",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Excel" ],
-      "impliedSkills" : [ "Data Analysis", "SQL", "Power BI", "Communication" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -8942,24 +7970,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "SEO", "Social Media", "Content Writing", "Communication" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "9695fcff1b83d1d1faeaeaa3113ff9086a84613e" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -9017,24 +8027,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "96f45f59d789a32fecce53f76fbc60b25e24071f" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Ahmedabad" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : 26000,
-      "stipendMaxInr" : 38000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication", "English Fluency" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "972524cef7151979820f94745cc986f828a7e5ee" : {
     "tags" : {
       "inIndia" : "yes",
@@ -9049,24 +8041,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "97337b4a9bce70094b03c8385b0fa34267786dbc" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -9089,6 +8063,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "97bbd6d39eea291beb5ff0e20b90d0fbd4a14178" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Ahmedabad" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Recruitment", "HR Operations", "Communication" ],
+      "impliedSkills" : [ "English Fluency" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "985bc716c237c38f9b9b5bf5547920744a3df065" : {
     "tags" : {
       "inIndia" : "yes",
@@ -9103,24 +8095,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Project Management", "Supply Chain", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "986c3b8d05b82ce1364ef1ce2f3b7b47f5c46fab" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Thiruvananthapuram" ],
-      "workMode" : "onsite",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Digital Marketing", "Social Media", "SEO", "Content Writing" ],
-      "impliedSkills" : [ "Communication", "Email Marketing", "Copywriting" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -9161,24 +8135,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "98b54bf02d8fc5d8326e6b8f920ee2ed4cbc4f9a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "9992ae818f3e86621c0bdd98335f728b56112b20" : {
     "tags" : {
       "inIndia" : "yes",
@@ -9212,42 +8168,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "9a337b0af72a84a7f57b38af500606db15280b3a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "AI/ML",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Machine Learning", "Data Analysis", "Statistics", "Python" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "9a85b8dcc89e0a5a7073727000d620c48e41681b" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "GST/Taxation" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -9305,42 +8225,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "9bd385260ea253441fb20b897bf4a725ea7441cd" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "9c02a2051b1badd62a7cbd2e47b29590721041f4" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "9ce2a30a4d84d084b9b3404a71ce6b542cf8807b" : {
     "tags" : {
       "inIndia" : "yes",
@@ -9359,21 +8243,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "9d0c414257c395d7606f9c67016aa6e5e752d06a" : {
+  "9d3460eb08ace120797259cd3b411753605a772b" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
+      "role" : "Other",
       "cities" : [ "India (unspecified)" ],
       "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
       "expMinYears" : null,
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Linux", "Git", "Customer Service", "Communication" ],
-      "confidence" : "medium"
+      "impliedSkills" : [ ],
+      "confidence" : "low"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -9395,24 +8279,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "9e2d0d31757374d140b2da127f123f7fc76bdfae" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Content & Media",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Content Writing", "Social Media" ],
-      "impliedSkills" : [ "SEO", "English Fluency" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "9f2370cf32bc1bee477f8c511c27c5b6cefe6312" : {
     "tags" : {
       "inIndia" : "yes",
@@ -9431,20 +8297,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "9f3bdc874b8e9da2e9d81d3057dfe5c88d125c20" : {
+  "9f663e7802a48afbd51d7c29b8f825526fca67bf" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
+      "role" : "Operations",
+      "cities" : [ "Gurugram" ],
+      "workMode" : "hybrid",
       "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
+      "impliedSkills" : [ "Operations", "Communication", "Excel", "Project Management" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -9701,24 +8567,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "a476d01cd7190f32bdc36c14c05248f1c57e6c11" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Content & Media",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Content Writing", "English Fluency", "Communication", "Copywriting" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "a4d6c458db35fcb749ea4eac3bdba8c8f1837962" : {
     "tags" : {
       "inIndia" : "yes",
@@ -9917,6 +8765,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "a9243de08ad53a30d76d8c2d813775fead5db56c" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Consulting & Strategy",
+      "cities" : [ "Mumbai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Business Analysis", "Accounting" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "a93f76a7417816cc68d22d32209e27369b39e31a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10025,24 +8891,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "ab8f05349445b3dc673b9867859548b8db146ca6" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 1,
-      "expMaxYears" : 3,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Networking" ],
-      "impliedSkills" : [ "Communication", "Sales" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "ac66f929fe81ba42f74acb7babc27db2f88398b9" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10075,24 +8923,6 @@
       "stipendMaxInr" : 40000,
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "acaf0282431ce48da4dd710d3968e54e11fe18cc" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Pune" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Digital Marketing", "SEO", "Content Writing", "Social Media" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -10187,24 +9017,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "ae6b00d9402981c02eda0776bbe70b4cc2fb886b" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Product Management",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Project Management", "Data Analysis", "Supply Chain" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "ae74305f3dc6c26a53d147c2e508c8846e2be385" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10241,21 +9053,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "af00415c91f0f97e56899c69c2c5d842fde39ae7" : {
+  "af2c70f3cb105f1ba77af244a0a3eeed97d08c14" : {
     "tags" : {
       "inIndia" : "yes",
       "role" : "Other",
       "cities" : [ "India (unspecified)" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ ],
-      "confidence" : "high"
+      "impliedSkills" : [ "Communication", "Customer Service" ],
+      "confidence" : "low"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -10291,24 +9103,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Machine Learning", "Data Analysis", "Python", "Statistics" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "aff8a66a2871caa37b7072eeea119224fe579f7d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Customer Service" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -10421,24 +9215,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "b37841f6d7fb9b79ed22bc4b4ee5acafcb4c8617" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Customer Service" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "b3a7402e6fe6763d8b0422cc2c60ddb69421af67" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10475,6 +9251,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "b3cefa737084e8524fb599aecc99b6890288d0b5" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "remote",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : 7000,
+      "stipendMaxInr" : 8000,
+      "skills" : [ "Recruitment" ],
+      "impliedSkills" : [ "Communication", "HR Operations" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "b3e682e8bffc53ead4b3a99c5bd5a61d72865201" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10489,6 +9283,24 @@
       "stipendMaxInr" : 25000,
       "skills" : [ "Java", "DSA", "Python", "React", "Node.js", "MongoDB" ],
       "impliedSkills" : [ "Teaching", "Communication", "OOP" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "b3ee23db753781c2fd3349ce75f147f43143897d" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Software Engineering",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "IoT", "Embedded Systems" ],
+      "impliedSkills" : [ "DSA", "OOP", "Git" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -10529,24 +9341,6 @@
     },
     "model" : "claude-code:claude-sonnet-5-5"
   },
-  "b4d2d16904e618f86c545ec8d329527b045122c9" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "b4e506da553ead310fef101b2fd3c9845d28f2e2" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10579,24 +9373,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Data Analysis", "Excel", "SQL", "Power BI" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "b5055d7af996d27a7622b9eb0a63f3b3ffbed674" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Operations" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -10727,6 +9503,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "b6b904f35938bc87f7d1d1ce0ca203ee30752a57" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Surat" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : 1,
+      "expMaxYears" : 3,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "b6f2e7ac8262483f77fd562d16ccb8f046b0d9ac" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10742,6 +9536,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "b6fcd0a79d718ca435c5454de61251dd4c19dbbf" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Delhi" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Healthcare" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -10781,24 +9593,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "b75adb1e9f924ecd35d235c818a571a646c75303" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : 21000,
-      "stipendMaxInr" : 25000,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "b7a85afaf0e9688037f7701a8af5b7283f4c5542" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10831,6 +9625,24 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Data Analysis", "SQL", "Excel", "Power BI" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "b7be882986f8686043fa125d9acd04211aa1b899" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Delhi" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Communication", "Sales", "Lead Generation", "Negotiation" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -10907,42 +9719,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "b9858a456d6ad23ce570cffc337f7bac5b98644a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "b9c9fee1a020d3ec742fb886673c514555418617" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication", "Project Management", "Data Entry" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "b9cdc93004b3f1d6645beea3d9a3ec0fb9e5b9e2" : {
     "tags" : {
       "inIndia" : "yes",
@@ -10978,24 +9754,6 @@
       "confidence" : "medium"
     },
     "model" : "claude-code:claude-sonnet-5-5"
-  },
-  "b9f1c40395ae6805213d5631893ec9935a6c50db" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Noida" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 2,
-      "stipendMinInr" : 1517,
-      "stipendMaxInr" : 2500,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Customer Service" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
   },
   "ba05a2e40f36cf68d52ef52725e7c7e77dec1e6b" : {
     "tags" : {
@@ -11047,24 +9805,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "OOP", "DSA", "Git", "Cloud (AWS/Azure/GCP)" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "baa04c1d6937979b088eba2e04f104e39208227b" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -11195,11 +9935,11 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "be683c8dfd3345680c78e2148d14cae375471937" : {
+  "beecb982a4da11c808df75a8f035d9d94f3b9fdd" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Consulting & Strategy",
-      "cities" : [ "Hyderabad", "Chennai", "Thiruvananthapuram" ],
+      "role" : "Sales & Business Development",
+      "cities" : [ "India (unspecified)" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "no",
@@ -11208,25 +9948,7 @@
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Project Management" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "be696d356e670ef53262ffe9a4b106990dc1a0e5" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Jaipur" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ ],
+      "impliedSkills" : [ "Sales", "Communication", "Project Management" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -11375,20 +10097,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "c23f09c984104be3add23da4e1e826b17600a85f" : {
+  "c21cfe7c4b5ba67203a530355e2113f05ecc4da2" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "HR & Recruiting",
+      "role" : "Sales & Business Development",
       "cities" : [ "India (unspecified)" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
+      "jobType" : "full_time",
       "fresherFit" : "yes",
       "expMinYears" : 0,
       "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -11411,60 +10133,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "c28d4679a032ba1ceb89daaf4e846a467c8c323f" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Alwar" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Teaching", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "c2a259cb50f6d400c2d0dba24242b797c6906e4a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Data Entry", "Communication", "Project Management" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "c3424d75ac5d8eb11dc3daaeacd778a9f2b9a353" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "c3974d2f1a1c734dcfa1721d9691b57bfc7b3927" : {
     "tags" : {
       "inIndia" : "yes",
@@ -11479,6 +10147,24 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Data Analysis", "Communication" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "c3ab9529e737118a896f5477b3af2e7323e91076" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Surat" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Legal" ],
+      "impliedSkills" : [ "Accounting", "Communication" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -11519,24 +10205,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "c40850d692b5a69cefbb5702b5ffd31523edf166" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "C#/.NET" ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "c41af69d841e5d61b6a1e18b931e28f095fe2bcf" : {
     "tags" : {
       "inIndia" : "yes",
@@ -11552,24 +10220,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Communication", "Excel" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "c5ac7b29ade89358acd08e5fcf313c9c0e56aad0" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Data & Analytics",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "hybrid",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Data Analysis", "Excel", "Power BI", "SQL" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -11591,20 +10241,38 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "c5e8ce4028fd8ba96b67efa1e65755ebf0ca2aea" : {
+  "c60ab673777065793f74d35b61f25e7581dbb7be" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Consulting & Strategy",
+      "role" : "Other",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Manufacturing" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "c61a97782e9fe4f87fb3ddc5ea5b30cdc61a92aa" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Data & Analytics",
       "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "no",
+      "fresherFit" : "unclear",
       "expMinYears" : null,
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Project Management", "Business Analysis", "Communication" ],
+      "impliedSkills" : [ "Data Analysis", "SQL", "Excel", "Power BI" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -11681,78 +10349,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "c721d6f998a090335cc364cf5a1d0142cc12357e" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Gurugram" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "c7280f71444571b554f842d8d75ef5e413517017" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "c7e5dbe4aefc2cec21bba8c779be6a3baf85611c" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Payroll", "Communication" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "c83db340d137df1c6a5e91d92441cb723aa4a131" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Kakinada" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "c89331d6d1249d0bd7b0e95970ef0d36968380ef" : {
     "tags" : {
       "inIndia" : "yes",
@@ -11789,24 +10385,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "c98eb628511fa721c4c95e77ef3bd9559092d4ea" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "DSA", "OOP", "Git" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "c98fd9a0ca4b131c6b3ce4e959132d3907a7479a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -11825,6 +10403,42 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "c9c4a9caa2b7050301e6c3bd4e268e858f770830" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Chennai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "ca4010e876f1f2a5e72efec076ed718c458261bc" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Navi Mumbai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : 4,
+      "expMaxYears" : 4,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Communication", "Manufacturing", "Project Management" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "cb591682e4f2e64b9aefa48285232f645e4f2751" : {
     "tags" : {
       "inIndia" : "yes",
@@ -11839,24 +10453,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Accounting", "Financial Analysis", "Excel", "GST/Taxation" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "cb6b87b1f609031d03c05e64ae93cca716b5d9b0" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 1,
-      "stipendMinInr" : 29166,
-      "stipendMaxInr" : 37500,
-      "skills" : [ "English Fluency" ],
-      "impliedSkills" : [ "Customer Service", "Communication" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -11915,39 +10511,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "cc6c9b95b0e4530d788e1ce68b79ba1974ade1d1" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : 15000,
-      "stipendMaxInr" : 15000,
-      "skills" : [ ],
-      "impliedSkills" : [ "SEO", "Social Media", "Content Writing", "Communication" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "cca8d06bba93884c0ec5585eff1ad21a3a1b4852" : {
+  "cc3f6c421989f0a4187d8ff1404180e0b717b93f" : {
     "tags" : {
       "inIndia" : "yes",
       "role" : "Other",
-      "cities" : [ "India (unspecified)" ],
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ ],
-      "confidence" : "high"
+      "impliedSkills" : [ "Healthcare" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -12005,24 +10583,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "ce3391751b7d05960b43be3cc8cb8d27beb5070c" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Surat" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : 1,
-      "expMaxYears" : 3,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Project Management", "Communication", "Operations", "Data Analysis" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "ceae8edf3ebb389f839ed17ecb6a4d149434c0a0" : {
     "tags" : {
       "inIndia" : "yes",
@@ -12038,24 +10598,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "ced76c579952aee45610955e465258623612c1d6" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Kharagpur" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -12145,6 +10687,24 @@
       "stipendMaxInr" : null,
       "skills" : [ "Cybersecurity" ],
       "impliedSkills" : [ "Research", "Communication" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "d07a819df26274a9353680caa65440526af77032" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Software Engineering",
+      "cities" : [ "Gurugram" ],
+      "workMode" : "unknown",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Manual Testing" ],
+      "impliedSkills" : [ "Git" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -12293,6 +10853,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "d3a059cc28375cf369d74d61f6618e8bcb4234b2" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "CRM" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "d3a3ab0dffb14a790d0869dc3ae6c70212e402f3" : {
     "tags" : {
       "inIndia" : "yes",
@@ -12308,6 +10886,42 @@
       "skills" : [ ],
       "impliedSkills" : [ "Manufacturing" ],
       "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "d3c2b7d7b882911811dedb17ebce3f52f371dfbf" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "AI/ML",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Machine Learning", "Python", "Deep Learning", "Data Analysis" ],
+      "confidence" : "low"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "d4bc1ee65725d00c514b13fc33858b9ae5953c91" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Mumbai" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Communication", "Data Entry", "MS Office" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -12365,56 +10979,20 @@
     },
     "model" : "claude-code:claude-sonnet-5-5"
   },
-  "d5f9e42b831bcd2eadee389284738bc82469901a" : {
+  "d61ffcfd383db29fd58adcb03eda1ef82fed35c9" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Mumbai" ],
+      "role" : "Other",
+      "cities" : [ "India (unspecified)" ],
       "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Communication", "Data Entry" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "d628be21baf1d44b12634c2f8bec71dded3a7b57" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Remote" ],
-      "workMode" : "remote",
       "jobType" : "full_time",
       "fresherFit" : "no",
       "expMinYears" : null,
       "expMaxYears" : null,
-      "stipendMinInr" : 333333,
-      "stipendMaxInr" : 333333,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Lead Generation", "SEO" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "d62c1ad3636f2a731d76093c6563a45c71aac35e" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Data & Analytics",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ "Power BI", "SQL" ],
-      "impliedSkills" : [ "Data Analysis", "Data Engineering", "Business Analysis", "Excel" ],
+      "skills" : [ ],
+      "impliedSkills" : [ "Healthcare" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -12473,6 +11051,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "d7d1c7e975b5c988089239aaf1dd39d31b61d84c" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Operations",
+      "cities" : [ "Vadodara" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "English Fluency" ],
+      "impliedSkills" : [ "Communication", "Customer Service", "Operations", "MS Office" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "d87323ef78a07c878e824758c930393dd92a396a" : {
     "tags" : {
       "inIndia" : "yes",
@@ -12505,24 +11101,6 @@
       "stipendMaxInr" : 16000,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Communication", "Customer Service" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "d8e647eb23f34e7c14557f5f29172ff56f2046fb" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication", "CRM", "Operations" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -12562,42 +11140,6 @@
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
-  },
-  "da193864d389cf78326ccad5b303ef3b2a0a76ca" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Data & Analytics",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Data Analysis", "Excel", "SQL", "Python" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "da992db7d1b53733cffb72e45c640c8ce651ec34" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Social Media" ],
-      "impliedSkills" : [ "Content Writing", "Digital Marketing" ],
-      "confidence" : "high"
-    },
-    "model" : "claude-code:claude-sonnet-5-5"
   },
   "db82f710a95cdc9438e73ee55baf8148685967c1" : {
     "tags" : {
@@ -12649,24 +11191,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "dc208a66e2e961fc15ed7b0e4eb735e13e958b9c" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Java", "JavaScript", "TypeScript", "Angular", "Spring Boot", "REST APIs" ],
-      "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -12725,20 +11249,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "dcd0afb8ce19dd398f8fdec18b493ce2b93993e4" : {
+  "dd014f5ad7210d669a81bf4bbfc0ac3e57205b0c" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "AI/ML",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Operations",
+      "cities" : [ "Rajpura" ],
       "workMode" : "unknown",
-      "jobType" : "unknown",
-      "fresherFit" : "unclear",
+      "jobType" : "full_time",
+      "fresherFit" : "yes",
       "expMinYears" : null,
       "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Python", "Machine Learning" ],
-      "impliedSkills" : [ "Data Analysis", "Statistics", "Deep Learning", "NLP" ],
+      "stipendMinInr" : 15500,
+      "stipendMaxInr" : 15500,
+      "skills" : [ ],
+      "impliedSkills" : [ "Operations", "Supply Chain", "Data Entry", "MS Office" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -13013,24 +11537,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "e2a9bbacd96f142e5edf0f1c298514ffa3a7ed4d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 3,
-      "expMaxYears" : 3,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Communication", "Negotiation" ],
-      "impliedSkills" : [ "Operations", "Project Management" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "e2b01e36a92c550ed37643ba29d61f9a8c6d0c6e" : {
     "tags" : {
       "inIndia" : "yes",
@@ -13067,24 +11573,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "e34b87cadff5b347bf96dd91ae3c70bab20a7a9d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Delhi" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 5,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "Communication", "HR Operations" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "e3a9dec1f3a3ecb69da35a7d8bf35806a4aec258" : {
     "tags" : {
       "inIndia" : "yes",
@@ -13100,6 +11588,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Communication", "Hospitality" ],
       "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "e421054d3a0a3b1072e63be8cd3df6d9c8863e3d" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Bengaluru" ],
+      "workMode" : "unknown",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "HR Operations" ],
+      "impliedSkills" : [ "Communication", "Recruitment" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -13121,21 +11627,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "e4b9b8639d153945a01cc603fb8b781c336c9320" : {
+  "e4894cbca03e6f3ddc9991bc41db3e8c9abecb82" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Dehradun" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Mumbai" ],
+      "workMode" : "unknown",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
       "expMinYears" : 0,
-      "expMaxYears" : null,
-      "stipendMinInr" : 10000,
-      "stipendMaxInr" : 10000,
-      "skills" : [ "Social Media", "SEO", "Digital Marketing" ],
-      "impliedSkills" : [ "Communication", "Sales", "Lead Generation", "Customer Service" ],
-      "confidence" : "high"
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Communication", "Sales", "Customer Service" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -13175,38 +11681,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "e59818440fbfb46342aa5bd5fb2a5676a03ba202" : {
+  "e64c2425243a944a44ab060814fd888c7ec4fa7d" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Bengaluru" ],
+      "role" : "Sales & Business Development",
+      "cities" : [ "Mumbai" ],
       "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
       "expMinYears" : null,
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Data Entry", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "e5dd613e0537b5d1e10f2da4f86c67e5f9ec00b9" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Gurugram" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Excel", "Accounting" ],
-      "impliedSkills" : [ "GST/Taxation", "Financial Analysis", "Tally", "MS Office" ],
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -13229,24 +11717,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "e7937b3b578d8a0e57581d47131158317f7ba661" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Delhi" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Healthcare" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "e79cf93c736a0b92b2436231650f43dff1e901f6" : {
     "tags" : {
       "inIndia" : "yes",
@@ -13262,42 +11732,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Data Entry" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "e7e31c216827688bf64ef7f290574dd99162e4b3" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "AI/ML",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Python", "Machine Learning", "Data Engineering" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "e8274dc73cfe85e8c29567b4b329afe3d09951f1" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Data Entry", "Communication", "Operations", "Excel" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -13333,24 +11767,6 @@
       "stipendMaxInr" : null,
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Customer Service", "Communication", "Hospitality" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "e88a62bc29cd28417b10c647be2f145e883cc828" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Other",
-      "cities" : [ "Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Teaching", "Communication" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -13391,24 +11807,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "e91b0c8f86285bf609a3fa337ead33e0da3921c9" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "Mohali" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Social Media", "Digital Marketing", "Communication" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "e94ae15732f4101587cd8ac13c94d82cc346c5c5" : {
     "tags" : {
       "inIndia" : "yes",
@@ -13442,24 +11840,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "DSA", "OOP" ],
       "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "ea3da5b27e04a0ac9aa0043b6edd3252b0026308" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Chennai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Sales", "Communication", "Customer Service" ],
-      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -13535,21 +11915,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "eb0f6f2061fcfd9d16a4864a78df87dc0c092561" : {
+  "eaf746dc77f5d51afda2bdd99d70ad879d01fa8f" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Jaipur" ],
+      "role" : "Software Engineering",
+      "cities" : [ "Chennai" ],
       "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 1,
-      "expMaxYears" : 3,
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Recruitment", "HR Operations", "Payroll" ],
-      "confidence" : "high"
+      "impliedSkills" : [ "DSA", "OOP" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -13607,6 +11987,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "ed013b9c879ac32d857725c52b21a7982a883de8" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Customer Support",
+      "cities" : [ "Mohali" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Customer Service", "Communication" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "ed32867c3ac17310d9d85f4170ab04b1d306e146" : {
     "tags" : {
       "inIndia" : "yes",
@@ -13640,6 +12038,24 @@
       "skills" : [ ],
       "impliedSkills" : [ "Communication", "Customer Service" ],
       "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "ed609ee38950934db378ba03b66f0932d340806f" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Finance & Accounting",
+      "cities" : [ "Hyderabad" ],
+      "workMode" : "unknown",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Accounting", "Financial Analysis", "GST/Taxation" ],
+      "impliedSkills" : [ "Excel", "Tally" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -13751,20 +12167,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "ef0c4ee296366a23df8a4f608f64ac142ab14ad4" : {
+  "ef5687b74c49b4fcab6bf5855f62a8626b65124e" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "HR & Recruiting",
-      "cities" : [ "Pune" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
+      "role" : "Other",
+      "cities" : [ "Mumbai" ],
+      "workMode" : "onsite",
+      "jobType" : "full_time",
       "fresherFit" : "yes",
       "expMinYears" : 0,
       "expMaxYears" : 0,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "HR Operations", "Recruitment", "Communication", "Project Management" ],
+      "impliedSkills" : [ "Operations" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -13787,24 +12203,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "efcb2c57441d647b1234b6bd8478b7010f7403fa" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Design",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Graphic Design" ],
-      "impliedSkills" : [ "UI/UX Design", "Figma" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "efd1f8f0dc28e0a1e77acdbe439e1db98104eca6" : {
     "tags" : {
       "inIndia" : "yes",
@@ -13820,24 +12218,6 @@
       "skills" : [ "Java", "Python", "DevOps", "Manual Testing" ],
       "impliedSkills" : [ "DSA", "OOP", "Git" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "f0a0fe79df54017e3951aa1a92741666e95af2bb" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Operations",
-      "cities" : [ "Anand" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Operations", "Supply Chain", "Project Management", "Communication" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -13945,24 +12325,6 @@
       "stipendMaxInr" : null,
       "skills" : [ "Excel" ],
       "impliedSkills" : [ "Data Entry", "Operations" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "f38292f8a396447abf3e0b49d4127c2b587434c2" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 10,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Sales", "Communication" ],
-      "impliedSkills" : [ "Lead Generation", "Negotiation", "CRM" ],
       "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -14093,6 +12455,42 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "f4a511b99508be42062fb563e531163e7758e13e" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Customer Support",
+      "cities" : [ "Remote" ],
+      "workMode" : "remote",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Communication", "English Fluency", "Customer Service" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "f4b56f20f41c111ad937c1a8499facc055a16f1d" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Finance & Accounting",
+      "cities" : [ "India (unspecified)" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ "Accounting" ],
+      "impliedSkills" : [ "Excel", "Financial Analysis", "GST/Taxation", "MS Office" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "f51bf97413dd4eec598b21572d53b70d75833155" : {
     "tags" : {
       "inIndia" : "yes",
@@ -14147,24 +12545,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "f6012b62e11ea525c05ed6d71d8681992068a3a8" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Navi Mumbai" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 2,
-      "stipendMinInr" : 17500,
-      "stipendMaxInr" : 17500,
-      "skills" : [ "Communication", "Sales", "Hindi", "English Fluency" ],
-      "impliedSkills" : [ "Negotiation", "CRM", "Lead Generation", "Customer Service" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "f6455d0f7405216c4a3b298e841dd54891a565e4" : {
     "tags" : {
       "inIndia" : "yes",
@@ -14183,21 +12563,39 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "f75ee2b1ea64315cce887ac4ffac9938ca01df8f" : {
+  "f70a53e2f872aa5d50f6bbaa813a801a48de1809" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "onsite",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Nellore" ],
+      "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "yes",
+      "fresherFit" : "unclear",
       "expMinYears" : null,
       "expMaxYears" : null,
-      "stipendMinInr" : 3167,
-      "stipendMaxInr" : 4583,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Customer Service" ],
-      "confidence" : "high"
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "f78a34df015ebcd9bc7e4061fa5fb12219f84def" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Coimbatore" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Communication" ],
+      "confidence" : "medium"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -14219,6 +12617,42 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "f83024cac97e51a4e58b16663073cc7f7718caa2" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Jaipur" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "no",
+      "expMinYears" : 1,
+      "expMaxYears" : 3,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "Payroll" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "f84f51198083f0e0649b6d0a9d4217f8aa090675" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "HR & Recruiting",
+      "cities" : [ "Hyderabad" ],
+      "workMode" : "unknown",
+      "jobType" : "internship",
+      "fresherFit" : "yes",
+      "expMinYears" : 0,
+      "expMaxYears" : 0,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Recruitment", "HR Operations", "Communication", "English Fluency" ],
+      "confidence" : "high"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "f8c09f06909397fc4841e6c29aa5b33561d97b49" : {
     "tags" : {
       "inIndia" : "yes",
@@ -14234,42 +12668,6 @@
       "skills" : [ ],
       "impliedSkills" : [ "Operations", "Supply Chain" ],
       "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "f8cbccb575ee38dc1c8cbcb896a81e0f8d5c963a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Bengaluru" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Manual Testing", "Test Automation", "Git", "OOP" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "f929b009cb8abd0b9f30f00c0e5edd91322cdc7a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "Pune" ],
-      "workMode" : "onsite",
-      "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 7,
-      "expMaxYears" : 8,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Financial Analysis", "Excel", "MS Office" ],
-      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -14345,6 +12743,24 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
+  "f98e439a2cbe27f667038979f890cc7ac088dafa" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Other",
+      "cities" : [ "Thane" ],
+      "workMode" : "unknown",
+      "jobType" : "unknown",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
+      "stipendMinInr" : null,
+      "stipendMaxInr" : null,
+      "skills" : [ ],
+      "impliedSkills" : [ "Healthcare" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
   "f9f4706ebeec0d9baf56e715fe18a389fbd17a72" : {
     "tags" : {
       "inIndia" : "yes",
@@ -14363,57 +12779,21 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "fa260395c658d3bcd7a7e1ec3ffe7e036233dc9e" : {
+  "fa89e6ffe6eff0e79448a5d3f6213fd46c58b77b" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "India (unspecified)" ],
+      "role" : "Operations",
+      "cities" : [ "Bengaluru" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "unclear",
+      "fresherFit" : "no",
       "expMinYears" : null,
       "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
       "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Customer Service" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "fa5a48ecebd13c893bb725bbbd3c4edd8d3ed28d" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Consulting & Strategy",
-      "cities" : [ "Noida", "Ghaziabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "fb1808aefc34142f1747b51b4a59776526dc6e4f" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Customer Support",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Customer Service", "Communication" ],
-      "confidence" : "medium"
+      "impliedSkills" : [ "Excel", "Accounting", "Data Entry", "Operations" ],
+      "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
@@ -14471,20 +12851,38 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "fc4bba5d43d7652d186e5aaa1d986c51740e3601" : {
+  "fc596571258540bdd17a85c8f63c3a1e650a8271" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Sales & Business Development",
-      "cities" : [ "Ahmedabad" ],
+      "role" : "Software Engineering",
+      "cities" : [ "Hyderabad" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
       "fresherFit" : "no",
-      "expMinYears" : 1,
-      "expMaxYears" : 3,
+      "expMinYears" : 6,
+      "expMaxYears" : null,
+      "stipendMinInr" : 166667,
+      "stipendMaxInr" : 250000,
+      "skills" : [ ],
+      "impliedSkills" : [ "Manual Testing", "Test Automation", "Git", "Linux" ],
+      "confidence" : "medium"
+    },
+    "model" : "groq:openai/gpt-oss-120b"
+  },
+  "fc6092ae22bf6e4088abd852fa689e8e9a2e2526" : {
+    "tags" : {
+      "inIndia" : "yes",
+      "role" : "Sales & Business Development",
+      "cities" : [ "Jaipur" ],
+      "workMode" : "unknown",
+      "jobType" : "full_time",
+      "fresherFit" : "unclear",
+      "expMinYears" : null,
+      "expMaxYears" : null,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ "Lead Generation", "Sales" ],
-      "impliedSkills" : [ "Communication", "Negotiation", "CRM" ],
+      "skills" : [ "Sales" ],
+      "impliedSkills" : [ "Communication", "Lead Generation", "Negotiation" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"
@@ -14561,42 +12959,6 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "fd4ba91541a4f7e787719343fa7d1286cc4ac703" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Finance & Accounting",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "unclear",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Accounting", "Excel", "Financial Analysis", "GST/Taxation" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "fd4f6b9261be29cb1799ff4993ec3de186ba7a13" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Marketing",
-      "cities" : [ "India (unspecified)" ],
-      "workMode" : "unknown",
-      "jobType" : "full_time",
-      "fresherFit" : "yes",
-      "expMinYears" : null,
-      "expMaxYears" : null,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ ],
-      "impliedSkills" : [ "Communication", "Sales", "Lead Generation", "Digital Marketing" ],
-      "confidence" : "medium"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
   "fd88a359536bb2939aa265323d13506869f9356d" : {
     "tags" : {
       "inIndia" : "yes",
@@ -14615,38 +12977,20 @@
     },
     "model" : "groq:openai/gpt-oss-120b"
   },
-  "fe4c0477e04204be60ba03f68cf97e6ab2ea90c2" : {
+  "fd9cb1438f48854e7d8e8bab0597014ae6093862" : {
     "tags" : {
       "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Hyderabad" ],
-      "workMode" : "unknown",
-      "jobType" : "internship",
-      "fresherFit" : "yes",
-      "expMinYears" : 0,
-      "expMaxYears" : 0,
-      "stipendMinInr" : null,
-      "stipendMaxInr" : null,
-      "skills" : [ "Manual Testing" ],
-      "impliedSkills" : [ "Test Automation", "Git" ],
-      "confidence" : "high"
-    },
-    "model" : "groq:openai/gpt-oss-120b"
-  },
-  "fe53484e7efec8c7340e770abcc5c54604201f1a" : {
-    "tags" : {
-      "inIndia" : "yes",
-      "role" : "Software Engineering",
-      "cities" : [ "Pune" ],
+      "role" : "Sales & Business Development",
+      "cities" : [ "Mumbai", "Thane" ],
       "workMode" : "unknown",
       "jobType" : "full_time",
-      "fresherFit" : "no",
-      "expMinYears" : 2,
+      "fresherFit" : "unclear",
+      "expMinYears" : 1,
       "expMaxYears" : 2,
       "stipendMinInr" : null,
       "stipendMaxInr" : null,
-      "skills" : [ "C#/.NET", "TypeScript" ],
-      "impliedSkills" : [ "DSA", "OOP", "Git", "Linux" ],
+      "skills" : [ ],
+      "impliedSkills" : [ "Sales", "Communication", "Lead Generation", "Negotiation" ],
       "confidence" : "high"
     },
     "model" : "groq:openai/gpt-oss-120b"

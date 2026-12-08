@@ -1,20 +1,14 @@
 {
   "promptVersion" : "v3",
-  "generatedAt" : "2026-12-07T09:03:23.827546834Z",
+  "generatedAt" : "2026-12-08T11:21:26.485553644Z",
   "count" : 150,
-  "eligible" : 796,
+  "eligible" : 705,
   "posts" : [ {
     "cacheKey" : "d3a3ab0dffb14a790d0869dc3ae6c70212e402f3",
     "title" : "Sewing Trainee",
     "company" : "Prithvi Inner Wears",
     "location" : "India",
     "description" : "Job Title: Sewing Trainee Department: Production Industry: Garments / Textile Manufacturing Experience: Fresher / No Experience Required Qualification: 8th / 10th / 12th Pass Job Responsibilities: Learn basic sewing machine operations. Assist in stitching garment components as per instructions. Follow production supervisor instructions. Maintain quality and accuracy in stitching. Check garments for stitching defects. Maintain cleanliness and safety in the workplace. Meet daily production target…"
-  }, {
-    "cacheKey" : "f0a0fe79df54017e3951aa1a92741666e95af2bb",
-    "title" : "Graduate Engineer Trainee",
-    "company" : "Atlanta",
-    "location" : "Anand, Gujarat",
-    "description" : "Graduate Engineer The required position is responsible for Tanking activities. Graduate Engineer Trainee shall work in coordination with Engineer - Tanking Section Job description: Brief job description for the role is as mentioned below 1.Support Engineer on tanking section for production process 2.Coordination with other dept engineers for prodcution process 3.Coordinate with QA & Purchase 4.Updating Section Headon variances 6.Updating ERP data base 7.Coordinating with Stores team for materia…"
   }, {
     "cacheKey" : "77c88cc0f21688241fc30cd16f5778e030d490b2",
     "title" : "Ocean Customer Experience Specialist",
@@ -28,12 +22,6 @@
     "location" : "Navi Mumbai, Maharashtra",
     "description" : "Description We are looking for a dedicated Customer Service Representative to join our team in India. This entry-level position is ideal for freshers looking to start their career in customer service. The successful candidate will be responsible for assisting customers with their inquiries, providing information about products and services, and resolving issues to ensure customer satisfaction. Responsibilities Respond to customer inquiries via phone, email, and chat in a timely and professional…"
   }, {
-    "cacheKey" : "ef0c4ee296366a23df8a4f608f64ac142ab14ad4",
-    "title" : "Intern",
-    "company" : "Cornerstone OnDemand",
-    "location" : "Pune, Maharashtra",
-    "description" : "This job is with Cornerstone OnDemand, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. People Technology Intern As a People Technology Intern, you will join our People Technology and Operations team to help support and improve the HR technology that enables our employees and People team to do their best work. This is a hands-on, entry-level opportunity to learn, contribute and grow a care…"
-  }, {
     "cacheKey" : "f30ce68fd889f7a5f6045eab4a69cbe6507a95e4",
     "title" : "IN_RBIC_Sr. Executive / Assistant Manager – Training Academy & Trainee Engagement",
     "company" : "Bosch Group",
@@ -45,12 +33,6 @@
     "company" : "Groww",
     "location" : "Bengaluru, India",
     "description" : "About Groww: We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer obsession is in our DNA. Every product, every design, every algorithm down to the tiniest detail is executed keeping the customers’ needs and convenience in mind. Our people are our greatest strength. Everyone at Groww is driven by ownership, customer-centricity, integrity and the passion to constantly challenge the status quo. Are you as passionate about defying conventions and creating something extraordinary as we are? Let’s chat. Our Vision Every individual deserves the knowledge, tools, and confidence to make informed financial decisions. At Groww, we are making sure every Indian feels empowered to do so through a cutting-edge multi-product platform offering a variety of financial services. Our long-term vision is to become the trusted financial partner for millions of Indians. Our Values Our culture enables us to be what we are — India’s fastest-growing financial services company. It fosters an environment where collaboration, transparency, and open communication take center-stage and hierarchies fade away. There is space for every individual to be themselves and feel motivated to bring their best to the table, as well as craft a promising career for themselves. The values that form our foundation are: Radical customer centricity Ownership-driven culture Keeping everything simple Long-term thinking Complete transparency About the Role: We’re looking for a YouTube & Content Intern to manage and grow the YouTube presence. Key Responsibilities: Manage day-to-day YouTube channel operations, including publishing and content scheduling. Research guests and topics for upcoming episodes. Coordinate with editors and designers on video edits, thumbnails, and post-production. Review videos, share edit notes, and identify highlights and tim…"
-  }, {
-    "cacheKey" : "0e7dc9f84f3900add096eb863f5971704e26b22a",
-    "title" : "Finance & Compliance Associate",
-    "company" : "Scalio",
-    "location" : "Bangalore, Karnataka",
-    "description" : "About Scalio Scalio is an AI-powered social media and video content platform for Indian MSMEs, sold as a monthly subscription. We serve customers in India, the US and Southeast Asia, and are a venture-backed team based in Indiranagar, Bengaluru. We are bringing finance and compliance in-house. This is a solo-owner role reporting directly to the founders, working with our external CA firm, auditors and payroll vendors. What you will own Payroll • Run monthly payroll end to end: attendance and sa…"
   }, {
     "cacheKey" : "027e2f3c72670d21dee8f14bc033a1ae6e2da25e",
     "title" : "Business Development Executive (BDE)- Robotics/ Oil & Gas",
@@ -64,12 +46,6 @@
     "location" : "India",
     "description" : "Job Title Staff Nurse Department Nursing Services Reporting To Nursing Supervisor / Nursing In-Charge / Nursing Superintendent Job Purpose To provide safe, effective, and compassionate nursing care to patients in accordance with hospital policies, medical instructions, nursing standards, and quality protocols. Key Responsibilities Patient Care Assess patients' physical, psychological, and emotional needs. Develop and implement nursing care plans. Monitor and record vital signs and patient condi…"
   }, {
-    "cacheKey" : "c83db340d137df1c6a5e91d92441cb723aa4a131",
-    "title" : "Staff Nurse",
-    "company" : "Apollo Group",
-    "location" : "India",
-    "description" : "JOB DESCRIPTION – STAFF NURSE Department: Nursing Designation: Staff Nurse Location: Apollo Hospitals, Kakinada Reporting To: Nursing In-charge / Nursing Superintendent 1. Job Purpose To provide quality patient care by ensuring safe, effective, and compassionate nursing services in accordance with hospital policies, clinical protocols, and nursing standards. 2. Key Responsibilities Provide direct nursing care to patients as per their medical conditions and treatment plans. Monitor and record vi…"
-  }, {
     "cacheKey" : "987697926bcce58e9a62952768841067776c53a5",
     "title" : "Dy Manager Purchase- FG Sricity ( Press , resin, packing parts)",
     "company" : "Executive vertical consulting",
@@ -81,12 +57,6 @@
     "company" : "KONE",
     "location" : "India",
     "description" : "Ranked as one of the most innovative companies in the world, KONE is a global leader in elevator and escalator business. Every day, millions of people use our elevators and escalators across the world. Our objective is to be a leader in sustainability – not only in our own industry, but also beyond. We have improved the flow of urban life for more than 110 years, and we want to share our expertise to help our customers in making cities smart, sustainable, and better places to live. Graduate Eng…"
-  }, {
-    "cacheKey" : "66fab7125b527c6f375eb0f1a22e1e9eac418abe",
-    "title" : "Executive Trainee (Surveyor Insurance) - Kolkata",
-    "company" : "Corporate Stalwarts",
-    "location" : "Kolkata, West Bengal",
-    "description" : "Job Description: Position Title/ Designation Executive Trainee Department Surveyor Budget for the Profile 16K to 18K Reason for vacancy Location Kolkata POSITION REQUIRMENTS Qualification : B. Tech Experience : 0 to 1 years Skills Require : Must be proficient in English and excel. Age : Under 25 years Job Description 1 – Surveying & Assessing for all type of losses 2 – Prepare the ILA/LOR 3 – Follow up with the client 4 – Prepare"
   }, {
     "cacheKey" : "e0e786f71ac9f7e259dcc6c4450c08a726a4e131",
     "title" : "Graduate Engineer Trainee",
@@ -118,113 +88,17 @@
     "location" : "Kolkata, West Bengal",
     "description" : "URGENT HIRING TRAINEE SERVICE ENGINEER Company: NDM Corporation Job Location: Kolkata Recruitment Partner: IDEAL CAREER ZONE Start Your Technical Career with NDM Corporation! NDM Corporation is looking for enthusiastic, sincere and technically interested FRESHERS to join its Service Engineering Team. This is an excellent opportunity for ITI-qualified candidates who want to build a career in technical servicing, installation, maintenance and troubleshooting of industrial weighing equipment. Job …"
   }, {
-    "cacheKey" : "548c0a5672afec106b499b8da1deea7aa095bc8a",
-    "title" : "CA Industrial Trainee (12 Months)",
+    "cacheKey" : "690d47fadd3692cc134c1164c861f923ec8a7dc3",
+    "title" : "CA INDUSTRIAL TRAINEE",
     "company" : "HSBC",
     "location" : "Mumbai, Maharashtra",
-    "description" : "CA Industrial Trainee (12 Months) Location: Mumbai, MH, IN, 400063 Brand: HSBC Area of Interest: Closing Date: Office Worker Date: 2 Dec 2026 Job description Some careers open more doors than others. If you're looking for a career that will unlock new opportunities, join HSBC and experience the possibilities. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further. About …"
-  }, {
-    "cacheKey" : "69e38e58500246ec57e1bb708d74345d8e5317d1",
-    "title" : "Btech Freshers_2025-2026_Remote",
-    "company" : "Go LookAround",
-    "location" : "India",
-    "description" : "Technical Trainee – B.Tech Freshers (2025–2026 Batch) Company: GoLookAround (GOLA) Job Type: Full-Time Eligible Batches: 2025 & 2026 Experience: Freshers Training: Free Technical Training Provided About GoLookAround:- GoLookAround (GOLA) is an experiences discovery and booking platform focused on helping people discover, explore, and book unique experiences, activities, events, and stays. We are building a platform that brings technology, travel, experiences, and discovery together. As we conti…"
-  }, {
-    "cacheKey" : "e7937b3b578d8a0e57581d47131158317f7ba661",
-    "title" : "Consultant Neurovasular Intervention",
-    "company" : "Great Coaches HR Consultants",
-    "location" : "New Delhi, Delhi",
-    "description" : "Dear Doctor s Wishes and Greetings from Great Coaches HR Consultants We introduce ourselves as one of the leading Placement Consultant. We provide manpower to the reputed Hospitals throughout PAN India. We have very good offers for Consultant Doctors in reputed hospitals providing good services to the healthcare from last years. We have this requirement for Consultant Neurovasular Intervention Company - Multi Super Speciality or Reputed Hospital Location PAN INDIA POSITIONS. Position Consultant…"
-  }, {
-    "cacheKey" : "9695fcff1b83d1d1faeaeaa3113ff9086a84613e",
-    "title" : "Consultant Geriatrics Medicine",
-    "company" : "Great Coaches HR Consultants",
-    "location" : "New Delhi, Delhi",
-    "description" : "We have very good offers for Consultant Doctors in reputed hospitals providing good services to the healthcare from last years. We have this requirement of Consultant Geriatrics Medicine. Company - Multi Super Speciality / Reputed Hospital Location PAN INDIA POSITIONS. Position Consultant Geriatric Medicine Experience Any (all consider) Qualification DNB/MD (Geriatric Medicine)/ Geriatric Medicine (General). Package In Negotiable terms Job Responsibilities: Tasks include: Responding to medical/…"
-  }, {
-    "cacheKey" : "74a0a94dddce122a3e129ad80d8413214fdc5dc5",
-    "title" : "Consultant Geriatrics Psychiatrist",
-    "company" : "Great Coaches HR Consultants",
-    "location" : "New Delhi, Delhi",
-    "description" : "We have this requirement of Consultant Geriatrics Psychiatrist. Company - Multi Super Speciality / Reputed Hospital Location PAN INDIA POSITIONS. Position Consultant Geriatric Psychiatrist. Experience Any (all consider) Qualification Fellowship/ DM Geriatric Psychiatry/ DM Geriatric Mental Health. Package In Negotiable terms Job Responsibilities: Tasks include: Responding to medical/health problems presented by patients including history taking, diagnosis, investigation, treatment and referral …"
-  }, {
-    "cacheKey" : "9bd385260ea253441fb20b897bf4a725ea7441cd",
-    "title" : "General Physician",
-    "company" : "Great Coaches HR Consultants",
-    "location" : "New Delhi, Delhi",
-    "description" : "Dear Doctor s Wishes and Greetings from Great Coaches HR Consultants We introduce ourselves as one of the leading Placement Consultant. We provide manpower to the reputed Hospitals throughout PAN India. We have very good offers for Consultant Doctors in reputed hospitals providing good services to the healthcare from last years. We have this requirement of Consultant Medicine. Company - Multi Super Speciality / Reputed Hospital Location - PAN INDIA POSITIONS. Position Consultant Medicine. Exper…"
-  }, {
-    "cacheKey" : "9f3bdc874b8e9da2e9d81d3057dfe5c88d125c20",
-    "title" : "Consultant Geriatrics Mental Health",
-    "company" : "Great Coaches HR Consultants",
-    "location" : "New Delhi, Delhi",
-    "description" : "Dear Doctor s Wishes and Greetings from Great Coaches HR Consultants We introduce ourselves as one of the leading Placement Consultant. We provide manpower to the reputed Hospitals throughout PAN India. We have very good offers for Consultant Doctors in reputed hospitals providing good services to the healthcare from last years. We have this requirement of Consultant Geriatrics Mental Health. Company - Multi Super Speciality / Reputed Hospital Location PAN INDIA POSITIONS. Position Consultant G…"
-  }, {
-    "cacheKey" : "1f54b271fb86ad077c8dd980cf1b958fcda8d2a4",
-    "title" : "Engineer in Training",
-    "company" : "Rocketwell Automation",
-    "location" : "India",
-    "description" : "Rockwell Automation is a global technology leader focused on helping the world’s manufacturers be more productive, sustainable, and agile. With more than 28,000 employees who make the world better every day, we know we have something special. Behind our customers - amazing companies that help feed the world, provide life-saving medicine on a global scale, and focus on clean water and green mobility - our people are energized problem solvers that take pride in how the work we do changes the worl…"
-  }, {
-    "cacheKey" : "40e600d1d8f5bd20dbaea62bae5d7815437e9829",
-    "title" : "Manager, Quality Engineering",
-    "company" : "ConnectWise",
-    "location" : "India",
-    "description" : "ConnectWise is an industry and Global leading software company with over 3,000 colleagues in North America, EMEA and APAC. As a community-driven software company dedicated to the success of technology solution providers, our suite helps over 45,000 of our partners manage their businesses better, sell more efficiently, automate service delivery, and remotely control technology so they can consistently deliver amazing customer experiences. Our company is powered by our connections, our colleagues…"
-  }, {
-    "cacheKey" : "657ac0ae3ef88e382a8ee23a5a8f1d222261c226",
-    "title" : "Mukand -Head - ER Employee Relation",
-    "company" : "Exemplar Global Resources",
-    "location" : "Mumbai, Maharashtra",
-    "description" : "Job Description: Hi Develop and oversee the strategy for manpower planning /recruitment of plant blue collar workforce and in-plant trainees • Partner with manufacturing business on organizational design, compensation strategy, succession planning, and skills assessment and development • Lead audits on the shopfloor during plant visits and recommend any corrective measures, if required • Oversee the team that maintains periodic overtime and attendance data through monthly dashboards and MIS • E…"
-  }, {
-    "cacheKey" : "79c708cc744152c0f89b85a81f2d0b6b785e6eba",
-    "title" : "Trainee Operator /Male - HPS/2023/606",
-    "company" : "Harsh Placement Services",
-    "location" : "Dadra and Nagar Haveli, India",
-    "description" : "Job Description: JOB DESCRIPTION : 23.08.23 HPS/2023/606 Trainee Operator Male 1 1 - 2 Any Graduates Responsible for the safety and efficient operation of various machinery. Duties may include but are not limited to: – Inspecting and maintaining equipment – Monitoring operations – assisting in the training of new operators – Adhering to safety procedures"
-  }, {
-    "cacheKey" : "b5055d7af996d27a7622b9eb0a63f3b3ffbed674",
-    "title" : "Master Trainer - WSD",
-    "company" : "Adani",
-    "location" : "India",
-    "description" : "Responsibilities Training Operations Support • Assist trainers in conducting classroom, practical, and field-based training sessions. • Ensure training aids, equipment, learning materials, and infrastructure are available and functional before each session. • Support training schedules and batch logistics to enable uninterrupted program delivery. Trainee & Batch Management • Maintain trainee records, including enrollment details, attendance, assessments, and progress updates. • Monitor trainee …"
-  }, {
-    "cacheKey" : "4b5876947badcb667a6b0f85a6ae91c1f425df5e",
-    "title" : "Urgent Job Opening For Trainee Engineer",
-    "company" : "Prajakta Jobs",
-    "location" : "Kolhapur, Maharashtra",
-    "description" : "Job Description: Design, plan and engineer end to end international networks 2. Coordinate with device and product teams to develop requirements to support 4G, 3G and 2G roaming capability 3. Validate technical requirements and designs for enabling global roaming that includes authentication, authorization, accounting, billing, provisioning, performance management etc in seamless manner. 4. Support the preparation of technical level proposals for new network deployment / upgrades / investments …"
-  }, {
-    "cacheKey" : "315b769b519d80787bfced577fe30793e3d08e1b",
-    "title" : "SD US Verification - Team Lead, Operations",
-    "company" : "First Advantage",
-    "location" : "India",
-    "description" : "Team Lead - OCE We are on the front line of recruitment, enabling organizations to hire smarter and onboard faster. At First Advantage (Nasdaq: FA), people are at the heart of everything we do. From our customers and partners to our greatest advantage — our team members. Say hello to a rewarding career and come join a leading provider of mission-critical background screening solutions to some of the most recognized Fortune 100 and Global 500 brands. About First Advantage First Advantage (NASDAQ…"
-  }, {
-    "cacheKey" : "e2a9bbacd96f142e5edf0f1c298514ffa3a7ed4d",
-    "title" : "Purchase Trainee",
-    "company" : "Real Placements",
-    "location" : "India",
-    "description" : "Job Description: Diploma required (Mechanical) 3 years’ experience in a purchasing role Excellent communication and negotiation skills Proven history of effective supply management Able to create and administer a task priority list based on company needs Maintain strong working relationships with our vendors Review purchasing agreements with vendors and maintain open lines of communications with those vendors Develop an active process for measuring supply inventory and determining purchasing ne…"
-  }, {
-    "cacheKey" : "7d90a4909cc7e99c86d3086f0ca907d223ca2e61",
-    "title" : "Electronic Hardware Design Engineer",
-    "company" : "APT-TAT HR Solutions LLP",
-    "location" : "Bangalore, Karnataka",
-    "description" : "Job Description: MANDATORY SKILLS Designing and development of Embedded/IOT products according to specifications. Microcontroller – 16/32bit designs. technical skills Hands on experience in complete embedded system development lifecycle Circuit design Microcontroller – 16/32bit designs. Basic Knowledge on Camera and Wireless Devices like BLE, GSM and GPS. Digital and Analogue sensors UART, I2C, SPI, RS232. LDO and Regulators. DFMEA and De-ratting, Design calculations, design documentation. EMI/…"
+    "description" : "CA INDUSTRIAL TRAINEE Location: Mumbai, MH, IN, 400063 Brand: HSBC Area of Interest: Commercial Banking Closing Date: Office Worker Date: 12 Oct 2026 Job description About the Role We are seeking a highly motivated CA Industrial Trainee to join our team. This opportunity is ideal for candidates in their final leg of CA articleship who are looking to gain meaningful exposure in a corporate environment. You will work alongside experienced professionals, contributing to real-time business decision…"
   }, {
     "cacheKey" : "eae519017659ed484c09a559ea6ce87964265a6b",
     "title" : "Senior Executive - Admin",
     "company" : "Emerson",
     "location" : "Chennai, Tamil Nadu",
     "description" : "Job Description Job Summary: The Administration Executive will be responsible for managing general administration, procurement, vendor management, facilities, import/export and STPI compliance, fixed assets, employee support services, and supporting Environment, Health & Safety activities. The role will ensure smooth office operations, statutory and audit compliance, effective coordination with vendors and stakeholders, proper maintenance of facilities and assets, and implementation of workplac…"
-  }, {
-    "cacheKey" : "94b81a046ca7f412fa1fd81ace6f7877443e1ec8",
-    "title" : "GM / DGM Operations at Chennai",
-    "company" : "PrimoHunt Global Services",
-    "location" : "Chennai, Tamil Nadu",
-    "description" : "Job Description: Qualification: BE in Plastic / Mechanical OR PG in CIPET Experience: 15 to 25 years in manufacturing of Automobile plastic injection molded parts. Industry Exposure: Must be from Auto industry Tier 1 or Tier 2 Team size handling: 10 - 15 staffs and around 500 workers (Both regular and trainees) Candidate Requirement: Must have Manufacturing exposure with knowledge in Maintenance and high focus on Systems and Quality Plastic Injection Moulding exposure and experience preferable …"
   }, {
     "cacheKey" : "58640c058b24452ba9bb1017d471d4cfce51eece",
     "title" : "Management Trainee - Human Resource",
@@ -250,12 +124,6 @@
     "location" : "Tondiarpet Fort St George, Chennai",
     "description" : "Job Responsibilities Coordinate with customers and vendors for regular follow-ups and collect information regarding material requirements and vehicle availability. Understand customer requirements, material details, vehicle types and transportation arrangements. Coordinate with internal departments for vehicle placement, operational planning and timely execution. Maintain and update daily operational information in the company's systems. Follow up with customers, vendors, drivers and internal t…"
   }, {
-    "cacheKey" : "f929b009cb8abd0b9f30f00c0e5edd91322cdc7a",
-    "title" : "Manager-Record to Report",
-    "company" : "Bravient Advisors Private Limited",
-    "location" : "Yerwada, Pune",
-    "description" : "Manager – Record to Report (RTR) Particulars Details Job Title Manager – Record to Report (RTR) Function Finance & Accounts Industry Logistics & Supply Chain Location Pune, Maharashtra (On-site) Reports To Group Financial Controller Experience 7–8 years post-qualification in RTR / Controllership Qualification Chartered Accountant (CA) – Mandatory 2. Role Purpose The RTR Manager owns the end-to-end Record to Report cycle – from general ledger and month-end close through Ind AS-compliant standalo…"
-  }, {
     "cacheKey" : "a9b9e36eed848ecc825ab80855714aa7d34cc503",
     "title" : "Dgm Power Plant For Steel Manufacturing - Raipur , Chhattisgarh",
     "company" : "Vinayak Outsourcing Works",
@@ -280,12 +148,6 @@
     "location" : "Chennai, Tamil Nadu",
     "description" : "Job Summary We are looking for enthusiastic Project Trainees with a basic understanding of industrial automation and digital technologies. Selected candidates will initially join as interns and gain practical exposure to PLC, SCADA, IIoT, instrumentation, and industrial process monitoring through project execution and customer-site activities. Duruper is recruiting on behalf of a client for this position. Roles & Responsibilities Assist in the implementation and execution of industrial automati…"
   }, {
-    "cacheKey" : "780f34dc44cc4d21badd6548dec8056cdd84140c",
-    "title" : "Trainee Test Engineer",
-    "company" : "Quality Engineering",
-    "location" : "India",
-    "description" : "JD No. JD-QA-TTE Role Training Test Engineer Position/ Designation QA Reporting to QA Team Lead Position Statement / Purpose: This role is responsible for monitoring the performance and availability of the (Web and Mobile application) for our client as per predefined frequency. The role shall drive this through the testing management and providing feedback to development on what needs improvement in order to produce top-quality software programs that meet customer expectations. Key Deliverables…"
-  }, {
     "cacheKey" : "027610da8cbc125d9344fe02a636031d7a0f8ce5",
     "title" : "Telecaller",
     "company" : "Gitysoft Technologies",
@@ -304,12 +166,6 @@
     "location" : "Pune, Maharashtra",
     "description" : "Position: Software Full Stack Developer Trainee Location: Baner, Pune Work Mode: Work From Office (WFO) Experience: 0–1 Year (Freshers Welcome) Employment Type: Full-Time / Trainee Job Overview We are looking for enthusiastic and motivated Software Full Stack Developer Trainees who are passionate about software development and eager to build their careers in technology. The ideal candidates should have a strong foundation in programming, basic knowledge of frontend and backend technologies, and…"
   }, {
-    "cacheKey" : "3f0f342ea24da4ea18b444b950e1be1eb7b8cefa",
-    "title" : "SAP FPSL-Senior",
-    "company" : "EY",
-    "location" : "Kolkata, West Bengal",
-    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Service line - Position Title: At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerho…"
-  }, {
     "cacheKey" : "f51bf97413dd4eec598b21572d53b70d75833155",
     "title" : "Trainee",
     "company" : "Rockwell Automation",
@@ -322,23 +178,11 @@
     "location" : "Mumbai, Maharashtra",
     "description" : "Job Description Exceptional Hospitality Starts with You Picture yourself brightening someone’s day. When you join our Hotels team, that’s exactly what you’ll do every time you come to work! You will assist in food preparation and cooking under the supervision of senior chefs. As a Commis I/II/III , you’re not just preparing great tasting food items – you’re spreading the light and warmth of hospitality by delivering memorable experiences that make the stay for every guest. Responsibilities Here…"
   }, {
-    "cacheKey" : "c5e8ce4028fd8ba96b67efa1e65755ebf0ca2aea",
-    "title" : "RC FS-MS - EY COMPLY and RVS- US Regulatory Reporting BCM-Manager",
-    "company" : "EY",
-    "location" : "Bangalore, Karnataka",
-    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Risk Consulting – EY Comply: Position: Manager At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally c…"
-  }, {
     "cacheKey" : "4b7f7d08735dadb1a749f7d6d0d7ecc3293d6c1a",
     "title" : "Consultant Maternal and Foetal Medicine",
     "company" : "Great Coaches HR Consultants",
     "location" : "New Delhi, Delhi",
     "description" : "Dear Doctor s Wishes and Greetings from Great Coaches HR Consultants We introduce ourselves as one of the leading Placement Consultant. We provide manpower to the reputed Hospitals throughout PAN India. We have very good offers for Consultant Doctors in reputed hospitals providing good services to the healthcare from last years. We have this requirement for Consultant Maternal and Foetal Medicine. Details of the Vacancies are as below: Location: PAN INDIA POSITIONS. Position: Consultant Materna…"
-  }, {
-    "cacheKey" : "be696d356e670ef53262ffe9a4b106990dc1a0e5",
-    "title" : "Commis - 3",
-    "company" : "IBIS",
-    "location" : "Jaipur, Rajasthan",
-    "description" : "Job Description We are seeking a dedicated and enthusiastic Commis – 1 (Chinese) to join our culinary team ibis Jaipur City Centre, India. In this entry-level position, you will work within our professional kitchen, developing your expertise in Chinese cuisine whilst supporting the senior chefs in food preparation and service. This is an excellent opportunity to build a strong foundation in Chinese culinary techniques within a collaborative and fast-paced kitchen environment. Prepare and cook C…"
   }, {
     "cacheKey" : "02bbccda02494b00a1545cbb43d2128ee4b64eb8",
     "title" : "Trainee – Technical Support / Associate Technical Support",
@@ -352,47 +196,11 @@
     "location" : "India",
     "description" : "Process Trainer - US Staffing Join an award-winning and talented organization that delivers world-class workforce solutions. Working within a vibrant and passionate team of over 300 recruitment professionals you will bring your energy and enthusiasm to help grow the firm by steering the learning and professional development of our workforce. About the Role: You will use your US Recruitment and Training skills to prepare employees to accomplish job results by planning, conducting, and evaluating…"
   }, {
-    "cacheKey" : "8d08e1f583a1f7f393913ddbf05c0b9677978a1c",
-    "title" : "Graphic Design Intern",
-    "company" : "Fruitbowl Digital",
-    "location" : "Mumbai, Maharashtra",
-    "description" : "At Fruitbowl Digital, we create visuals that don't just capture attention—they tell compelling brand stories. As a full-service digital and advertising agency, we combine creativity with strategy to build campaigns that make an impact. If you're passionate about design, thrive in a fast-paced environment, and love bringing ideas to life, we'd love to have you on our team. Candidates must have their own Laptop What You'll Do: Design engaging creatives for social media, digital campaigns, website…"
-  }, {
-    "cacheKey" : "6e4ca6a2fd7d0b202cfd700c49bcae41a3d2caa0",
-    "title" : "Finance Intern",
-    "company" : "Fruitbowl Digital",
-    "location" : "Mumbai, Maharashtra",
-    "description" : "Finance Intern Location: Mumbai Stipend: ₹15,000 per month Duration: 4 Months What you'll be doing: We're looking for a Finance Intern who likes numbers, has an eye for detail, and gets a little satisfaction when a reconciliation finally tallies to the last rupee. You'll work closely with our finance team on the day-to-day accounting and finance operations that keep the business running smoothly. It's a hands-on role where you'll learn how things actually work behind the books. Your day-to-day …"
-  }, {
     "cacheKey" : "5474ab25500fc8c1d25c8a92cff3a49170e2ae2f",
     "title" : "Delivery Executive",
     "company" : "Happiest Resume",
     "location" : "Mumbai, Maharashtra",
     "description" : "We are looking for a dedicated and punctual Delivery Executive to handle order fulfillment and doorstep deliveries. You will be responsible for picking up orders from our hub/warehouse, navigating optimal delivery routes, and ensuring safe, on-time delivery of packages to customers while providing excellent service. Key Roles & Responsibilities Order Dispatch & Handover: Pick up assigned shipments from the warehouse/hub, verify items against the delivery manifest, and secure packages properly f…"
-  }, {
-    "cacheKey" : "6949294068f237eff89fab723ac066a297bd70a8",
-    "title" : "Manufacturing Engineer Intern",
-    "company" : "Boeing",
-    "location" : "India",
-    "description" : "Manufacturing Engineer Intern Company: Overview As a leading global aerospace company, Boeing develops, manufactures and services commercial airplanes, defense products and space systems for customers in more than 150 countries. As a top U.S. exporter, the company leverages the talents of a global supplier base to advance economic opportunity, sustainability, and community impact. Boeing’s diverse team is committed to innovating for the future, leading with sustainability, and cultivating a cul…"
-  }, {
-    "cacheKey" : "8fe3bffd2691a58992fa534112b378aa660a1083",
-    "title" : "Creative Scriptwriter Intern",
-    "company" : "Jar",
-    "location" : "Bangalore, Karnataka",
-    "description" : "About Us Jar is India’s leading Daily Saving app that helps people build strong saving habits—one small step at a time. Our goal is to make saving simple, rewarding, and truly life-changing. Founded in 2021 by Misbah Ashraf and Nishchay AG, Jar is a Bengaluru-based startup with one simple belief: saving a little every day in 24K Digital Gold can truly transform your future. Today, 20 million Indians trust Jar as their saving partner. With flexible saving options—Daily, Weekly, Monthly, and Inst…"
-  }, {
-    "cacheKey" : "0d6812ad25a1d6c0edb459458fa2c5a150f3badd",
-    "title" : "Apprentice Hiring for 2026- 2027",
-    "company" : "Deutsche Bank",
-    "location" : "India",
-    "description" : "Job Description: Job Title: Apprentice Hiring for 2026- 2027 Location: Pune, India About the programme: This 12-month apprenticeship , under India's National Apprenticeship Training Scheme, provides valuable on-the-job training; Please note, there is no obligation for permanent employment with Deutsche Bank Group upon completion of the Apprenticeship Training tenure. Role Description IVMO are responsible for implementing and maintaining an E2E Vendor Management framework within Infrastructure, …"
-  }, {
-    "cacheKey" : "6e6b45c1a7a91db3484a24723deda8aad78136f5",
-    "title" : "Intern- Zoetis Tech & Digital",
-    "company" : "Zoetis",
-    "location" : "Hyderabad, Telangana",
-    "description" : "POSITION SUMMARY Zoetis India Capability Center (ZICC) in Hyderabad, where innovation meets excellence. As part of the world's leading animal healthcare company, ZICC is at the forefront of driving transformative advancements and applying technology to solve the most complex problems. Our mission is to ensure sustainable growth and maintain a competitive edge for Zoetis globally by leveraging the exceptional talent in India. At ZICC, you'll be part of a dynamic team that partners with colleague…"
   }, {
     "cacheKey" : "20fa25df19edeb49e13c9e824543724058ec9a7b",
     "title" : "Graduate Engineer Trainee – Mechanical Engineering",
@@ -502,12 +310,6 @@
     "location" : "Vadodara, Gujarat",
     "description" : "KMK is a global data analytics and technology consulting company empowering leaders across the Life Sciences industries to make better data-driven decisions. Our data analytics and software platforms support data science, commercial operations, real world evidence, and cloud information management. We help to optimize business strategy and operations by delivering cutting edge analytics from the broadest set of data sources, combined with deep technical and domain expertise. We enable commercia…"
   }, {
-    "cacheKey" : "eab67a1490163d65218171725071b94e097b1bd3",
-    "title" : "SAP FI Functional Architect - Manager",
-    "company" : "EY",
-    "location" : "Kolkata, West Bengal",
-    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Position: SAP FI Functional Architect – Manager About Global Delivery Services Global Delivery Services refers to EY's worldwide network of ser…"
-  }, {
     "cacheKey" : "e9114ba5f48f05142898a78dfed9d304527a644a",
     "title" : "Commis I",
     "company" : "Hilton",
@@ -519,6 +321,12 @@
     "company" : "Par Health",
     "location" : "Kanchipuram, Tamil Nadu",
     "description" : "Job Description Summary To manage 12-member team of analysts, senior analysts in QC - microbiology laboratory. To prepare plans, protocols, reports and to execute day to day operations in microbiology laboratory. Job Description To manage a team of analysts, senior analysts, trainees in QC - microbiology laboratory. To prepare plans, protocols, reports and to execute day to day operations in microbiology laboratory. Commitment To Diversity, Equity, And Inclusion At Endo, our diversity unites an…"
+  }, {
+    "cacheKey" : "eab67a1490163d65218171725071b94e097b1bd3",
+    "title" : "SAP FI Functional Architect - Manager",
+    "company" : "EY",
+    "location" : "Kolkata, West Bengal",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Position: SAP FI Functional Architect – Manager About Global Delivery Services Global Delivery Services refers to EY's worldwide network of ser…"
   }, {
     "cacheKey" : "90b5ea4fec1d29aa9287fb8bd8a0db4c9b731615",
     "title" : "ORACLE TECH ARCHITECTURE And MIDDLEWARE-Oracle Tech-Solution Architect-Manager",
@@ -544,18 +352,6 @@
     "location" : "Bangalore, Karnataka",
     "description" : "WPP is the trusted growth partner for the world’s leading brands. We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and our agentic marketing platform, WPP Open, to help our clients navigate change, capture opportunity and deliver transformational growth. We work with the world's most valuable brands and have global r…"
   }, {
-    "cacheKey" : "41c869fdb891a1bece9de67f132e5e067220218c",
-    "title" : "AI Powered Marketing Assistant",
-    "company" : "thehivecareers.co",
-    "location" : "Mumbai, Maharashtra",
-    "description" : "AI-Powered Marketing Assistant Job Summary The AI-Powered Marketing Assistant will provide hands-on support with content creation, social media management, campaign execution, research and marketing administration. The successful candidate should be creative, organized and comfortable using AI tools to improve productivity and develop engaging marketing content. Key Responsibilities Assist with creating and scheduling content for LinkedIn, Instagram, Facebook, TikTok and other platforms. Use AI…"
-  }, {
-    "cacheKey" : "83a1492c89d3e8eb1c7fc8e3d8afc7fff3a38272",
-    "title" : "Associate Client Support",
-    "company" : "Epsilon",
-    "location" : "Ramakrishna Hegde Nagar, Bangalore",
-    "description" : "Overview About Business Unit: From helping to invent the affiliate industry to leading performance marketing, the CJ Team has earned a reputation for maintaining the largest and most reliable partnership-based platform. We are the platform of choice for driving profitable growth for over 3,800 global brands - across industries like retail, travel, finance, and network & home services. Our technology powers a vast partnership ecosystem where over 167K publishers and brands engage with billions o…"
-  }, {
     "cacheKey" : "34f7f66d3b04323177dcd948106cfbec6519c804",
     "title" : "Trainee-Special Programs",
     "company" : "Marriott",
@@ -568,35 +364,11 @@
     "location" : "New Delhi, Delhi",
     "description" : "Description: Administration · Assists in the preparation of the Front Office and Housekeeping Operations Manual. · Administrates all employee training records, ensuring that they are kept up to date. · Responsible for the timely completion and submittal of training records and reports. · Assists to conduct regular departmental communications meetings, ensuring that departmental briefings and meetings are effectively carried out. · Prepares monthly training activity reports for Front Office and …"
   }, {
-    "cacheKey" : "6d17d978f4cc12400311fa01decd5a9d0ab35e25",
-    "title" : "Securities Derivatives Analyst",
-    "company" : "Citigroup",
-    "location" : "Pune, Maharashtra",
-    "description" : "The Securities & Derivative Analyst 1 is an entry level position responsible for processing Corporate Action transactions originating from Custodian & Fund house. The overall objective of this role is to assist in the clearance, settlement and investigation of client CA & Income transactions. Responsibilities: Excellent understanding on the Corporate Action working model from Global Custodian or Middle office perspective.Need to have comprehensive processing knowledge of all the CA types - Man…"
-  }, {
-    "cacheKey" : "d5f9e42b831bcd2eadee389284738bc82469901a",
-    "title" : "KYC Operations Analyst",
-    "company" : "Citigroup",
-    "location" : "Mumbai, Maharashtra",
-    "description" : "The KYC Operations Analyst 1 is an entry-level position responsible for participating in Anti-Money Laundering (AML) monitoring, governance, oversight and regulatory reporting activities in coordination with the Compliance and Control team. The overall objective of this role is to assist in the development and management of a dedicated internal KYC (Know Your Client) program at Citi. Responsibilities: Partner with Relationship Management and Compliance teams to assist with the preparation, dev…"
-  }, {
-    "cacheKey" : "196cc2428f887a601e790e5733422bdc244f0ecc",
-    "title" : "Customer Support (Blended Process)",
-    "company" : "Artech Infosystems Private Limited",
-    "location" : "Noida, Ghaziabad",
-    "description" : "Description We are seeking enthusiastic and motivated individuals for the Customer Support (Blended Process) position. This role is ideal for freshers/entry-level candidates who are eager to start their career in customer service and make a positive impact on customer satisfaction. Responsibilities Assist customers with inquiries via phone, email, and chat. Resolve customer issues efficiently and effectively. Provide product and service information to customers. Maintain accurate records of cus…"
-  }, {
     "cacheKey" : "ab3dc8450711e27716000d2dd0ac082ba3a72321",
     "title" : "Business Analyst Trainee",
     "company" : "Quantum IT Innovation",
     "location" : "India",
     "description" : "About the Company: Quantum IT Innovation is a leading digital marketing, app, and website development company, based in Noida. Our offices are also present in the USA, UK, Hong Kong, and Singapore. Weblink: https://quantumitinnovation.com/ Roles and Responsibilities: - Defining Business requirements and propose solutions for the Mobile/Web Application Development - Proposal Writing, Requirement Gathering, UML, Use-Case Diagrams, DFD, Estimation for the requirement - Analyzing the project scope,…"
-  }, {
-    "cacheKey" : "340e6ae225dd1992167ced804177629973dd818d",
-    "title" : "Supervisor, Training",
-    "company" : "CommScope Inc.",
-    "location" : "Verna, South Goa",
-    "description" : "Job Title: Supervisor, Training Job title : Supervisor, Training Location:-Goa General Summary : Develop, implement, monitor, and update training programs for plant hourly employees to ensure uniform implementation of quality standards, safe operating practices and best manufacturing techniques. Maintain training records and evaluate training practices and programs to improve overall training effectiveness and minimize costs. Duties & Responsibilities : Assist in the assessment, selection, plac…"
   }, {
     "cacheKey" : "8928531af7aac5235600c4b1aabed92b30a6c689",
     "title" : "Trainee - Recruitment Coordinator",
@@ -610,18 +382,6 @@
     "location" : "India",
     "description" : "SUMMARY We are hiring an Operations Manager to run the operating engine of our HR Technology Practice and Center of Excellence (CoE): AI adoption, allocation and utilisation, our flagship training programme (the HR-Tech Academy), hiring governance and management reporting. You report to the Practice Head and work daily with Talent Acquisition, HR, Finance, project managers, customer success managers and solution architects. This is not an administrative seat. In consulting, every allocation lin…"
   }, {
-    "cacheKey" : "c3424d75ac5d8eb11dc3daaeacd778a9f2b9a353",
-    "title" : "Enterprise Service Project Manager",
-    "company" : "Agilent Technologies",
-    "location" : "Delhi, India",
-    "description" : "Job Description Agilent inspires and supports discoveries that advance the quality of life. We provide life science, diagnostic, and applied market laboratories worldwide with instruments, services, consumables, applications, and expertise. Agilent enables customers to gain the answers and insights they seek -so they can do what they do best: improve the world around us. Information about Agilent is available at www.agilent.com Primary Function (the primary purpose of the position): Provide lea…"
-  }, {
-    "cacheKey" : "60ca4458072521425b308c515d70cf7d50493909",
-    "title" : "Spectrometer Operetor - Urala",
-    "company" : "Vinayak Outsourcing Works",
-    "location" : "Raipur, Chhattisgarh",
-    "description" : "Job Description: Operate, calibrate, and maintain laboratory equipment such as spectrophotometer, turbidimeter, colorimeter . This entry-level laboratory position is responsible for the safe preparation and performance… Responsibilities: Contribute and develop quantitative workflows; Some travel required; Daily operation and support of LC-MS systems in the lab; Develop and publish application notes, generate and deliver scientific material for internal and external distribution; Demonstrate com…"
-  }, {
     "cacheKey" : "8c3e7f395dac96b890f3b0742b2b301f598d302c",
     "title" : "EHS Trainer",
     "company" : "LT-Larsen & Toubro",
@@ -633,12 +393,6 @@
     "company" : "Victaulic",
     "location" : "Mumbai, Maharashtra",
     "description" : "Job Description Victaulic, headquartered in Easton, Pennsylvania, is the global leader in mechanical pipe joining solutions, delivering advanced technologies and engineering services to address complex piping challenges faced by engineers, site owners and contractors. Since 1919, our innovative solutions have improved construction productivity and reduced risks, ensuring projects are completed safely, on time, and within budget. With over 6,000 employees spanning 50 locations worldwide, our tea…"
-  }, {
-    "cacheKey" : "fd4f6b9261be29cb1799ff4993ec3de186ba7a13",
-    "title" : "FTC - Marketing",
-    "company" : "Piramal Pharma",
-    "location" : "India",
-    "description" : "Be the First to Apply Job Description FTC - MarketingThe Marketing Operations Manager will support the marketing team by coordinating executional aspects of brand and category initiatives. This role ensures smooth workflow between brand teams, design teams, and external vendors, enabling timely delivery of marketing assets, POSM, and operational requirements. This is an entry-level marketing role designed for someone with strong coordination, execution, and stakeholder management skills. Artwor…"
   }, {
     "cacheKey" : "eac3039a3f75f6f3cf1826b6ad25134a4c8c9af8",
     "title" : "Executive - ARFF",
@@ -652,53 +406,17 @@
     "location" : "Indore, Madhya Pradesh",
     "description" : "Description At Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively foster an environment where the unique backgrounds of our associates are valued and celebrated. Our greatest strength lies in the rich blend of culture, talent, and experiences of our associates. We are committed to non-discrimination on any protected basis, including disability, veteran status, or other basis protected by applicable law."
   }, {
-    "cacheKey" : "02f39e5a208a5edd274392e84505ad512d28c949",
-    "title" : "Customer Success Manager - Cybersecurity Services",
-    "company" : "Gruve",
-    "location" : "Pune, Maharashtra",
-    "description" : "About Gruve Gruve is an innovative software services startup dedicated to transforming enterprises to AI powerhouses. We specialize in cybersecurity, customer experience, cloud infrastructure, and advanced technologies such as Large Language Models (LLMs). Our mission is to assist our customers in their business strategies utilizing their data to make more intelligent decisions. As a well-funded early-stage startup, Gruve offers a dynamic environment with strong customer and partner networks. P…"
-  }, {
-    "cacheKey" : "c7280f71444571b554f842d8d75ef5e413517017",
-    "title" : "Co-op/Apprentice (Non-Tech)",
-    "company" : "Medtronic",
-    "location" : "Mumbai, Maharashtra",
-    "description" : "Remote Mumbai, Maharashtra, India Full time R81379 Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first - developing innovative medical technologies that improve the lives of 72 million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, gr…"
-  }, {
-    "cacheKey" : "72c3f7648b8da91298e6a70dd6512414d6783c9d",
-    "title" : "Associate II, Client Contact",
-    "company" : "FIS Capital Markets",
-    "location" : "India",
-    "description" : "Delivers technical and non-technical support via various channels to ensure effective handling of escalated client issues, post-sales support, and accurate processing of sales orders or inquiries. Completes support tasks under general direction, applying discretion when making decisions and working to resolve operational issues. Communicates regularly with clients, acting as a point of contact for basic inquiries, concerns, and feedback. Executes routine tasks with some deviation from standard …"
-  }, {
     "cacheKey" : "32cc42ac84f4c4acfa7265bd21106fcba6edae77",
     "title" : "Dot Net Developer Trainee",
     "company" : "EmbarkingOnVoyage Digital Solutions Pvt Ltd",
     "location" : "Pune, Maharashtra",
     "description" : "Role: .NET Developer Trainee Location: Baner, Pune Work Mode: Work From Office (WFO) Experience: 0–1 Year (Freshers Welcome) Employment Type: Internship Job Overview We are looking for enthusiastic and motivated .NET Developer Trainees with a basic understanding of C#/.NET and React.js. Candidates should have a strong foundation in programming, knowledge of frontend and backend development concepts, and a passion for learning and building web applications. Key Responsibilities Develop and maint…"
   }, {
-    "cacheKey" : "44e4696dce9a9de970fc017bf4e26af21cca34b0",
-    "title" : "Analyst / Senior Analyst - Growth Analytics",
-    "company" : "Apna",
-    "location" : "Bangalore, Karnataka",
-    "description" : "About Apna Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small business across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recognized the challenges in entry-level hiring, apna has rapidly grown to become India's fastest unicorn in 2021 achieving this milestone in just 21 months. Backed by Marquee global investors - Insight Partners, Tiger Global, Lightspeed India, Sequoia Capital, and GSV, we're revolutioni…"
-  }, {
-    "cacheKey" : "be683c8dfd3345680c78e2148d14cae375471937",
-    "title" : "Insurance Delivery (Guidewire OR duck creek) -Senior-Manager -Hyderabad, Chennai, TVM",
-    "company" : "EY",
-    "location" : "Chennai, Tamil Nadu",
-    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Consulting - Senior Manager, Insurance Delivery (Guidewire and Insurance Platforms) At EY, we’re all in to shape your future with confidence. W…"
-  }, {
-    "cacheKey" : "7202141ccc0734d9e2dbf8ab8dfb75ccb40d62bb",
+    "cacheKey" : "88c28af9969424333b1889a30e8a4fcdc253ecd0",
     "title" : "Manager Trainee",
     "company" : "HSBC",
     "location" : "Chennai, Tamil Nadu",
-    "description" : "Some Careers Shine Brighter Than Others. If you’re looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support, and rewards that will take you further. HSBC is one of the largest banking and financial services organisations in the world, with operations in 64 countries and territories. We aim to be where the growth is, enabling…"
-  }, {
-    "cacheKey" : "98b54bf02d8fc5d8326e6b8f920ee2ed4cbc4f9a",
-    "title" : "L2 Functional Consultant – Medical Information Applications",
-    "company" : "SciMax Global",
-    "location" : "Hyderabad, Telangana",
-    "description" : "Overview About the Role : We are seeking a skilled and analytical L2 Functional Consultant to support and enhance Medical Information Applications. This role requires a strong understanding of application support, stakeholder communication and problem-solving within the pharmaceutical and healthcare domain. As an L2 consultant, you will act as a key bridge between business users and technical teams, ensuring seamless application performance, timely issue resolution, and continuous process impro…"
+    "description" : "Manager Trainee Location: Chennai, TN, IN, 600113 Brand: HSBC Area of Interest: Closing Date: Hybrid Worker Date: 21 Nov 2026 Job description Some careers shine brighter than others. If you're looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support, and rewards that will take you further. HSBC is one of the largest banking …"
   }, {
     "cacheKey" : "48d5da735eafb5a5b57b13a81ce2c7dbac994cae",
     "title" : "Associate Recruiter",
@@ -718,12 +436,6 @@
     "location" : "Jaipur, Rajasthan",
     "description" : "This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview The Payments Processing Operator is responsible for the accurate and timely processing of all types of payments including processing of physical cash/valuables, as well as the handling of cash related investigations. This includes the processing of time-critical, complex transactions on behal…"
   }, {
-    "cacheKey" : "84e9bd7522b5e7ae4bee5b7af0307189ae08c520",
-    "title" : "Senior Software Engineer II",
-    "company" : "Elsevier",
-    "location" : "India",
-    "description" : "This job is with Elsevier, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Senior Software Engineer-II Would you like to be part of a team that delivers high-quality software to our customers? Are you a highly visible champion with a 'can do' attitude and enthusiasm that inspires others? About our Team:- Our global team supports products in education and electronic health records that int…"
-  }, {
     "cacheKey" : "77571596dbeadaf9506f028d40acab5e79b5c13f",
     "title" : "Panel Helpdesk Trainee (Voice)",
     "company" : "Sago",
@@ -735,6 +447,12 @@
     "company" : "Hilton",
     "location" : "Goa, India",
     "description" : "Job Identification: 233263 Job Category: Culinary Job Schedule: Full time Exceptional Hospitality Starts with You Picture yourself brightening someone's day. When you join our Hotels team, that's exactly what you'll do every time you come to work! You will assist in food preparation and cooking under the supervision of senior chefs. As a Commis II (Continental) , you're not just preparing great tasting food items - you're spreading the light and warmth of hospitality by delivering memorable exp…"
+  }, {
+    "cacheKey" : "f83024cac97e51a4e58b16663073cc7f7718caa2",
+    "title" : "HR executive ( Jaipur)",
+    "company" : "Naukripay",
+    "location" : "Sanganer, Jaipur",
+    "description" : "Job Description – HR Executive Job Title: HR Executive / Human Resources ExecutiveIndustry: Corporate / Manufacturing / Recruitment / Services / ITDepartment: Human Resources (HR)Employment Type: Full-TimeExperience Required: 1–3 Years (Preferred)Job Location: As per Company RequirementSalary: As per Experience & Industry Standards Job Summary We are looking for a dynamic, organized, and result-oriented HR Executive to manage recruitment, employee onboarding, HR operations, attendance managemen…"
   }, {
     "cacheKey" : "3ca25ba08ef54711c9ff173753c711d381bfc802",
     "title" : "Intern (Bachelor's)",
@@ -760,18 +478,6 @@
     "location" : "Gurgaon, Haryana",
     "description" : "Role Summary: To provide efficient, safe, and reliable transportation of passengers or parcels/goods within designated areas, ensuring customer satisfaction and compliance with all road and company regulations. Key Responsibilities: Driving & Transport: Safely operate the 3-wheeler for passenger transport or goods delivery along planned or assigned routes. Route Management : Efficiently navigate city streets, identifying the quickest and safest routes. Vehicle Maintenance : Conduct daily pre-tr…"
   }, {
-    "cacheKey" : "0820b57178562ea3f111e6ef27f8d2bb67c97ea3",
-    "title" : "Sales Intern",
-    "company" : "Versatile.club",
-    "location" : "India",
-    "description" : "Sales Intern | Employer Of Record | Fully remote Vertical: Employer Of Record Location: Fully remote Shift: 6 PM to 2 AM IST Duration: 3 to 6 months, with a full-time path About Versatile Club Versatile Club is an India-native recruitment and Employer Of Record company based in Bengaluru. Global companies hire in India without setting up an entity: we employ their India team on our own Indian entity and handle the contracts, payroll and compliance. Our clients are mostly US, UK, Australian and …"
-  }, {
-    "cacheKey" : "44b8794cdd6c5710ce14d50548912e99c1b2eb4b",
-    "title" : "Software Development Engineer - Contractor, RoW SC Tech",
-    "company" : "Amazon",
-    "location" : "India",
-    "description" : "Description We started 7 years back with a mission to \"transform the way India buys and sells, thereby transforming lives\". Not only have we created strong impact in India taking Amazon to a leadership position, but on this journey we have realised that we as a team are uniquely positioned to help Amazon reach the next billion customers on earth by working backwards from the opportunities presented by emerging customers & selling partners. We are taking those innovations global to other Amazon …"
-  }, {
     "cacheKey" : "25df91248523fef6197b1900912acf00da22425a",
     "title" : "Technical Professional-Consulting",
     "company" : "Halliburton",
@@ -790,24 +496,6 @@
     "location" : "Navi Mumbai, Maharashtra",
     "description" : "ocation:Mumbai Job Type: Full Time Salary: Rs. 20,000 CTC Laptop Requirement: Personal laptop required Languages Required: English & Hindi ABOUT MAKERS' MUSE Makers' Muse is a leading and fast-growing EdTech organization on a mission to transform K-12 education through hands-on STEM and future skills learning. We empower schools with cutting-edge solutions like Robotics, Coding, AI, 3D Printing, Drones, and Design Thinking, making learning interactive, gamified, and practical. With successful p…"
   }, {
-    "cacheKey" : "94cc98d6a3814304cb413ae2803c40c120514524",
-    "title" : "Delivery Hero",
-    "company" : "Happiest Resume",
-    "location" : "Jamshedpur, East Singhbhum",
-    "description" : "Urgent Requirements:- Position- Van Delivery Associate Location- Jamshedpur Experience- Fresher's can also apply Salary:- 14500 in hand pfEsic 1500rs.attendance allowance Incentive JD - Candidates have to Load & unload the grocery products & deliver to customer. Thanks & Regards Stella francis Hr Associate 9752291707 Stellawhitefroce1@gmail.com"
-  }, {
-    "cacheKey" : "79f5646d7b535a5bb7edb6e0479edabe917bef99",
-    "title" : "Delivery Boy",
-    "company" : "Happiest Resume",
-    "location" : "Delhi, India",
-    "description" : "Job Description – Delivery Boy (Grocery Delivery) *Position:* Delivery Boy *Location:* Delhi *Experience:* Freshers & Experienced Candidates Can Apply Salary & Benefits - *Salary:* ₹20,000 – ₹25,000 NTH (In-Hand) - *Payment Cycle:* Weekly Payments Job Responsibilities - Deliver grocery orders to customers safely and on time. - Pick up grocery items from the assigned store or warehouse. - Follow assigned delivery routes and schedules. - Handle grocery products carefully during transportation.…"
-  }, {
-    "cacheKey" : "1db93ff2eb97a841f540c612916b73aeb3e767b5",
-    "title" : "Welder / Fabricator | Excel India Tech | Chennai",
-    "company" : "Praveza Consultancy",
-    "location" : "Egmore Nungambakkam, Chennai",
-    "description" : "Job Title: Welder / Fabricator Company Name: Excel India Tech Location: Chennai, Tamil Nadu Experience: Freshers & Experienced Candidates Qualification: ITI / Relevant Technical Qualification Salary: Up to 25,000 per month Employment Type: Full-Time Open Positions: 2 Joining: Immediate Joiners Preferred Job Summary We are looking for skilled and dedicated Welders / Fabricators to join our team in Chennai. Candidates should have basic knowledge of welding and fabrication work, along with a willi…"
-  }, {
     "cacheKey" : "14368cdba5ac24d48d4e579b846601a3ac951e03",
     "title" : "Forward Deployed Engineer",
     "company" : "Weekday AI",
@@ -820,65 +508,17 @@
     "location" : "India",
     "description" : "Life Unlimited. At SmithNephew we design and manufacture technology that takes the limits off living. Security Shift Analyst works on the detection and response for potential security incidents on the Smith & Nephew network, systems, and applications. This includes technical analysis and incident management, communications, and reporting. The role reports to the Global SOC Manager. The work includes partnering closely with other functions within Information Security, with outsourced tier 1 SOC …"
   }, {
-    "cacheKey" : "393bf22c78abb2462da1212e9da443dfc33ba79b",
-    "title" : "Medical Officer-VHC-Claims",
-    "company" : "Vidal Healthcare Services",
-    "location" : "Bangalore, Karnataka",
-    "description" : "Vidal Health Insurance TPA Pvt Ltd was established in March 2002 with the mission to provide top quality TPA services to Health Insurance policyholders and be the most preferred TPA in India. We are licensed by IRDA (Insurance Regulatory & Development Authority - License No. 016) and have been empanelled by leading insurance companies, both public sector and private, across different regions of the country. Vidal Health is now a 100% subsidiary of Bajaj Finserv. Job description: Medical Officer…"
-  }, {
     "cacheKey" : "3f635001b6a06ca8c8ed250a070761679eab5bee",
     "title" : "Management Trainee - Chartered Accountant (Manufacturing / Oil and Gas)",
     "company" : "Zeeco",
     "location" : "Mumbai, Maharashtra",
     "description" : "About Us: We are a leading multinational engineering and manufacturing company specializing in industrial combustion and environmental solutions. Our products serve the oil & gas, petrochemical, power, chemical, and process industries worldwide. With a strong focus on innovation, engineering excellence, and operational efficiency, we offer young professionals an opportunity to build a rewarding career in a global organization. Join a global engineering and manufacturing organization that design…"
   }, {
-    "cacheKey" : "e88a62bc29cd28417b10c647be2f145e883cc828",
-    "title" : "Sme - QA Di Lr",
-    "company" : "Toprankers",
-    "location" : "Andheri, Mumbai",
-    "description" : "About Toprankers Toprankers is one of India's leading career-prep EdTech organizations focused on careers beyond Engineering and Medical. Through brands such as LegalEdge, SuperGrads, Judiciary Gold and Creative Edge, we help students prepare for competitive examinations including CLAT, IPMAT, CAT, Judiciary, CUET and Design entrance exams. We are looking for a passionate and result-oriented Quantitative Aptitude (QA) and Data Interpretation & Logical Reasoning (DI-LR) Faculty to mentor student…"
-  }, {
     "cacheKey" : "cdcf6b478f012bf8c89e3787b5e84dce888e92bf",
     "title" : "Asistant Housekeeping Manager",
     "company" : "Marriott Hotels Resorts",
     "location" : "Gurgaon, Haryana",
     "description" : "Description JOB SUMMARY Entry level management position that focuses on supporting the day-to-day activities in Housekeeping, Recreation/Health Club and Laundry, if applicable. Position works with employees to clean and maintain guestrooms and public space. Completes inspections and holds people accountable for corrective action. Position assists in ensuring guest and employee satisfaction while maintaining the operating budget. CANDIDATE PROFILE Education and Experience • High school diploma o…"
-  }, {
-    "cacheKey" : "dc208a66e2e961fc15ed7b0e4eb735e13e958b9c",
-    "title" : "Software Engineer (Associate)",
-    "company" : "Glory",
-    "location" : "Hyderabad, Telangana",
-    "description" : "Located in the heart of Hyderabad in a modern high-tech office setting, we have vacancies for Associate level .Net, Java and Python development engineers to join our team and support software development, covering all aspects of development, testing and implementation of Glory products. Key Responsibilities Technical Skills Required - Java Engineer Technical stack: Angular / Spring Boot / Rest API / SQL Server/Oracle Must have skills: Excellent programming skills in Java / JavaScript / Type Scr…"
-  }, {
-    "cacheKey" : "c28d4679a032ba1ceb89daaf4e846a467c8c323f",
-    "title" : "Teacher - Computer",
-    "company" : "THF",
-    "location" : "Alwar, Rajasthan",
-    "description" : "BACKGROUND The Hans Foundation, established in 2009, is a Public Charitable Trust that works for the improvement of quality of life for underprivileged communities across India through Health, Education, Livelihood and Disability sector interventions. THF undertakes direct implementation of projects on the ground in addition to providing funding support to not-for-profit organisations in India through its donor – RIST, USA. THF’s Strategic planning focuses on key areas of its work with the aim …"
-  }, {
-    "cacheKey" : "ced76c579952aee45610955e465258623612c1d6",
-    "title" : "Electrical Engineer for Paint Factory for Kharagpur",
-    "company" : "RECEX",
-    "location" : "West Bengal, India",
-    "description" : "Job Description: JD for Electrical Engineer, Location : Kharagpur General : Assist in electrical designing, installation of equipments, testing, and maintaining electrical systems, panels, and equipment while following safety and industry standards. System Design & Planning: Create blueprints, load calculations, lighting layouts, power distribution plans, and backup/emergency power Site Supervision & Coordination : Oversee electrical contractors and technicians on-site, and coordinate with arch…"
-  }, {
-    "cacheKey" : "6bd6ab01723309dee643bbc4a55e9742ea4a8281",
-    "title" : "Sme - QA Di Lr",
-    "company" : "Toprankers",
-    "location" : "Bhopal, Madhya Pradesh",
-    "description" : "About Toprankers Toprankers is one of India's leading career-prep EdTech organizations focused on careers beyond Engineering and Medical. Through brands such as LegalEdge, SuperGrads, Judiciary Gold and Creative Edge, we help students prepare for competitive examinations including CLAT, IPMAT, CAT, Judiciary, CUET and Design entrance exams. We are looking for a passionate and result-oriented Quantitative Aptitude (QA) and Data Interpretation & Logical Reasoning (DI-LR) Faculty to mentor student…"
-  }, {
-    "cacheKey" : "9d0c414257c395d7606f9c67016aa6e5e752d06a",
-    "title" : "Jr. Desktop Support Engineer",
-    "company" : "ProctorU",
-    "location" : "India",
-    "description" : "At Meazure Learning, we aim to empower open-minded, inquisitive, and driven people, and we love how each new addition to the team adds to our culture. Here, you can positively impact the careers of millions of test-takers and reshape the education technology landscape by working toward one vision: “To provide life-long learners across the globe the freedom to pursue their academic dreams and career aspirations safely, securely, and conveniently.” Our Vision starts with our values—Hungry, Humble…"
-  }, {
-    "cacheKey" : "5453b18e60e8ece21f5f4078c4bf5f1576a47765",
-    "title" : "Guest Services Ambassador",
-    "company" : "JLL",
-    "location" : "India",
-    "description" : "JLL empowers you to shape a brighter way . Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new …"
   }, {
     "cacheKey" : "a1a29d6d9ec4315ef7d193de6fa87731b064af6e",
     "title" : "Management Trainee – Sales Development Representative",
@@ -898,10 +538,370 @@
     "location" : "India",
     "description" : "Position Purpose and Summary This role is responsible to facilitate dynamic and engaging training sessions, fostering professional development and maximizing organizational performance through effective knowledge transfer and skill enhancement. Essential Duties and Responsibilities : Functional Responsibilities Training Development and Delivery: Ensure Training Calendar Execution for their respective regions and deliver Business specific Programs as per need sign off Develop and deliver compreh…"
   }, {
-    "cacheKey" : "3b379616e8eb2d2cb678a59ff4984c3f809025e1",
-    "title" : "Apprentices",
-    "company" : "dentsu",
+    "cacheKey" : "cf1ba508cd73d71cd9bd02d883c6749a9702f7a6",
+    "title" : "Sr. BIM Modeller",
+    "company" : "LT-Larsen & Toubro",
     "location" : "India",
-    "description" : "Job Description: Q Qualifications • Education: Bachelor’s degree- 2027 in Engineering, Computer Science, Data Science, Gen AI or related fields. Final-year students or recent graduates are welcome to apply We are looking for enthusiastic and sharp-minded fresh graduates to join our data team as Apprentices This is an entry-level role designed to offer exposure across the data value chain — from data wrangling and engineering to analytics and predictive modeling. You’ll work closely with product…"
+    "description" : "Modeler – BIM SECTION I: BASIC INFORMATION Job Function EDRC Role Modeler - BIM Sub Job Family Building Information Modelling (BIM) Band S Band -Technician Band SECTION II: ROLE SUMMARY (Purpose of the Role) Entry-level role responsible for supporting the creation of BIM models and construction drawings under guidance. Works closely with senior modelers and coordinators to develop discipline-specific elements using industry-standard software tools while adhering to project and organizational BI…"
+  }, {
+    "cacheKey" : "d0c75a919bfcea285975b0a1aafd8084d7604b51",
+    "title" : "Sales Account Manager",
+    "company" : "Agilent Technologies",
+    "location" : "India",
+    "description" : "Job Description Agilent inspires and supports discoveries that advance the quality of life. We provide life science, diagnostic, and applied market laboratories worldwide with instruments, services, consumables, applications, and expertise. Agilent enables customers to gain the answers and insights they seek -so they can do what they do best: improve the world around us. Information about Agilent is available at www.agilent.com. Maintains responsibility for one or more named accounts or an enti…"
+  }, {
+    "cacheKey" : "2004e4520e4d6e3a6c9e1783b45a4803f7b7fb8d",
+    "title" : "Associate Trainee",
+    "company" : "Kimberly-Clark",
+    "location" : "India",
+    "description" : "Associate Trainee Job Description Join the team behind iconic brands like Huggies®, Kleenex®, Cottonelle®, Scott®, Kotex®, Poise®, Depend®, and Kimberly-Clark Professional® [local brands can be input here, be sure to use register sign ®]. At Kimberly-Clark, it’s all here for you—innovation, growth, and the chance to make a real impact. You were made to create Better Care for a Better World: this is your opportunity to operate a machine that produces top-notch products for ¼ of the world’s popul…"
+  }, {
+    "cacheKey" : "871080e6a7213821c2d330cb68346e7934195056",
+    "title" : "Consulting Project Manager",
+    "company" : "Global Payment Holding Company",
+    "location" : "Pune, Maharashtra",
+    "description" : "Summary of This Role Manages all aspects of large scale and complex projects or initiatives from initiation to delivery, so the projects are completed on time, with quality, and within budget. Designs, communicates, and implements an operational plan for completing a project, and monitors progress and performance against it. Identifies, resolves, or escalates issues in order to minimize delays. Facilitates and manages the analysis of project requirements, identifies and understands the cost est…"
+  }, {
+    "cacheKey" : "638f29042ac0f87a839edc955937709cee60e574",
+    "title" : "Senior BIM Modeler",
+    "company" : "Thornton Tomasetti",
+    "location" : "Mumbai, Maharashtra",
+    "description" : "Thornton Tomasetti applies engineering and scientific principles to solve the world’s challenges. An independent organization of creative thinkers and innovative doers collaborating from offices worldwide, our mission is to bring our clients' ideas to life and, in the process, lay the groundwork for a better, more resilient future. We provide support and opportunities to our employees to achieve their full potential and cultivate a rewarding career. Our Structural Engineering practice collabora…"
+  }, {
+    "cacheKey" : "11f55f67f6ed8a0d0687aba8ab93bde608bfd006",
+    "title" : "Due Diligence Intern",
+    "company" : "Vcheck",
+    "location" : "Pune, Maharashtra",
+    "description" : "About the role Vcheck is seeking a motivated and detail-oriented Due Diligence Intern to join our Pune office. This entry-level role is ideal for individuals eager to immerse themselves in the field of due diligence and begin a promising career path towards becoming a seasoned investigator. As a Due Diligence Intern, you will participate in conducting comprehensive investigations, gaining invaluable experience in researching, analyzing, and compiling critical data. This position offers signific…"
+  }, {
+    "cacheKey" : "77147c6bd8eea6db7da0ceefb4a8ff873222f3ad",
+    "title" : "Trainee -QC",
+    "company" : "Piramal Pharma",
+    "location" : "India",
+    "description" : "Be the First to Apply Division Piramal Pharma Solutions Piramal Pharma Solutions is a contract development and manufacturing organization (CDMO), offering end-to-end development and manufacturing solutions across the drug life cycle. We serve our clients through a globally integrated network of facilities in North America, Europe and Asia. This enables us to offer a comprehensive range of services including Drug Discovery Solutions, Process & Pharmaceutical Development services, Clinical Trial …"
+  }, {
+    "cacheKey" : "4373b7183c4865a4e17e763a8d6c57eaab5058d3",
+    "title" : "Trainee-HRBP",
+    "company" : "Pon Pure Chemicals",
+    "location" : "India",
+    "description" : "NATS Recruitment Coordinate with colleges and placement officers for candidate sourcing. Screen candidates and coordinate interviews and selection. Manage offer communication and joining follow-ups. NATS Registration & Onboarding Complete candidate registration in the NATS portal. Verify candidate documents and eligibility. Prepare offer letters and apprenticeship contracts. Coordinate and complete end-to-end onboarding formalities. NATS Payroll Collect and validate monthly attendance and payro…"
+  }, {
+    "cacheKey" : "b56f94ad8e2a517286fde800f1e74443d1ab5c81",
+    "title" : "Site Training Lead",
+    "company" : "USV",
+    "location" : "Govandi, Mumbai",
+    "description" : "Role Objective To manage site training activities in compliance with the training concept at USV, regulatory standards, and best practices to maximize the effectiveness of the plant training function. KEY RESPONSIBILITIES Service Delivery & Execution ? Execute and monitor training procedures on the electronic Learning Management System(eLMS). ? Coordinate and execute all planned and unplanned site training activities. ? Conduct trainee and trainer effectiveness checks. ? Develop and maintain ro…"
+  }, {
+    "cacheKey" : "32951475fdca19dad953e90bcb6085f883776fc3",
+    "title" : "Application Development Engineer (I)-PLSQL, Oracle EBS",
+    "company" : "NCR Voyix",
+    "location" : "India",
+    "description" : "About NCR VOYIX NCR Voyix Corporation (NYSE: VYX) is a global platform-powered leader in unified commerce for shopping and dining. Combining a flexible, intelligent platform with end-to-end payments capabilities and services developed through its deep industry experience, NCR Voyix empowers retailers and restaurants to accelerate new possibilities for their operations, experiences and business outcomes. NCR Voyix is headquartered in Atlanta, Georgia, and serves customers in more than 35 countri…"
+  }, {
+    "cacheKey" : "1febc74fccd62677eb4a8aa326e0db5db71f89f4",
+    "title" : "Trainee Functional Consultant SolDelv",
+    "company" : "Vistex Career",
+    "location" : "Hyderabad, Telangana",
+    "description" : "Vistex is a global enterprise software and services company that helps businesses take control of their mission-critical processes. With a multitude of programs covering pricing, trade, royalties and incentives, it can be complicated to see where all the money is flowing, let alone how much difference it makes to the topline and the bottom line. With Vistex, business stakeholders can see the numbers, see what really works, and see what to do next – so they can make sure every dollar spent or ea…"
+  }, {
+    "cacheKey" : "77c66cb1c2ec4867fb170544ac19c69c9f928dfa",
+    "title" : "Medical Officer - Medical Services",
+    "company" : "Apollo Group",
+    "location" : "India",
+    "description" : "A Medical Officer (Medical Services) delivers front-line clinical care, stabilizes acute and emergency cases, coordinates specialist referrals, and helps maintain clinical quality and safety standards across a healthcare facility or medical service program . Role Overview Medical Officers bridge primary patient care, emergency response, and day-to-day clinical operations in hospitals, outpatient clinics, community health setups, or organizational health services. Depending on the setting, dutie…"
+  }, {
+    "cacheKey" : "c95e8d5a81fd385b841c3bc2db53d8b0d53e78d5",
+    "title" : "Procurement Practice New Associate",
+    "company" : "Accenture",
+    "location" : "India",
+    "description" : "Skill required: Procurement Operations - Procurement Management Designation: Procurement Practice New Associate Qualifications: Any Graduation Years of Experience: 0 to 1 years About Accenture Accenture is a global professional services company with leading capabilities in digital, cloud and security.Combining unmatched experience and specialized skills across more than 40 industries, we offer Strategy and Consulting, Technology and Operations services, and Accenture Song— all powered by the wo…"
+  }, {
+    "cacheKey" : "137d8271b8a7ca8fe839a8c9d094faeda7bf088d",
+    "title" : "Internal Controls Testing Analyst",
+    "company" : "Opella Healthcare IN P.",
+    "location" : "Hyderabad, Telangana",
+    "description" : "JobTitle: Internal Control Testing Analyst Hiring Manager: Manasa Konanki Level: L2-1 Location: Hyderabad, India Internal Control Testing Analyst. JOB PURPOSE. The Internal Control Testing Analyst supports the execution of internal control testing across assigned entities and end-to-end processes, using approved methodology, test scripts, and sampling approaches. The role focuses on evidence collection and validation, accurate documentation in AuditBoard, and timely support to issue follow-up a…"
+  }, {
+    "cacheKey" : "890c0516478328372982677a843101a6ceaba225",
+    "title" : "Cloud Operations Engineer",
+    "company" : "Candescent",
+    "location" : "India",
+    "description" : "Candescent is a forward-thinking technology company transforming how financial institutions deliver Intelligent Banking experiences. We unite digital banking, account opening, and branch solutions that power and connect digital banking, account opening, and branch solutions—creating seamless engagement across digital, remote, and in-person channels. Our Experience-Led, Intelligence-Driven approach combines human-centered design with data, automation, and cloud-based innovation. Built on an API-…"
+  }, {
+    "cacheKey" : "d9c449cd24c4e5a400681116ec5544a50bd9e909",
+    "title" : "Clinical Associate - Critical Care Medicine",
+    "company" : "Apollo Group",
+    "location" : "India",
+    "description" : "A Clinical Associate – Critical Care Medicine manages and monitors critically ill patients in Intensive Care Units (ICUs) under the supervision of intensivists and consultants. The role blends bedside clinical care, emergency procedures, and care coordination. Core Responsibilities • Patient Assessment & Monitoring: Assess ICU admissions, track vital signs and organ function, interpret lab and diagnostic reports, and escalate clinical deterioration promptly. • Treatment & Life Support: Assist w…"
+  }, {
+    "cacheKey" : "69c81ccfc85b78e716e41a38df546ee3c43691fa",
+    "title" : "Management Trainee",
+    "company" : "Cushman & Wakefield",
+    "location" : "Bangalore, Karnataka",
+    "description" : "Job Title Management Trainee Job Description Summary Job Description JD FOR PLACEMENT RECRUTIMENT DRIVE – SPAV 2026 MANAGEMENT TRAINEE Experience Required: 0–3 Years of experience in project coordination, contract administration, business operations, commercial operations, or similar roles. Department: Project Development Services (PDS) Occupiers Locations Available: Bengaluru, Hyderabad, Mumbai, Chennai, Gurgaon, Kolkata, Pune Key Responsibilities:  Assist Project Managers in planning and exe…"
+  }, {
+    "cacheKey" : "67537244b7ea156230589f1257ff0d31c861f24e",
+    "title" : "Management Trainee",
+    "company" : "Cushman & Wakefield",
+    "location" : "Hyderabad, Telangana",
+    "description" : "Job Title Management Trainee Job Description Summary 0–3 Years of experience in project coordination, contract administration, business operations, commercial operations, or similar roles. Job Description Assist Project Managers in planning and executing projects from initiation to completion.  Prepare and maintain project plans, schedules, trackers, and status reports.  Coordinate with internal teams, clients, vendors, and other stakeholders to ensure timely project execution.  Track projec…"
+  }, {
+    "cacheKey" : "618996ee24954f64dae155bcba0fc586114edc11",
+    "title" : "IN_Intern/Trainee",
+    "company" : "PricewaterhouseCoopers",
+    "location" : "India",
+    "description" : "Line of Service Advisory Industry/Sector Not Applicable Specialism Risk Management Level Intern/Trainee Job Description & Summary At PwC, we focus on nurturing and developing individuals across our entry level careers programmes, providing them with opportunities to start their professional journey. We offer various entry-level positions and programmes for individuals to gain valuable experience and grow their skills. As an intern at PwC, you will get hands-on experience and exposure to various…"
+  }, {
+    "cacheKey" : "38a819c79aab6455f3f8b548e559abacd2cc20f9",
+    "title" : "Analyst III Infrastructure Services",
+    "company" : "DXC Technology",
+    "location" : "India",
+    "description" : "Job Description: Essential Job Functions: • Provide basic technical support in infrastructure services, assisting with routine tasks. • Participate in infrastructure projects and tasks to gain hands-on experience and knowledge. • Support basic monitoring and routine troubleshooting of infrastructure systems. • Work with team members to address infrastructure-related needs and day-to-day operations. • Assist in the development and maintenance of infrastructure documentation. • Show eagerness to …"
+  }, {
+    "cacheKey" : "ed3448b5fb1c490948b78e8e02fbf4ec9dd950ad",
+    "title" : "Assistant Manager - Process Training ( GDS/ Airline Reservations and Ticketing/ Travel/ IATA ) - Bengaluru",
+    "company" : "WNS Global Services",
+    "location" : "Bangalore, Karnataka",
+    "description" : "Job Description Core Responsibilities:o Deliver high-impact New Hire, Upskill, and Refresher Training focused on airline processes, GDS systems, and customer service excellenceo Ensure full compliance with client and internal certification standardso Ensuring consistent delivery quality across the teamo Monitor trainee performance through structured daily/weekly huddles, providing timely feedback and supporto Collaborate with Training Managers and stakeholders to align training outcomes with op…"
+  }, {
+    "cacheKey" : "49c61c86b5ce0b8833e380aaf2cfb2f1ceeef9e2",
+    "title" : "CVAT Annotation Intern",
+    "company" : "Origin",
+    "location" : "Bangalore, Karnataka",
+    "description" : "About Origin Origin (previously 10xConstruction) is building general-purpose autonomous robots for US construction to tackle rising costs, safety risks, and labour shortages. Our modular, multi-trade platform combines purpose-built hardware with real-time site intelligence to navigate complex environments and execute tasks with precision. Trained in high-fidelity simulation and already deployed on live sites, our robots deliver 5x faster execution, 250% margin expansion, and significant cost sa…"
+  }, {
+    "cacheKey" : "98b477306e725d20d9a0db04a80ebf3bf0e1c705",
+    "title" : "COGS Requisition & Controls Assistant",
+    "company" : "Civica",
+    "location" : "Vadodara, Gujarat",
+    "description" : "We’re Civica and we make software that helps deliver critical services for citizens all around the world. From local to state government, to education, to health and care, over 5,000 public bodies across the globe use our software to help provide critical services to over 100 million citizens. As a company, we’re passionate about what we do and the citizens we help to serve. If you too would like to help champion the use of technology in public services, to improve outcomes for citizens and pub…"
+  }, {
+    "cacheKey" : "1c247da7bdb64ef45ffbd2cb8a8c7eac6e7ba275",
+    "title" : "Senior Officer, Finance and Operations ( EAII Advisors )",
+    "company" : "Evidence Action",
+    "location" : "Vijayawada, Krishna",
+    "description" : "This position is with EAII Advisors, Evidence Action’s technical partner in India. About EAII EAII Advisors, Evidence Action’s technical partner in India, supports state governments in delivering evidence-based public health programs, including safe drinking water initiatives and school and Anganwadi-based National Deworming Day and iron and folic acid supplementation. Operating across 10 states, EAII Advisors provides technical assistance to ministries of health, education, water, and women an…"
+  }, {
+    "cacheKey" : "932d6c219cb8979fa7e574e86271f0028b6b24dc",
+    "title" : "Graduate Executive Trainee",
+    "company" : "India Nippon Electricals Limited- INEL",
+    "location" : "Rewari, Haryana",
+    "description" : "Company Name: India Nippon Electricals Job Title: Graduate Executive Trainee Job Description: We are seeking motivated and dynamic Graduate Executive Trainees to join our team. The role involves participating in various training programs to develop skills in electrical systems, project management, and operational excellence. Trainees will rotate through different departments to gain comprehensive exposure to our business processes and contribute to key projects. Key Responsibilities: - Assist i…"
+  }, {
+    "cacheKey" : "8f44be4dca5423994effac3582ef6735fb7361eb",
+    "title" : "SAP Functional- Jira-Xray and Test management skills-Senior",
+    "company" : "EY",
+    "location" : "Kolkata, West Bengal",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Technology consulting - Senior: At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerh…"
+  }, {
+    "cacheKey" : "261c9fb7a14b6cb8a2b9fc55d7600314194d8c41",
+    "title" : "Risk Analytics - AI Governance - Staff",
+    "company" : "EY",
+    "location" : "Kolkata, West Bengal",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Risk Consulting – AI Governance - Staff At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connecte…"
+  }, {
+    "cacheKey" : "59aad049ea4ac65c27109fc616cff56c8b2044c2",
+    "title" : "Business Development Executive / Manager",
+    "company" : "W3Global",
+    "location" : "Chennai, Tamil Nadu",
+    "description" : "Department: US Staffing (Non-IT) Work timings: 7:30 PM - 4:30 AM IST (Fixed Saturday & Sunday Week offs) Work Location: Siruseri, Chennai Salary range: Upto 8 LPA Performance Incentives up to 24 Lakhs Company LinkedIn URL: https://in.linkedin.com/company/w3global WHO should apply? Competitive, money-driven individuals who want to win. Individuals that enjoy incentives, but realize that it takes time and effort to get there. People are committed and will trust the process, and do what it takes …"
+  }, {
+    "cacheKey" : "37ef0bb80a4dfdaea48d203099da94b196d38d3b",
+    "title" : "Contracts & Risk Management Manager",
+    "company" : "Larsen & Toubro",
+    "location" : "Vadodara, Gujarat",
+    "description" : "Proficient Contracts & Risk Management professional for Power Projects. Responsibilities Review documents prepared by Trainees / Executives Implement all the established procedures within CRM including Enterprise Risk Management Co-ordinate risk review meeting with Project Teams and Marketing & Proposal Departments (M&P). To provide Commercial/Contractual inputs to facilitate M&P in finalization of contracts. To vet the claims and any other contractual issues as requested by Project Teams. To p…"
+  }, {
+    "cacheKey" : "f36f24ac72a891838b57086dc6c9df2cd09819cd",
+    "title" : "Associate CSV Specialist",
+    "company" : "Emmes Group",
+    "location" : "Bangalore, Karnataka",
+    "description" : "Overview Job Posting Title India Remote/Ahmedabad/Bengaluru/New Delhi Emmes Group: Building a better future for us all. Emmes Group is transforming the future of clinical research, bringing the promise of new medical discovery closer within reach for patients. Emmes Group was founded as Emmes more than 47 years ago, becoming one of the primary clinical research providers to the US government before expanding into public-private partnerships and commercial biopharma. Emmes has built industry lea…"
+  }, {
+    "cacheKey" : "d9a9048db92fc2354a532730706752ccdfd6112b",
+    "title" : "SAP EDI - TPM-Senior",
+    "company" : "EY",
+    "location" : "Kolkata, West Bengal",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Technology Consulting - EY-SAP CPI TPM-EDI Senior/Staff: At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a …"
+  }, {
+    "cacheKey" : "f482443eacd8ac07223aca9c280e8ae26337e53d",
+    "title" : "FS-RISK CONSULTING-PROCESS and CONTROLS-FINANCIAL AUDITOR-SENIOR",
+    "company" : "EY",
+    "location" : "Hyderabad, Telangana",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. FS P&C - Consultant – Financial Auditor At EY, we’re all in shape to your future with confidence. We’ll help you succeed in a globally connecte…"
+  }, {
+    "cacheKey" : "de1c1e342f2004fa951e38b46fcb0dd7073586f3",
+    "title" : "Associate Director, Capital Management, Treasury",
+    "company" : "Standard Chartered Bank",
+    "location" : "Bangalore, Karnataka",
+    "description" : "This job is with Standard Chartered Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Key Responsibilities Strategy • Align and proactively contribute in execution of Balance Sheet Analytics (BSA) Actuals and Flash MI and Analytics specific strategic goals with respect to Balance Sheet, Capital / Liquidity & IRRBB / FTP in partnership with Group Treasury, Cluster Treasury, CPM, Financ…"
+  }, {
+    "cacheKey" : "c3d14c1aedca27229c16a1afdcecb0de3d4eb291",
+    "title" : "Data Engineer",
+    "company" : "Procter & Gamble",
+    "location" : "Mumbai, Maharashtra",
+    "description" : "MUMBAI GENERAL OFFICE Full time R000163861 Job Location MUMBAI GENERAL OFFICE Job Description Responsibilities Support the development, testing, deployment, and maintenance of data applications under the guidance of experienced engineers. Write and test Python and SQL code to support data processing and analytics solutions on Azure. Assist in building and maintaining data pipelines using tools such as Spark, Databricks, and Azure Data Factory. Learn and follow engineering practices, includi…"
+  }, {
+    "cacheKey" : "49dea103512cdc971b3a626aae785542ec4ed212",
+    "title" : "Assistant Front Desk Manager",
+    "company" : "Marriott",
+    "location" : "Jaipur, Rajasthan",
+    "description" : "Additional Information Job Number 26156983 Job Category Rooms & Guest Services Operations Location Ashram Marg Near Jawahar Circle, Rajasthan, Jaipur Rajas 302015, India VIEW ON MAP (https://www.google.com/maps?q=Ashram%20Marg%20Near%20Jawahar%20Circle%2C%20Rajasthan%2C%20Jaipur%20Rajas%20302015%2C%20India) Schedule Full Time Located Remotely? N Position Type Management JOB SUMMARY Entry level management position that is responsible for leading and assisting with the successful completion of da…"
+  }, {
+    "cacheKey" : "8ee65774103d8afbf8462fe5ea5207bf2dbe8409",
+    "title" : "Hygiene Executive",
+    "company" : "Marriott",
+    "location" : "Mussoorie, Dehradun",
+    "description" : "Additional Information Job Number 26156836 Job Category Food and Beverage & Culinary Location Village - Siya, Kempty Fall Road, Tehri Garhwal, Mussoorie Uttar 248179, India VIEW ON MAP (https://www.google.com/maps?q=Village%20-%20Siya%2C%20Kempty%20Fall%20Road%2C%20Tehri%20Garhwal%2C%20Mussoorie%20Uttar%20248179%2C%20India) Schedule Full Time Located Remotely? N Position Type Non-Management POSITION SUMMARY Supervise and coordinate operations are in compliance with hygiene and food safety stand…"
+  }, {
+    "cacheKey" : "505fad5a42e68bbb1acdae84215449eb3add67bb",
+    "title" : "Assistant Housekeeping Manager",
+    "company" : "Marriott",
+    "location" : "Navi Mumbai, Maharashtra",
+    "description" : "Additional Information Job Number 26133403 Job Category Housekeeping & Laundry Location Turbhe, Navi Mumbai Mahar 400703, India VIEW ON MAP (https://www.google.com/maps?q=Turbhe%2C%20Navi%20Mumbai%20Mahar%20400703%2C%20India) Schedule Full Time Located Remotely? N Position Type Management JOB SUMMARY Entry level management position that focuses on supporting the day-to-day activities in Housekeeping, Recreation/Health Club and Laundry, if applicable. Position works with employees to clean and m…"
+  }, {
+    "cacheKey" : "8460d02e92c358e7f561c95d4bbfa9199ce347cb",
+    "title" : "Buyer",
+    "company" : "Omterra",
+    "location" : "Pune, Maharashtra",
+    "description" : "Company: Siemens Energy Industrial Turbomachinery India Private Limited Organization: Transformation of Industry Business Unit: Compression Full / Part time: Full-time Experience Level: Entry-Level / Graduate A Snapshot of Your Day Lead and coordinate the purchase and delivery of assigned\\mechanical commodities like Hardware's, fasteners, machined parts acc. To\\drawing, for aftermarket requirement in a manner that is consistent with\\Company policies and performance goals. How You'll Make an Imp…"
+  }, {
+    "cacheKey" : "0c5121b52be1bb86c99a605bf80a5934079d4986",
+    "title" : "Procurement - Specialist Professional",
+    "company" : "Omterra",
+    "location" : "Pune, Maharashtra",
+    "description" : "Company: Siemens Energy Industrial Turbomachinery India Private Limited Organization: Transformation of Industry Business Unit: Compression Full / Part time: Full-time Experience Level: Entry-Level / Graduate A Snapshot of Your Day Lead and coordinate the purchase and delivery of assigned auxiliary commodities like gas seal panel, lube oil units, seal gas conditioning skids, fin fan coolers, process gas coolers, pumps, enclosures etc. from inter-company and third party sources for project requi…"
+  }, {
+    "cacheKey" : "31de781ebf6ddaa52eb5d32263016bd33be857e9",
+    "title" : "Service Desk L1",
+    "company" : "NTT America, Inc.",
+    "location" : "Mumbai, Maharashtra",
+    "description" : "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion - it's a place where you can grow, belong and thrive. Your day at NTT DATA As a Cross Technology Managed Services Engineer (L1) at NTT DATA, you will be the first point of contact for our clients, ensuring their IT infrastructure …"
+  }, {
+    "cacheKey" : "d54a8748f6abc3f4343278f0b1ee98950977aef4",
+    "title" : "Medical Executive / Marketing Trainee",
+    "company" : "Boolean Staffing Recruitment Solutions Pvt Ltd",
+    "location" : "India",
+    "description" : "Job Description – ME/MT (Medical Executive / Marketing Trainee) Job Locations: Ernakulam, Mumbai & Calicut ( Kozhikode ) Segment: Gastroenterology Educational Qualification B.Sc., B.Pharma, Nursing or any other Science background. Experience Freshers can be considered for South India locations. Experienced candidates with relevant pharma sales/marketing experience can also apply. Age Limit Maximum 28 years. Roles & Responsibilities Promote gastroenterology products to doctors and healthcare pro…"
+  }, {
+    "cacheKey" : "ae2f0de482d1610fa16b43634ef4a34a8f8e2298",
+    "title" : "Management Trainee, Influencer Marketing",
+    "company" : "HOWL Digital",
+    "location" : "Mumbai, Maharashtra",
+    "description" : "We're looking for Management Trainees to join our influencer marketing team. You'll work closely with creators and brands and learn by handling live campaigns. What you'll do Research and shortlist creators for brand campaigns. Reach out to creators and coordinate briefs, timelines and deliverables. Support campaign execution, content tracking and approvals. Maintain creator databases and campaign trackers. Prepare performance reports and campaign decks. Keep up with trends, formats and platfor…"
+  }, {
+    "cacheKey" : "85bf7abe00cb7dcecfcfcb6580eb5fdcc46d07b7",
+    "title" : "Legal Intern",
+    "company" : "Genrobotic Innovations Private Limited",
+    "location" : "Thiruvananthapuram, Kerala",
+    "description" : "We are looking for a Legal Intern to support secretarial and regulatory compliance, MCA portal filings, drafting and reviewing agreements, preparing board resolutions, notices, agendas and circular resolutions, and assisting with corporate governance matters. Duration : 3 Months Responsibilities Prepare and file statutory forms, returns, and other documents with regulatory authorities as required. Draft, review, and maintain agreements, contracts, and legal documentation. Draft Board Resolution…"
+  }, {
+    "cacheKey" : "68e57b876a972d37b40bf7b6eafdcf026024a4d1",
+    "title" : "Learning & Development Manager",
+    "company" : "AccorHotel",
+    "location" : "Jaipur, Rajasthan",
+    "description" : "Job Description Job Summary/Purpose: To deliver training programs for middle management and line level colleagues for Raffles Jaipur, facilitate the implementation and consistent achievement of the Raffles L&D processes and to take responsibility for departmental trainers and L&D team development. Key Areas: 1. Knowledge 2. Service 3. Operations 4. Leadership 5. Values Special Note: The attached key areas, responsibilities and activities reflect the items considered necessary to describe the pr…"
+  }, {
+    "cacheKey" : "dea48183b4916eea36dea559398f4950bfe1061a",
+    "title" : "Associate - Influencer Marketing",
+    "company" : "Groww",
+    "location" : "Bengaluru-VTP, India",
+    "description" : "About Groww: We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer obsession is in our DNA. Every product, every design, every algorithm down to the tiniest detail is executed keeping the customers’ needs and convenience in mind. Our people are our greatest strength. Everyone at Groww is driven by ownership, customer-centricity, integrity and the passion to constantly challenge the status quo. Are you as passionate about defying conventions and creating something extraordinary as we are? Let’s chat. Our Vision Every individual deserves the knowledge, tools, and confidence to make informed financial decisions. At Groww, we are making sure every Indian feels empowered to do so through a cutting-edge multi-product platform offering a variety of financial services. Our long-term vision is to become the trusted financial partner for millions of Indians. Our Values Our culture enables us to be what we are — India’s fastest-growing financial services company. It fosters an environment where collaboration, transparency, and open communication take center-stage and hierarchies fade away. There is space for every individual to be themselves and feel motivated to bring their best to the table, as well as craft a promising career for themselves. The values that form our foundation are: Radical customer centricity Ownership-driven culture Keeping everything simple Long-term thinking Complete transparency Job Description If your idea of a good time is discovering an underrated creator, cracking a difficult negotiation and making 10 things happen at once without dropping the ball, you sound like someone we’d love to have on the team! We are looking for an Influencer Marketing person who knows that this job is about a LOT more than finding creators and sending briefs. You should be someone who - Knows how to hold a …"
+  }, {
+    "cacheKey" : "87954c669349cd825aa6690b7816807bb83cc97d",
+    "title" : "TRAINER L4",
+    "company" : "Wipro",
+    "location" : "Hyderabad, Telangana",
+    "description" : "Job description: Job Description Role Definition The role of a trainer is to develop a competency and skill sets in an individual to perform his/her effectively and efficiently in the work place. The trainer should communicate to the trainees about what is expected out of training in a simple and professional way. ͏ Roles and Responsibilities The trainer plays a pivotal role from start to end of the Domain training that includes the following: 1. Participate in KA and KT related activities in t…"
+  }, {
+    "cacheKey" : "5c65ce7a18f12401a9eb850d68168228294dd6f0",
+    "title" : "TechOps-DE-Angular Support Engineer-Staff",
+    "company" : "EY",
+    "location" : "Chennai, Tamil Nadu",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Technology Consulting – Staff 2 Angular Support Engineer At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a …"
+  }, {
+    "cacheKey" : "42f5a12303e139ede52fcad46985af67281815ca",
+    "title" : "Coporate Sales/B2B Sales - Bangalore",
+    "company" : "2coms",
+    "location" : "Khengrapatti, Kolkata",
+    "description" : "Designation- Trainee-Client Acquisition Location- Bangalore-marathalli Responsibilities- Lead Generation: Search for and identify new businesses (leads) that could benefit from our services. Cold Calling: Reach out to CHRO,CXO,HR head of the corporates via phone to introduce our company and spark interest. Client Communication: Talk to business owners and managers to understand what they need and how we can help. Maintain CRM data Requirements Only MBA Freshers /Graduates/less than 1 year exper…"
+  }, {
+    "cacheKey" : "9f663e7802a48afbd51d7c29b8f825526fca67bf",
+    "title" : "Apprentice",
+    "company" : "American Express",
+    "location" : "India",
+    "description" : "Apprentice Gurugram, HR, India(Hybrid) Job Description How will you make an impact in this role? American Express Global Commercial Services (GCS) is the leading payment card issuer for businesses in the United States and various international markets and supports business owners and companies with products and services to help them run and grow their businesses. GCS trainee apprentice will be responsible for supporting GCS India Operations and the role will involve structured training, collabo…"
+  }, {
+    "cacheKey" : "dc41d3db8d6b8d5b2ab9fa0bbc71f92ca398a7de",
+    "title" : "GIG-Oracle Finance and PPM-Finance-Manager",
+    "company" : "EY",
+    "location" : "Kolkata, West Bengal",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Consulting - Oracle Finance & PPM Finance (GIG Now) – Manager At EY, we’re all in to shape your future with confidence. We’ll help you succeed …"
+  }, {
+    "cacheKey" : "89aa1d3a37eaf415f123a4c7d93f91d7188cc06d",
+    "title" : "Operations & Quality Associate",
+    "company" : "Apna",
+    "location" : "India",
+    "description" : "About Apna Company Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recognized the challenges in entry-level hiring, apna has rapidly grown to become India's fastest unicorn in 2021—achieving this milestone in just 21 months. Backed by marquee global investors - Insight Partners, Tiger Global, Lightspeed India, Sequoia Capital, and GSV, we're r…"
+  }, {
+    "cacheKey" : "54ef4f2d4004f17e58ff28e14349148727b46e01",
+    "title" : "FSRC-FSRM - QBB-CREDIT RISK MODELLING-STAFF",
+    "company" : "EY",
+    "location" : "Kolkata, West Bengal",
+    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. Business Consulting QAS- Quantitative Banking Book (QBB) Profile: Staff At EY, we’re all in to shape your future with confidence. We’ll help yo…"
+  }, {
+    "cacheKey" : "1ffbab73d4617bb78af556e970f733dd17986da3",
+    "title" : "IT Business Development Executive",
+    "company" : "RELQ TECHNOLOGIES LLC",
+    "location" : "India",
+    "description" : "a { text-decoration: none; color: 464feb; } tr th, tr td { border: 1px solid e6e6e6; } tr th { background-color: f5f5f5; } Job Description: IT Business Development Trainee (SaaS Applications) Position IT Business Development Trainee (SaaS Sales & Marketing) Experience 6 Months - 1 Year Location As per company requirement Job Summary We are seeking a dynamic and motivated IT Business Development Executive with 6 months to 1 year of experience in SaaS application sales, digital marketing, or busi…"
+  }, {
+    "cacheKey" : "5ee496c2acb23cb99f7087b00e66ecb067355feb",
+    "title" : "Graphic Designer",
+    "company" : "Neuraleap Technologies Group",
+    "location" : "Mumbai, Maharashtra",
+    "description" : "Position: Assistant Graphic Designer Experience: Fresher to 3 Years Salary: INR 25,000 – INR 35,000 per month (depending on experience, skills and portfolio) Joining: Immediate Employment Type: Full-time About the Role We are looking for a creative and detail-oriented Graphic Designer to join our team. The ideal candidate should have a strong sense of design, creativity and visual communication, preferably with experience or exposure to the FMCG industry. Freshers with good design skills and co…"
+  }, {
+    "cacheKey" : "5e0caf05597d1ea2cefe20d31780bad0c8886f23",
+    "title" : "Telecalling Executive",
+    "company" : "court click",
+    "location" : "Ernakulam, Kerala",
+    "description" : "Telecalling and Customer Support About Court Click Court Click is a Legal Tech platform designed to simplify access to court information for litigants and lawyers. By bringing causelists, live court updates, and essential case information onto a single platform, Court Click helps users stay informed and manage their legal matters more efficiently. About the Role We are looking for a Telecalling and Customer Support to connect with lawyers and litigants, introduce them to Court Click, assist the…"
+  }, {
+    "cacheKey" : "ff104b779eb84b83e2ecd6ca1f11a7753d96bf4b",
+    "title" : "Lead Generation Executive",
+    "company" : "2coms",
+    "location" : "Hussainialam, Hyderabad",
+    "description" : "Job Description – Lead Generation Executive Location: Hyderabad Experience: Freshers Qualification: MBA (Marketing / Sales preferred) Salary: Up to ₹4.5 LPA Employment Type: Full-Time Job Responsibilities Generate leads through online research, databases, LinkedIn and other platforms. Identify and connect with potential clients. Conduct initial outreach through calls, emails and other channels. Maintain and update lead databases and CRM records. Coordinate with the sales team to convert qualifi…"
+  }, {
+    "cacheKey" : "b6b904f35938bc87f7d1d1ce0ca203ee30752a57",
+    "title" : "HR executive ( Surat )",
+    "company" : "Naukripay",
+    "location" : "Aganovad, Surat",
+    "description" : "Job Description – HR Executive / Human Resources Executive Job Title: HR Executive / HR GeneralistIndustry: Corporate / Manufacturing / Recruitment / IT / ServicesDepartment: Human Resources (HR)Employment Type: Full-TimeExperience Required: 1–3 Years (Preferred)Job Location: As per Company RequirementSalary: As per Experience & Industry Standards Job Summary We are looking for a dynamic, organized, and result-oriented HR Executive to manage end-to-end recruitment, employee onboarding, HR opera…"
+  }, {
+    "cacheKey" : "ec8f3e43561fc3bb5441f377b8d7e1c3291a48b7",
+    "title" : "Accounting & Reporting Analyst - Accounts Payable_17-7",
+    "company" : "ABB",
+    "location" : "Bangalore, Karnataka",
+    "description" : "At ABB, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This Position reports to: Team Lead - Accounts Payable Your role and responsibilities (Mandatory) In this role, you will have the opportunity to support accounts payable activities in line with defined policies, procedures, and strategies. Each day, you will be responsible …"
+  }, {
+    "cacheKey" : "c0d16e84dbb95a16cef478d51d64350b54821167",
+    "title" : "Accounting and Reporting Analyst-Accounts Payable",
+    "company" : "ABB",
+    "location" : "Bangalore, Karnataka",
+    "description" : "At ABB, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This Position reports to: Team Lead - Accounts Payable Your role and responsibilities (Mandatory) In this role, you will have the opportunity to support accounts payable activities in line with defined policies, procedures, and strategies. Each day, you will be responsible …"
+  }, {
+    "cacheKey" : "460c73ca0291d16ff8b5cb8d9385342da8486fce",
+    "title" : "delivery boy",
+    "company" : "Happiest Resume",
+    "location" : "Pune, Maharashtra",
+    "description" : "Role Summary: To provide efficient, safe, and reliable transportation of passengers or parcels/goods within designated areas, ensuring customer satisfaction and compliance with all road and company regulations. Key Responsibilities: Driving & Transport: Safely operate the 3-wheeler for passenger transport or goods delivery along planned or assigned routes. Route Management : Efficiently navigate city streets, identifying the quickest and safest routes. Vehicle Maintenance : Conduct daily pre-tr…"
+  }, {
+    "cacheKey" : "90085708c602187d2c004b68f84cf052c59f510d",
+    "title" : "customer service",
+    "company" : "Happiest Resume",
+    "location" : "Bangalore, Karnataka",
+    "description" : "Job Description Customer Service Executive (Voice Process) Job Location - Bengaluru (Koramangala ) Industry: Logistics & Transportation Job Responsibilities: Handle inbound and outbound customer calls related to shipment tracking, delivery status, and transportation services. Provide customers with updates regarding shipment delays, delivery schedules, and order status. Resolve customer queries and complaints professionally. Coordinate with delivery executives, warehouse staff, and operations t…"
   } ]
 }
