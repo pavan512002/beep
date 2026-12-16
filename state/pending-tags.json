@@ -1,8 +1,8 @@
 {
   "promptVersion" : "v3",
-  "generatedAt" : "2026-12-15T20:01:24.800860843Z",
+  "generatedAt" : "2026-12-16T12:01:24.650120934Z",
   "count" : 150,
-  "eligible" : 718,
+  "eligible" : 802,
   "posts" : [ {
     "cacheKey" : "a53ab08bead7b4f5d3c1ece591077d8fc1921e66",
     "title" : "Sewing Trainee",
@@ -16,11 +16,11 @@
     "location" : "India",
     "description" : "Customer Experience includes roles that provide services to customers once they are onboarded in the Maersk environment. Activities may include the following (but are not limited to): - Customer channel management - Case Management - Customer onboarding and relationship management - Contract and dispute management - and more. Administrative stream includes those who primarily support others by performing skilled technical, administrative or operational tasks. Jobs may range from highly supervis…"
   }, {
-    "cacheKey" : "6a1743d9615edfcab0ff5c5b7ac85cd4a4d69b5c",
-    "title" : "Customer Service",
+    "cacheKey" : "4e8541c6f20a3a1086053cebda114f502ccad6aa",
+    "title" : "customer service",
     "company" : "Aditya Jagdish Tanna",
     "location" : "Navi Mumbai, Maharashtra",
-    "description" : "Description We are looking for passionate and dedicated individuals to join our Customer Service team in India. This is an entry-level position ideal for freshers who are eager to start their career in customer service. You will be the first point of contact for our customers, providing them with excellent service and support. Responsibilities Handle customer inquiries and provide assistance via phone, email, or chat. Resolve customer complaints and issues in a timely manner. Maintain a positiv…"
+    "description" : "Description We are seeking enthusiastic individuals for the position of Customer Service Representative. This role is ideal for freshers/entry-level candidates who are looking to start their career in customer service. You will be responsible for assisting customers with their inquiries, resolving issues, and ensuring a high level of customer satisfaction. Responsibilities Assist customers with inquiries and provide accurate information regarding products and services. Handle customer complaint…"
   }, {
     "cacheKey" : "001b7b36c84deea51393dfb486768fd6de437650",
     "title" : "Content - Intern",
@@ -274,17 +274,17 @@
     "location" : "Navi Mumbai, Maharashtra",
     "description" : "Job Description Experience Required: 4 Years Industry: Automotive / Electric Vehicle / OEM Service Training Role Type: Technical Training & Capability Development EV Exposure: Mandatory We are seeking an experienced and dynamic Technical Trainer to design, develop, and deliver technical training programs for client teams, channel partners, and service personnel. The role requires strong expertise in automotive systems, diagnostics, service operations, and Electric Vehicle (EV) technology. The i…"
   }, {
-    "cacheKey" : "316dc8961cdbe323cfc6d795267e5653f848193c",
-    "title" : "Software Tester Trainee",
-    "company" : "Training Basket",
-    "location" : "Dadri, Gautam Buddha Nagar",
-    "description" : "Motivated and detail-oriented Software Tester with a strong understanding of Software Testing Life Cycle (STLC), defect tracking, and quality assurance processes. Skilled in executing test cases, identifying bugs, documenting defects, and ensuring software quality. Familiar with manual testing, basic automation concepts, and Agile methodologies. Eager to contribute to delivering high-quality software products. Disclaimer: This job opportunity has been sourced by Job Basket, a vertical of Traini…"
-  }, {
     "cacheKey" : "74ad610ec085e470ad9094d3a31aa91836bb99b3",
     "title" : "Machinist- Turning Trainee",
     "company" : "Succinnova Technologies Pvt.Ltd",
     "location" : "Doddaballapura, Bangalore Rural",
     "description" : "Job Description – Machinist Trainee (Turning) Job Title: Machinist – Turning Trainee Department: Production / Manufacturing Experience: 0- 1 Years Qualification: ITI / Diploma in Mechanical Engineering Employment Type: Full-Time Industry: Precision Engineering / Manufacturing Job Summary We are looking for an experienced Machinist – Turning with hands-on experience in CNC and conventional turning operations. The candidate should have good knowledge of machine setting, tool selection, machining …"
+  }, {
+    "cacheKey" : "316dc8961cdbe323cfc6d795267e5653f848193c",
+    "title" : "Software Tester Trainee",
+    "company" : "Training Basket",
+    "location" : "Dadri, Gautam Buddha Nagar",
+    "description" : "Motivated and detail-oriented Software Tester with a strong understanding of Software Testing Life Cycle (STLC), defect tracking, and quality assurance processes. Skilled in executing test cases, identifying bugs, documenting defects, and ensuring software quality. Familiar with manual testing, basic automation concepts, and Agile methodologies. Eager to contribute to delivering high-quality software products. Disclaimer: This job opportunity has been sourced by Job Basket, a vertical of Traini…"
   }, {
     "cacheKey" : "10a58e9068f140dd79d8a73a6e2869635ecb6437",
     "title" : "Project Engineer Trainee",
@@ -496,6 +496,18 @@
     "location" : "Pune, Maharashtra",
     "description" : "CO-OP/INTERN Posting Start Date: 12/8/26 At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Description: Job Overview Works under the supervision of administrative division management to gain hands-on experience in various activities related to admin support, management, business support, etc. Job Requirements Collecting, processing, verifying and reporting admin related-information to …"
   }, {
+    "cacheKey" : "9e5f62fad751d2dd0f57709007dcd9e14ecb08bd",
+    "title" : "Assistant Manager - Housekeeping",
+    "company" : "Marriott Hotels Resorts",
+    "location" : "India",
+    "description" : "Description JOB SUMMARY Entry level management position that focuses on supporting the day-to-day activities in Housekeeping, Recreation/Health Club and Laundry, if applicable. Position works with employees to clean and maintain guestrooms and public space. Completes inspections and holds people accountable for corrective action. Position assists in ensuring guest and employee satisfaction while maintaining the operating budget. CANDIDATE PROFILE Education and Experience • High school diploma o…"
+  }, {
+    "cacheKey" : "eae9d5ef7c3ce88b19c2ce68f7ca4dc478d6e324",
+    "title" : "Senior Engineer-Highways",
+    "company" : "AECOM",
+    "location" : "India",
+    "description" : "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world's most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infr…"
+  }, {
     "cacheKey" : "882ce85cdff91a0dc3ea7e9bba82d30e48da555b",
     "title" : "Graphic design ( nagpur)",
     "company" : "Naukripay",
@@ -562,6 +574,12 @@
     "location" : "Bangalore, Karnataka",
     "description" : "About APNA At apna, we're building the future of employment and employability in India. Our stories span millions of job seekers, businesses building their teams, enterprises transforming how they hire, and the growing role of AI in the world of work. Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recognized the challenges in entry-level hiri…"
   }, {
+    "cacheKey" : "47432bda2ad523be4c09d76a316af15577f32d55",
+    "title" : "Lead -Sales Development Representative - Bangalore",
+    "company" : "Apna",
+    "location" : "Bangalore, Karnataka",
+    "description" : "About Apna Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recognized the challenges in entry-level hiring, apna has rapidly grown to become India's fastest unicorn in 2021 achieving this milestone in just 21 months. Backed by Marquee global investors - Insight Partners, Tiger Global, Lightspeed India, Sequoia Capital, and GSV, we're revolutio…"
+  }, {
     "cacheKey" : "6dd3d015ffc50b80c1e00b060bd5a38ecf9d5e44",
     "title" : "People Consulting - OWT - Manager",
     "company" : "EY",
@@ -609,12 +627,6 @@
     "company" : "AECOM",
     "location" : "Gandhinagar, Gujarat",
     "description" : "Job Description • Performs specific and limited portions of a broader assignment of an experienced engineer. • Gathers and correlates basic engineering data using established and well-defined procedures. • Works on detailed or routine engineering assignments involving calculations and relatively simple tests. • Proposes approach to solve new problems encountered. • Identifies discrepancies in results. • Provides guidance to entry level engineers. • Performs work in accordance with agreed upon b…"
-  }, {
-    "cacheKey" : "eae9d5ef7c3ce88b19c2ce68f7ca4dc478d6e324",
-    "title" : "Senior Engineer-Highways",
-    "company" : "AECOM",
-    "location" : "India",
-    "description" : "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world's most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infr…"
   }, {
     "cacheKey" : "ea139f8a82053ad31898f7d935525011f78d2b87",
     "title" : "Project Coordinator - Trainee",
@@ -670,12 +682,6 @@
     "location" : "Pune, Maharashtra",
     "description" : "JOB DESCRIPTION Company Overview: Sid's Farm is a passionate D2C brand dedicated to delivering 100% pure, high-quality dairy products. Since our inception in 2013, we've prioritized purity, quality, and safety in every drop of milk and dairy item we offer. Named after our founder's son, Sid, our company represents a father’s commitment to providing the best for families today and for generations to come. What began as a service for a few families has now grown to serve over 25,000 households. O…"
   }, {
-    "cacheKey" : "9e5f62fad751d2dd0f57709007dcd9e14ecb08bd",
-    "title" : "Assistant Manager - Housekeeping",
-    "company" : "Marriott Hotels Resorts",
-    "location" : "India",
-    "description" : "Description JOB SUMMARY Entry level management position that focuses on supporting the day-to-day activities in Housekeeping, Recreation/Health Club and Laundry, if applicable. Position works with employees to clean and maintain guestrooms and public space. Completes inspections and holds people accountable for corrective action. Position assists in ensuring guest and employee satisfaction while maintaining the operating budget. CANDIDATE PROFILE Education and Experience • High school diploma o…"
-  }, {
     "cacheKey" : "d5721754beb0e429450a3f1ea9f109aee86cad31",
     "title" : "Executive",
     "company" : "Vashi Integrated Solutions Limited",
@@ -694,23 +700,11 @@
     "location" : "India",
     "description" : "Job Description Agilent inspires and supports discoveries that advance the quality of life. We provide life science, diagnostic and applied market laboratories worldwide with instruments, services, consumables, applications and expertise. Agilent enables customers to gain the answers and insights they seek so they can do what they do best: improve the world around us. Information about Agilent is available at www.agilent.com Responsibilities of this position include but are not limited to; Res…"
   }, {
-    "cacheKey" : "47432bda2ad523be4c09d76a316af15577f32d55",
-    "title" : "Lead -Sales Development Representative - Bangalore",
-    "company" : "Apna",
-    "location" : "Bangalore, Karnataka",
-    "description" : "About Apna Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recognized the challenges in entry-level hiring, apna has rapidly grown to become India's fastest unicorn in 2021 achieving this milestone in just 21 months. Backed by Marquee global investors - Insight Partners, Tiger Global, Lightspeed India, Sequoia Capital, and GSV, we're revolutio…"
-  }, {
     "cacheKey" : "d360db41caa22ff5c48b1fed07af8f4c2eed2a1d",
     "title" : "productions operator / Trainee job in Automobile Industry.",
     "company" : "Job Resource Point",
     "location" : "South Dinajpur, West Bengal",
     "description" : "Urgent opening for Productions Operator /Trainee Jobs for Freshers and Experience Candidate for Automobile Manufacturing Industry . Salary :- 17,400/- to 19,400/- Loading and Two time fooding free O. T Extra- 108/- Per Hours. Duty Hours:- 8 Hours ( Sunday Holiday). 3 Shifting duty. Job Locations:- Chennai. Tamil Nadu. Qualifications Required:- 12th, I.I.T, Diploma in Electrical and Mechanical , Fitter and Welder. Job Descriptions:- Work in car bearing and automobile component manufacturing. …"
-  }, {
-    "cacheKey" : "75a03848be05d33c5b82276e9c7a0e2d4ca1b167",
-    "title" : "Application Engineer - I",
-    "company" : "Vanguard",
-    "location" : "Hyderabad, Telangana",
-    "description" : "Provides entry level system analysis, design, development, and implementation of applications and databases, under direct supervision. About Vanguard Founded in 1975, Vanguard is one of the world's leading investment management companies. The firm offers investments, advice, and retirement services to tens of millions of individual investors around the globe—directly, through workplace plans, and through financial intermediaries. Vanguard India Vanguard’s office in India is a significant milest…"
   }, {
     "cacheKey" : "50b9648518fc498d873471e644e2f82162f3ba74",
     "title" : "RP26 Roster - Scientist",
@@ -724,6 +718,12 @@
     "location" : "New Delhi, Delhi",
     "description" : "CIMMYT is a cutting edge, non-profit, international organization dedicated to solving tomorrow's problems today. It is entrusted with fostering improved quantity, quality, and dependability of production systems and basic cereals such as maize, wheat, triticale, sorghum, millets, and associated crops through applied agricultural science, particularly in the Global South, through building strong partnerships. This combination enhances the livelihood trajectories and resilience of millions of res…"
   }, {
+    "cacheKey" : "75a03848be05d33c5b82276e9c7a0e2d4ca1b167",
+    "title" : "Application Engineer - I",
+    "company" : "Vanguard",
+    "location" : "Hyderabad, Telangana",
+    "description" : "Provides entry level system analysis, design, development, and implementation of applications and databases, under direct supervision. About Vanguard Founded in 1975, Vanguard is one of the world's leading investment management companies. The firm offers investments, advice, and retirement services to tens of millions of individual investors around the globe—directly, through workplace plans, and through financial intermediaries. Vanguard India Vanguard’s office in India is a significant milest…"
+  }, {
     "cacheKey" : "bc2477de3dd219f10043c5bf412eab752b6a39f1",
     "title" : "SAP BASIS-Manager",
     "company" : "EY",
@@ -736,16 +736,16 @@
     "location" : "Chennai, Tamil Nadu",
     "description" : "Overview Overview: The Senior Research Associate independently develops renovation and innovation products from formulation and laboratory evaluation through application validation, factory trials, scale-up, and transfer to manufacturing. This hands-on role requires regular work in Kemin and external laboratories and the ability to plan and execute factory trials at Kemin’s manufacturing facility. The role serves as the product owner for assigned products from concept to launch. Responsibilitie…"
   }, {
-    "cacheKey" : "7188dbe544462198899378388826faa61461a7fb",
-    "title" : "FBS AI Engineer, Assoc",
-    "company" : "Capgemini",
-    "location" : "Hyderabad, Telangana",
-    "description" : "AI Engineering & Enterprise AI Solutions – Designs, develops, integrates, tests, deploys, and supports enterprise AI solutions, including Generative AI, LLMs, agentic AI, conversational AI, machine learning, RAG, and intelligent automation. The team enables secure, scalable AI capabilities while adhering to engineering, security, data governance, and Responsible AI standards. Role Description: AI Engineer responsible for developing and supporting enterprise AI-powered applications, agents, and …"
-  }, {
     "cacheKey" : "f36b48ccc654899be3d05578fdc510bcc2a1e012",
     "title" : "FBS AI Engineer, Assoc",
     "company" : "Capgemini",
     "location" : "Pune, Maharashtra",
+    "description" : "AI Engineering & Enterprise AI Solutions – Designs, develops, integrates, tests, deploys, and supports enterprise AI solutions, including Generative AI, LLMs, agentic AI, conversational AI, machine learning, RAG, and intelligent automation. The team enables secure, scalable AI capabilities while adhering to engineering, security, data governance, and Responsible AI standards. Role Description: AI Engineer responsible for developing and supporting enterprise AI-powered applications, agents, and …"
+  }, {
+    "cacheKey" : "7188dbe544462198899378388826faa61461a7fb",
+    "title" : "FBS AI Engineer, Assoc",
+    "company" : "Capgemini",
+    "location" : "Hyderabad, Telangana",
     "description" : "AI Engineering & Enterprise AI Solutions – Designs, develops, integrates, tests, deploys, and supports enterprise AI solutions, including Generative AI, LLMs, agentic AI, conversational AI, machine learning, RAG, and intelligent automation. The team enables secure, scalable AI capabilities while adhering to engineering, security, data governance, and Responsible AI standards. Role Description: AI Engineer responsible for developing and supporting enterprise AI-powered applications, agents, and …"
   }, {
     "cacheKey" : "559bc716012a68360f50fd0a32aa499b021cf244",
@@ -759,6 +759,12 @@
     "company" : "RELQ TECHNOLOGIES LLC",
     "location" : "India",
     "description" : "a { text-decoration: none; color: 464feb; } tr th, tr td { border: 1px solid e6e6e6; } tr th { background-color: f5f5f5; } Job Description: IT Business Development Trainee (SaaS Applications) Position IT Business Development Trainee (SaaS Sales & Marketing) Experience 6 Months - 1 Year Location As per company requirement Job Summary We are seeking a dynamic and motivated IT Business Development Executive with 6 months to 1 year of experience in SaaS application sales, digital marketing, or busi…"
+  }, {
+    "cacheKey" : "e235cb1478401792417372b5fcd94d096029c867",
+    "title" : "BDE(FRESHER)",
+    "company" : "Careerbloc",
+    "location" : "New Delhi, Delhi",
+    "description" : "About the Opportunity A fast-growing edtech & career acceleration platform in India, we empower students and freshers with industry-aligned skilling, mentorship, and job placement pathways. Our team thrives on building high-impact relationships with colleges, training partners, and corporate employers to bridge the talent gap—fast. Role & Responsibilities Identify and engage with colleges, training institutes, and campus placement offices across targeted regions in India. Conduct outreach via c…"
   }, {
     "cacheKey" : "38abeb966c854310fc23139f7924c6c98dfdfeb1",
     "title" : "Taste The Future - Technical Intern, MDS",
@@ -777,12 +783,6 @@
     "company" : "Mondelēz International",
     "location" : "India",
     "description" : "Job Description Are You Ready to Make It Happen at Mondelēz International? Join our Mission to Lead the Future of Snacking. Make It Matter. As an organization we are committed to developing the next generation of Makers and Bakers. Joining us at an early career stage in our fast paced and ever changing environment will enable you to do more, learn more and grow more. You will be encouraged to step outside your comfort zone– you may even surprise yourself! We will ensure you are given the suppor…"
-  }, {
-    "cacheKey" : "e235cb1478401792417372b5fcd94d096029c867",
-    "title" : "BDE(FRESHER)",
-    "company" : "Careerbloc",
-    "location" : "New Delhi, Delhi",
-    "description" : "About the Opportunity A fast-growing edtech & career acceleration platform in India, we empower students and freshers with industry-aligned skilling, mentorship, and job placement pathways. Our team thrives on building high-impact relationships with colleges, training partners, and corporate employers to bridge the talent gap—fast. Role & Responsibilities Identify and engage with colleges, training institutes, and campus placement offices across targeted regions in India. Conduct outreach via c…"
   }, {
     "cacheKey" : "af028c47c930ba406e0c1069ee4050ca3b0dfd44",
     "title" : "Engineering Intern",
