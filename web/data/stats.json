@@ -1,17 +1,17 @@
 {
   "lastRun" : {
-    "startedAt" : "2026-12-23T06:27:11.401469711Z",
-    "finishedAt" : "2026-12-23T06:41:25.073850176Z",
-    "durationSec" : 853,
+    "startedAt" : "2026-12-24T06:37:30.193240331Z",
+    "finishedAt" : "2026-12-24T06:55:48.856495399Z",
+    "durationSec" : 1098,
     "status" : "healthy",
-    "lastSuccessfulCollectionAt" : "2026-12-23T06:27:11.401469711Z",
+    "lastSuccessfulCollectionAt" : "2026-12-24T06:37:30.193240331Z",
     "sources" : [ {
       "name" : "adzuna",
       "status" : "ok",
-      "fetched" : 622,
+      "fetched" : 619,
       "unitsAttempted" : 13,
       "unitsOk" : 13,
-      "ms" : 10132
+      "ms" : 10148
     }, {
       "name" : "ashby",
       "status" : "disabled"
@@ -21,7 +21,7 @@
       "fetched" : 1,
       "unitsAttempted" : 3,
       "unitsOk" : 3,
-      "ms" : 630
+      "ms" : 422
     }, {
       "name" : "jooble",
       "status" : "disabled"
@@ -31,56 +31,62 @@
       "fetched" : 1,
       "unitsAttempted" : 2,
       "unitsOk" : 2,
-      "ms" : 1285
+      "ms" : 813
     } ],
     "dedup" : {
-      "afterExactUrl" : 559,
-      "raw" : 624,
-      "afterFuzzy" : 505
+      "afterExactUrl" : 566,
+      "raw" : 621,
+      "afterFuzzy" : 520
     },
-    "totalLive" : 805,
-    "newToday" : 170,
-    "payFromListing" : 101,
+    "totalLive" : 927,
+    "newToday" : 237,
+    "payFromListing" : 100,
     "notInIndiaRemoved" : 0,
-    "fresherFriendly" : 360,
+    "fresherFriendly" : 406,
     "keptEarlierTags" : 0,
     "untagged" : 0,
-    "ruleFixedPosts" : 65,
-    "lowConfidence" : 84,
+    "ruleFixedPosts" : 83,
+    "lowConfidence" : 105,
     "llm" : {
       "providers" : [ "groq:openai/gpt-oss-120b", "gemini:gemini-3.1-flash-lite" ],
       "promptVersion" : "v3",
-      "newlyTagged" : 186,
+      "newlyTagged" : 246,
       "failedPosts" : 0,
-      "calls" : 24,
-      "inputTokens" : 89475,
-      "outputTokens" : 43125,
+      "calls" : 31,
+      "inputTokens" : 116001,
+      "outputTokens" : 55700,
       "costUsd" : 0.0,
       "costPer1000PostsUsd" : 0.0,
-      "paidEquivalentUsd" : 0.0393,
-      "paidEquivalentPer1000PostsUsd" : 0.2113,
+      "paidEquivalentUsd" : 0.05082,
+      "paidEquivalentPer1000PostsUsd" : 0.2066,
       "byModel" : {
         "groq:openai/gpt-oss-120b" : {
-          "calls" : 24,
-          "inputTokens" : 89475,
-          "outputTokens" : 43125,
+          "calls" : 31,
+          "inputTokens" : 116001,
+          "outputTokens" : 55700,
           "costUsd" : 0.0,
-          "paidEquivalentUsd" : 0.03929625
+          "paidEquivalentUsd" : 0.050820149999999994
         }
       },
       "claudeImported" : 0,
       "claudeRejected" : 0,
       "claudeUnreadableFiles" : 0,
       "pendingForClaude" : 150,
-      "pendingEligible" : 803,
+      "pendingEligible" : 925,
       "oldestPendingFirstSeenAt" : "2026-11-17T11:57:45.416239300Z",
       "liveTagsByModel" : {
         "claude-code:claude-sonnet-5-5" : 2,
-        "groq:openai/gpt-oss-120b" : 803
+        "groq:openai/gpt-oss-120b" : 925
       }
     }
   },
   "history" : [ {
+    "totalLive" : 927,
+    "status" : "healthy",
+    "newToday" : 237,
+    "costUsd" : 0.0,
+    "at" : "2026-12-24T06:37:30.193240331Z"
+  }, {
     "totalLive" : 805,
     "status" : "healthy",
     "newToday" : 170,
@@ -254,30 +260,24 @@
     "costUsd" : 0.0,
     "newToday" : 152,
     "status" : "healthy"
-  }, {
-    "totalLive" : 1271,
-    "at" : "2026-11-27T08:59:12.990599263Z",
-    "costUsd" : 0.0,
-    "newToday" : 274,
-    "status" : "healthy"
   } ],
   "sourceHealth" : {
     "adzuna" : {
-      "lastOkAt" : "2026-12-23T06:27:11.401469711Z",
+      "lastOkAt" : "2026-12-24T06:37:30.193240331Z",
       "lastStatus" : "ok"
     },
     "ashby" : {
       "lastStatus" : "disabled"
     },
     "greenhouse" : {
-      "lastOkAt" : "2026-12-23T06:27:11.401469711Z",
+      "lastOkAt" : "2026-12-24T06:37:30.193240331Z",
       "lastStatus" : "ok"
     },
     "jooble" : {
       "lastStatus" : "disabled"
     },
     "lever" : {
-      "lastOkAt" : "2026-12-23T06:27:11.401469711Z",
+      "lastOkAt" : "2026-12-24T06:37:30.193240331Z",
       "lastStatus" : "ok"
     }
   },
