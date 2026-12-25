@@ -1,8 +1,8 @@
 {
   "promptVersion" : "v3",
-  "generatedAt" : "2026-12-24T06:55:48.854860390Z",
+  "generatedAt" : "2026-12-25T07:09:24.354754420Z",
   "count" : 150,
-  "eligible" : 925,
+  "eligible" : 1150,
   "posts" : [ {
     "cacheKey" : "df648e5cdad770838e4a3b026ced7e1777fe2d9f",
     "title" : "Sewing Trainee",
@@ -70,17 +70,17 @@
     "location" : "Bangalore, Karnataka",
     "description" : "At ABB, we help industries run leaner and cleaner—and every person here makes that happen. You’ll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This Position reports to: Production Engineering Manager What we believe in At ABB, we are dedicated to addressing global challenges. Our core values: care, courage, curiosity, and collaboration - combined with a focus on diversity, inclusion, and equal opportunities - are …"
   }, {
-    "cacheKey" : "0dde50c66f9edec01a01c5c3d2810b791e0b4ebe",
-    "title" : "In_Intern",
-    "company" : "PricewaterhouseCoopers",
-    "location" : "India",
-    "description" : "Line of Service Advisory Industry/Sector Not Applicable Specialism Operations Management Level Intern/Trainee Job Description & Summary At PwC, we focus on nurturing and developing individuals across our entry level careers programmes, providing them with opportunities to start their professional journey. We offer various entry-level positions and programmes for individuals to gain valuable experience and grow their skills. As an intern at PwC, you will get hands-on experience and exposure to v…"
-  }, {
     "cacheKey" : "f0e7b2e6dcaff9f3f13377fc20a4b84df45dcbff",
     "title" : "Interns",
     "company" : "Genpact",
     "location" : "India",
     "description" : "Interns Ready to turn bold ideas into real-world impact? At Genpact, we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact’s AI Gigafactory , our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. Whether tackling complex challenges through large-scale models or agentic AI , our breakthrou…"
+  }, {
+    "cacheKey" : "0dde50c66f9edec01a01c5c3d2810b791e0b4ebe",
+    "title" : "In_Intern",
+    "company" : "PricewaterhouseCoopers",
+    "location" : "India",
+    "description" : "Line of Service Advisory Industry/Sector Not Applicable Specialism Operations Management Level Intern/Trainee Job Description & Summary At PwC, we focus on nurturing and developing individuals across our entry level careers programmes, providing them with opportunities to start their professional journey. We offer various entry-level positions and programmes for individuals to gain valuable experience and grow their skills. As an intern at PwC, you will get hands-on experience and exposure to v…"
   }, {
     "cacheKey" : "bbddbd75831ea26b2bd4d610c2f8e7445224c23f",
     "title" : "Senior Associate, Field Sales",
@@ -256,6 +256,12 @@
     "location" : "Hyderabad, Telangana",
     "description" : "WE ARE HIRING – BRAND TRATER Shoppers Stop | Nexus Westend Mall, Aundh, Pune Position Location Salary Qualification Age Limit Sales Staff Shoppers Stop, Nexus Westend Mall, Aundh, Pune Up to n20,000 In-Hand 12th Pass or Above Maximum 29 Years Experience Job Responsibilities Experienced Candidates Can Apply l Assist customers and understand their requirements. l Explain products, features, and offers to customers. l Achieve daily and monthly sales targets. l Maintain proper product display and s…"
   }, {
+    "cacheKey" : "8575b0673456c941ac725add1acab3b28042d0c9",
+    "title" : "Management Trainee: AFL BD",
+    "company" : "Agarwal Group Of Publication",
+    "location" : "Indore, Madhya Pradesh",
+    "description" : "We are seeking a Management Trainee - Business Development to join our team. This fast‑track leadership program will rotate you through key roles, allowing you to learn, lead and grow within our organization. Key responsibilities Interact with school principals to pitch our offerings and organize teacher workshops. Build and maintain relationships with educational institutes using our CRM system. Conduct offline visits to B2B customers, gather feedback and identify market trends. Assist senior …"
+  }, {
     "cacheKey" : "67b17664d9ed1692a7bbae45e16768d6c03a3185",
     "title" : "Associate - Enterprise Risk Management",
     "company" : "Groww",
@@ -298,11 +304,11 @@
     "location" : "Trivandrum, Thiruvananthapuram",
     "description" : "Description Candidate Profile Bachelor’s degree in Fire and Safety, Civil, Mechanical or Electrical Engineering, Architecture, Building Services or a related discipline. Strong logical reasoning and technical interpretation skills. Ability to understand or quickly learn architectural and engineering drawings. Strong written and verbal communication. Comfortable using digital and AI-assisted platforms for code research, drawing review and technical documentation. AutoCAD, Revit, BIM or related d…"
   }, {
-    "cacheKey" : "8575b0673456c941ac725add1acab3b28042d0c9",
-    "title" : "Management Trainee: AFL BD",
-    "company" : "Agarwal Group Of Publication",
-    "location" : "Indore, Madhya Pradesh",
-    "description" : "We are seeking a Management Trainee - Business Development to join our team. This fast‑track leadership program will rotate you through key roles, allowing you to learn, lead and grow within our organization. Key responsibilities Interact with school principals to pitch our offerings and organize teacher workshops. Build and maintain relationships with educational institutes using our CRM system. Conduct offline visits to B2B customers, gather feedback and identify market trends. Assist senior …"
+    "cacheKey" : "680a9696ce9c01cf04ce820cfbd219ed73776aee",
+    "title" : "Intern, IT Infrastructure & Engineering",
+    "company" : "Magna International, Inc",
+    "location" : "India",
+    "description" : "We see a future where everyone can live and move without limitations. That's why we are developing technologies, systems and concepts that make vehicles safer and cleaner, while serving our communities, the planet and, above all, people. In the right environment, your ideas can turn into industry-changing automotive technologies and improve the lives of people around the world. Let's create the future of mobility, together. Job descriptions may display in multiple languages based on your langua…"
   }, {
     "cacheKey" : "c8aaec25bcfeaa6f14f01f1d002a4c8857837c5d",
     "title" : "Apprentice-Agency",
@@ -429,12 +435,6 @@
     "company" : "Jobgether",
     "location" : "India",
     "description" : "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Specialist / Team Lead - Career Services based in India. We are seeking an experienced Career Services Specialist / Team Lead to drive corporate partnerships, employer engagement, and placement outcomes across technology and management training programs. This role focuses on developing strong relationships with enterprises and creating sustainable hiring opportunitie…"
-  }, {
-    "cacheKey" : "680a9696ce9c01cf04ce820cfbd219ed73776aee",
-    "title" : "Intern, IT Infrastructure & Engineering",
-    "company" : "Magna International, Inc",
-    "location" : "India",
-    "description" : "We see a future where everyone can live and move without limitations. That's why we are developing technologies, systems and concepts that make vehicles safer and cleaner, while serving our communities, the planet and, above all, people. In the right environment, your ideas can turn into industry-changing automotive technologies and improve the lives of people around the world. Let's create the future of mobility, together. Job descriptions may display in multiple languages based on your langua…"
   }, {
     "cacheKey" : "b0a2c441a2c09c7a7b6cceb1235fae46a91d0141",
     "title" : "Specialist- Career Services",
@@ -616,11 +616,11 @@
     "location" : "Gurgaon, Haryana",
     "description" : "Summary: We are seeking a highly motivated Industrial Trainee to join our Finance & Accounts department. The ideal candidate will have 0-1 years of experience in finance and accounting and will have the opportunity to gain hands-on experience in various financial processes and procedures. This position is perfect for individuals looking to kickstart their career in the finance industry. Roles and Responsibilities: - Assist in the preparation of financial statements and reports - Assist in the p…"
   }, {
-    "cacheKey" : "308533f022547c491052593ca022987d6015a16f",
+    "cacheKey" : "7002a8d5d03b6e32bc02f822036dc7b701ac6ac9",
     "title" : "Intern (Bachelor's)",
-    "company" : "Honeywell",
+    "company" : "Honeywell Technologies",
     "location" : "Bangalore, Karnataka",
-    "description" : "Description As an Intern here at Honeywell, you will have the opportunity to gain hands-on experience and contribute to real-world projects. You will work alongside experienced professionals, gaining valuable insights and skills that will help you in your future career. This internship will provide you with a comprehensive understanding of our business and the chance to make a meaningful impact. In this role, you will impact our projects by bringing fresh perspectives and innovative ideas. You …"
+    "description" : "Specifically, the successful candidate will be responsible for finance and accounting while gaining hands-on experience across multiple domains, including Costing, Financial planning & analysis. This internship offers an excellent opportunity to contribute meaningfully while advancing your skills in real-world applications. Honeywell International is a $36 billion diversified Fortune 100 leader with more than 100,000 employees in 100 countries around the world. We invent and manufacture technol…"
   }, {
     "cacheKey" : "9037420cc686c8af5e930042756d18d2c20c638b",
     "title" : "We are hiring Trainee Formulation for MNC Pharmaceutical company at Andheri",
@@ -814,6 +814,12 @@
     "location" : "Bangalore, Karnataka",
     "description" : "Description: The Human Resources Officer will assist with greeting all visitors, employees, and applicants while maintaining the day-to-day administrative function of a highly active Human Resources office while performing a variety of functions to support HR operations across our organization. The coordinator will act as a point of contact for employees regarding HR policies, procedures, and benefits, and address employee inquiries and resolve issues as they arise. Qualifications: A true desi…"
   }, {
+    "cacheKey" : "d2a8b7fed449ce3384b25a51d02eead6c97b9277",
+    "title" : "Apprentice - Associate Software Engineer",
+    "company" : "Red Hat",
+    "location" : "Pune, Maharashtra",
+    "description" : "Onsite Pune - Tower 6 Full time R-061139 About the Job: Red Hat is looking for Apprentices for Software Engineering to join our Sustaining Engineering (SE) team in Pune, onsite. Working closely with a senior mentor, you will gain hands-on experience maintaining, hardening, and automating Red Hat Enterprise Linux (RHEL). You will collaborate with a global engineering organization spanning development, Quality Engineering (QE), and AI automation initiatives-learning how enterprise Linux stays sec…"
+  }, {
     "cacheKey" : "017be2a68832b342ef7d1f219398e661ecdae3f7",
     "title" : "Commis II - Continental Cuisine",
     "company" : "Hilton",
@@ -837,12 +843,6 @@
     "company" : "Praxora",
     "location" : "Chandigarh, India",
     "description" : "About Praxora Praxora is a global business support and capability firm combining Australian commercial leadership with specialized operational talent in India. Serving clients across Insurance, Finance & Accounting, Construction, Technology, and Business Operations, Praxora focuses on building long-term careers through structured training, international exposure, and continuous growth. Role Overview The Insurance Associate will support the Australian Insurance team in managing insurance-related…"
-  }, {
-    "cacheKey" : "d2a8b7fed449ce3384b25a51d02eead6c97b9277",
-    "title" : "Apprentice - Associate Software Engineer",
-    "company" : "Red Hat",
-    "location" : "Pune, Maharashtra",
-    "description" : "Onsite Pune - Tower 6 Full time R-061139 About the Job: Red Hat is looking for Apprentices for Software Engineering to join our Sustaining Engineering (SE) team in Pune, onsite. Working closely with a senior mentor, you will gain hands-on experience maintaining, hardening, and automating Red Hat Enterprise Linux (RHEL). You will collaborate with a global engineering organization spanning development, Quality Engineering (QE), and AI automation initiatives-learning how enterprise Linux stays sec…"
   }, {
     "cacheKey" : "f550dcaa0159246ba4c1addce846a1c1f9369c6c",
     "title" : "Inside Sales Executive - Salesforce & AI Solutions (US / UAE Markets)",
@@ -874,6 +874,18 @@
     "location" : "India",
     "description" : "Job Description Role Summary/Purpose : Intern will go through Advanced Training with assessment to gain skills related core engineering disciplines. Essential Responsibilities : Work as Intern / Co-op understanding the engineering skills through applicability in the manufacturing process of high haul diesel locomotive Qualifications/Requirements : - Successfully completion of Diploma in Engineering from Government Diploma Engineering or Government recognized Diploma Engineering College with str…"
   }, {
+    "cacheKey" : "b5edbe67902a5f02542c1e00f96574fdedaa8ebd",
+    "title" : "Analyst Analytical Monitor - Hyderabad/Bangalore/Mumbai",
+    "company" : "Johnson and Johnson",
+    "location" : "Hyderabad, Telangana",
+    "description" : "At Johnson & Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.Learn more a…"
+  }, {
+    "cacheKey" : "9f73aa6ec7e2550c2a119b5108bde028fe8d989e",
+    "title" : "Supervisor Field Sales",
+    "company" : "Carrier Corporation",
+    "location" : "Borivali East, Mumbai",
+    "description" : "Role: Field Sales Assistant Manager Location: Mumbai Full/ Part-time: Full Time About Carrier Carrier Global Corporation, global leader in intelligent climate and energy solutions, is committed to creating innovations that bring comfort, safety and sustainability to life. Through cutting-edge advancements in climate solutions such as temperature control, air quality and transportation, we improve lives, empower critical industries and ensure safe transport of food, life-saving medicines and mor…"
+  }, {
     "cacheKey" : "a1d9a90e8fc3660cae19f96bd0e42585d7900350",
     "title" : "Graduate Engineer Trainee",
     "company" : "Wabtec Corporation",
@@ -891,17 +903,5 @@
     "company" : "Apna",
     "location" : "Richmond Town, Bangalore",
     "description" : "Inside Sales Associate JD Apna - Transforming Careers Through Technology Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recognized the challenges in entry-level hiring, apna has rapidly grown to become India's fastest unicorn in 2021—achieving this milestone in just 21 months. Backed by marquee global investors - Insight Partners, Tiger Globa…"
-  }, {
-    "cacheKey" : "1d814e9c1275c61243a0b78a3c70dff5e6ffa346",
-    "title" : "Full Desk Recruiter/ Business Development Manager (US Non-IT Staffing)",
-    "company" : "W3Global",
-    "location" : "Hyderabad, Telangana",
-    "description" : "Please Find The Details Below For Your Reference Department: US Staffing Work timings: 7:30 PM - 4:30 AM IST (Fixed Saturday & Sunday Week offs) Salary range: Up to 7 LPA (Negotiable based on relevant staffing experience) Performance Incentives (Quarterly & Annual) Work Location: Ameerpet/ Kothaguda (Work from office only) Experience required: 2-6 years of International Sales (Preferably US) Company LinkedIn URL: https://www.linkedin.com/company/synectics-inc./ WHO should apply? Competitive, m…"
-  }, {
-    "cacheKey" : "3a428cb01838af84a1f7dbddf33702c934aad6a7",
-    "title" : "FAAS-Manager",
-    "company" : "EY",
-    "location" : "Chennai, Tamil Nadu",
-    "description" : "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all. EY GDS - Assurance FAAS - Manager At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powe…"
   } ]
 }
