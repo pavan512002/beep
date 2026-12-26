@@ -1,17 +1,17 @@
 {
   "lastRun" : {
-    "startedAt" : "2026-12-25T06:51:39.302562980Z",
-    "finishedAt" : "2026-12-25T07:09:24.357424384Z",
-    "durationSec" : 1065,
+    "startedAt" : "2026-12-26T06:31:54.420299723Z",
+    "finishedAt" : "2026-12-26T06:42:39.821752964Z",
+    "durationSec" : 645,
     "status" : "healthy",
-    "lastSuccessfulCollectionAt" : "2026-12-25T06:51:39.302562980Z",
+    "lastSuccessfulCollectionAt" : "2026-12-26T06:31:54.420299723Z",
     "sources" : [ {
       "name" : "adzuna",
       "status" : "ok",
       "fetched" : 618,
       "unitsAttempted" : 13,
       "unitsOk" : 13,
-      "ms" : 11729
+      "ms" : 10375
     }, {
       "name" : "ashby",
       "status" : "disabled"
@@ -21,7 +21,7 @@
       "fetched" : 1,
       "unitsAttempted" : 3,
       "unitsOk" : 3,
-      "ms" : 533
+      "ms" : 507
     }, {
       "name" : "jooble",
       "status" : "disabled"
@@ -31,56 +31,62 @@
       "fetched" : 1,
       "unitsAttempted" : 2,
       "unitsOk" : 2,
-      "ms" : 969
+      "ms" : 1666
     } ],
     "dedup" : {
-      "afterFuzzy" : 514,
-      "afterExactUrl" : 568,
-      "raw" : 620
+      "afterFuzzy" : 502,
+      "raw" : 620,
+      "afterExactUrl" : 562
     },
-    "totalLive" : 1152,
-    "newToday" : 225,
-    "payFromListing" : 128,
+    "totalLive" : 885,
+    "newToday" : 124,
+    "payFromListing" : 88,
     "notInIndiaRemoved" : 0,
-    "fresherFriendly" : 507,
+    "fresherFriendly" : 382,
     "keptEarlierTags" : 0,
     "untagged" : 0,
-    "ruleFixedPosts" : 108,
-    "lowConfidence" : 132,
+    "ruleFixedPosts" : 75,
+    "lowConfidence" : 96,
     "llm" : {
       "providers" : [ "groq:openai/gpt-oss-120b", "gemini:gemini-3.1-flash-lite" ],
       "promptVersion" : "v3",
-      "newlyTagged" : 241,
+      "newlyTagged" : 143,
       "failedPosts" : 0,
-      "calls" : 31,
-      "inputTokens" : 115344,
-      "outputTokens" : 56866,
+      "calls" : 18,
+      "inputTokens" : 67539,
+      "outputTokens" : 32290,
       "costUsd" : 0.0,
       "costPer1000PostsUsd" : 0.0,
-      "paidEquivalentUsd" : 0.05142,
-      "paidEquivalentPer1000PostsUsd" : 0.2134,
+      "paidEquivalentUsd" : 0.0295,
+      "paidEquivalentPer1000PostsUsd" : 0.2063,
       "byModel" : {
         "groq:openai/gpt-oss-120b" : {
-          "calls" : 31,
-          "inputTokens" : 115344,
-          "outputTokens" : 56866,
+          "calls" : 18,
+          "inputTokens" : 67539,
+          "outputTokens" : 32290,
           "costUsd" : 0.0,
-          "paidEquivalentUsd" : 0.0514212
+          "paidEquivalentUsd" : 0.02950485
         }
       },
       "claudeImported" : 0,
       "claudeRejected" : 0,
       "claudeUnreadableFiles" : 0,
       "pendingForClaude" : 150,
-      "pendingEligible" : 1150,
-      "oldestPendingFirstSeenAt" : "2026-11-17T11:57:45.416239300Z",
+      "pendingEligible" : 883,
+      "oldestPendingFirstSeenAt" : "2026-11-21T01:11:38.881341417Z",
       "liveTagsByModel" : {
         "claude-code:claude-sonnet-5-5" : 2,
-        "groq:openai/gpt-oss-120b" : 1150
+        "groq:openai/gpt-oss-120b" : 883
       }
     }
   },
   "history" : [ {
+    "at" : "2026-12-26T06:31:54.420299723Z",
+    "costUsd" : 0.0,
+    "newToday" : 124,
+    "status" : "healthy",
+    "totalLive" : 885
+  }, {
     "newToday" : 225,
     "costUsd" : 0.0,
     "at" : "2026-12-25T06:51:39.302562980Z",
@@ -254,30 +260,24 @@
     "at" : "2026-11-29T01:11:15.905170864Z",
     "totalLive" : 1185,
     "status" : "healthy"
-  }, {
-    "costUsd" : 0.0,
-    "at" : "2026-11-28T08:20:35.466918963Z",
-    "totalLive" : 1278,
-    "status" : "healthy",
-    "newToday" : 230
   } ],
   "sourceHealth" : {
     "adzuna" : {
-      "lastOkAt" : "2026-12-25T06:51:39.302562980Z",
+      "lastOkAt" : "2026-12-26T06:31:54.420299723Z",
       "lastStatus" : "ok"
     },
     "ashby" : {
       "lastStatus" : "disabled"
     },
     "greenhouse" : {
-      "lastOkAt" : "2026-12-25T06:51:39.302562980Z",
+      "lastOkAt" : "2026-12-26T06:31:54.420299723Z",
       "lastStatus" : "ok"
     },
     "jooble" : {
       "lastStatus" : "disabled"
     },
     "lever" : {
-      "lastOkAt" : "2026-12-25T06:51:39.302562980Z",
+      "lastOkAt" : "2026-12-26T06:31:54.420299723Z",
       "lastStatus" : "ok"
     }
   },
